@@ -1,7 +1,7 @@
 {
-  "name": "UCM · Cronología Completa",
-  "short_name": "UCM",
-  "description": "Árbol cronológico interactivo del UCM con películas, series, especiales y carátulas oficiales",
+  "name": "Ruta a Doomsday · Guía de Cronología",
+  "short_name": "Doomsday",
+  "description": "Árbol cronológico interactivo de películas, series y especiales rumbo a Doomsday",
   "start_url": "./",
   "display": "standalone",
   "theme_color": "#e11d2a",
