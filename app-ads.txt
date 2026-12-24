@@ -1,0 +1,2 @@
+# Sustituye pub-0000000000000000 por tu ID real de editor de Google AdMob antes de activar anuncios en produccion
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0

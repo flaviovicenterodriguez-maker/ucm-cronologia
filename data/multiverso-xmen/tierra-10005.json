@@ -15,7 +15,7 @@
     "universe": "Tierra-10005",
     "branch": "xmen",
     "col": 2,
-    "row": 4,
+    "row": 3,
     "palette": [
       "#eab308",
       "#1d4ed8",
@@ -103,7 +103,7 @@
     "universe": "Tierra-10005",
     "branch": "xmen",
     "col": 5,
-    "row": 4,
+    "row": 3,
     "palette": [
       "#ca8a04",
       "#334155",
@@ -194,7 +194,7 @@
     "universe": "Tierra-10005",
     "branch": "xmen",
     "col": 8,
-    "row": 4,
+    "row": 3,
     "palette": [
       "#1e3a8a",
       "#eab308",
@@ -285,7 +285,7 @@
     "universe": "Tierra-10005",
     "branch": "xmen",
     "col": 11,
-    "row": 4,
+    "row": 3,
     "palette": [
       "#991b1b",
       "#ca8a04",
@@ -376,7 +376,7 @@
     "universe": "Tierra-10005",
     "branch": "xmen",
     "col": 14,
-    "row": 4,
+    "row": 3,
     "palette": [
       "#1d4ed8",
       "#b45309",
@@ -467,8 +467,8 @@
     "saga": "Multiverso Mutante (Tierra-10005)",
     "universe": "Tierra-10005",
     "branch": "xmen",
-    "col": 17,
-    "row": 4,
+    "col": 18,
+    "row": 3,
     "palette": [
       "#b91c1c",
       "#18181b",
@@ -557,8 +557,8 @@
     "saga": "Multiverso Mutante (Tierra-10005)",
     "universe": "Tierra-10005",
     "branch": "xmen",
-    "col": 19,
-    "row": 4,
+    "col": 20,
+    "row": 3,
     "palette": [
       "#991b1b",
       "#eab308",
@@ -647,8 +647,8 @@
     "saga": "Multiverso Mutante (Tierra-10005)",
     "universe": "Tierra-10005",
     "branch": "xmen",
-    "col": 22,
-    "row": 4,
+    "col": 23,
+    "row": 3,
     "palette": [
       "#78350f",
       "#d97706",
