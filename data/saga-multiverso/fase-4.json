@@ -14,8 +14,8 @@
     "saga": "Saga del Multiverso",
     "universe": "Tierra-616",
     "branch": "sacred",
-    "col": 11,
-    "row": -1,
+    "col": 10,
+    "row": 1,
     "palette": [
       "#7f1d1d",
       "#18181b",
@@ -1073,8 +1073,8 @@
     "saga": "Saga del Multiverso",
     "universe": "Tierra-616",
     "branch": "sacred",
-    "col": 20,
-    "row": 0,
+    "col": 19,
+    "row": 2,
     "palette": [
       "#db2777",
       "#2563eb",

@@ -73,7 +73,7 @@
     "saga": "Saga del Multiverso",
     "universe": "Tierra-828",
     "branch": "e828",
-    "col": 2,
+    "col": 25,
     "row": -2,
     "palette": [
       "#0284c7",
@@ -286,8 +286,8 @@
     "saga": "Saga del Multiverso",
     "universe": "Tierra-616",
     "branch": "sacred",
-    "col": 25,
-    "row": 1,
+    "col": 23,
+    "row": 0,
     "palette": [
       "#b91c1c",
       "#f59e0b",
