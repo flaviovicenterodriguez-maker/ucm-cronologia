@@ -5,7 +5,8 @@
     "number": 1,
     "name": "Seekest Thou the Road",
     "runtime": 40,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/538/1345263.jpg"
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/538/1345263.jpg",
+    "avgRating": 7.4
   },
   {
     "id": "agatha-all-along-s1e2",
@@ -13,7 +14,8 @@
     "number": 2,
     "name": "Circle Sewn with Fate Unlock Thy Hidden Gate",
     "runtime": 42,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/538/1345266.jpg"
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/538/1345266.jpg",
+    "avgRating": 7.3
   },
   {
     "id": "agatha-all-along-s1e3",
@@ -21,7 +23,8 @@
     "number": 3,
     "name": "Through Many Miles of Tricks and Trials",
     "runtime": 36,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/538/1345267.jpg"
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/538/1345267.jpg",
+    "avgRating": 7.2
   },
   {
     "id": "agatha-all-along-s1e4",
@@ -29,7 +32,8 @@
     "number": 4,
     "name": "If I Can't Reach You Let My Song Teach You",
     "runtime": 41,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/538/1345268.jpg"
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/538/1345268.jpg",
+    "avgRating": 7.4
   },
   {
     "id": "agatha-all-along-s1e5",
@@ -37,7 +41,8 @@
     "number": 5,
     "name": "Darkest Hour, Wake Thy Power",
     "runtime": 30,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/538/1347210.jpg"
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/538/1347210.jpg",
+    "avgRating": 7.5
   },
   {
     "id": "agatha-all-along-s1e6",
@@ -45,7 +50,8 @@
     "number": 6,
     "name": "Familiar by Thy Side",
     "runtime": 47,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/539/1349072.jpg"
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/539/1349072.jpg",
+    "avgRating": 7.4
   },
   {
     "id": "agatha-all-along-s1e7",
@@ -53,7 +59,8 @@
     "number": 7,
     "name": "Death's Hand in Mine",
     "runtime": 35,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/540/1351488.jpg"
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/540/1351488.jpg",
+    "avgRating": 8
   },
   {
     "id": "agatha-all-along-s1e8",
@@ -61,7 +68,8 @@
     "number": 8,
     "name": "Follow Me My Friend To Glory at the End",
     "runtime": 46,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/541/1354119.jpg"
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/541/1354119.jpg",
+    "avgRating": 8.2
   },
   {
     "id": "agatha-all-along-s1e9",
@@ -69,6 +77,7 @@
     "number": 9,
     "name": "Maiden Mother Crone",
     "runtime": 42,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/541/1354120.jpg"
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/541/1354120.jpg",
+    "avgRating": 8.1
   }
 ]

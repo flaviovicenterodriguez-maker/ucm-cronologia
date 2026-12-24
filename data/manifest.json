@@ -1,10 +1,10 @@
 {
   "title": "UCM · Cronología Completa",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "updatedAt": "2026-12-24",
-  "totalEntries": 60,
+  "totalEntries": 68,
   "counts": {
-    "movies": 39,
+    "movies": 47,
     "series": 19,
     "specials": 2
   },
@@ -14,6 +14,7 @@
     "/data/saga-infinito/fase-3.json",
     "/data/saga-multiverso/fase-4.json",
     "/data/saga-multiverso/fase-5.json",
-    "/data/saga-multiverso/fase-6.json"
+    "/data/saga-multiverso/fase-6.json",
+    "/data/multiverso-xmen/tierra-10005.json"
   ]
 }

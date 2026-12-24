@@ -1,0 +1,724 @@
+[
+  {
+    "id": "x-men-first-class",
+    "order": 4,
+    "title": "X-Men: Primera generación",
+    "original": "X-Men: First Class",
+    "type": "movie",
+    "importance": "recomendada",
+    "episodes": null,
+    "runtimeMin": 131,
+    "chronoYear": "1962 (Tierra-10005)",
+    "releaseYear": 2011,
+    "phase": "Línea X-Men (Tierra-10005)",
+    "saga": "Multiverso Mutante (Tierra-10005)",
+    "universe": "Tierra-10005",
+    "branch": "xmen",
+    "col": 2,
+    "row": 4,
+    "palette": [
+      "#eab308",
+      "#1d4ed8",
+      "#0f172a"
+    ],
+    "poster": "/posters/x-men-first-class.webp",
+    "prev": [],
+    "next": [
+      "x-men-2000"
+    ],
+    "synopsis": "En plena Crisis de los Misiles de 1962, Charles Xavier y Erik Lehnsherr reúnen a los primeros jóvenes mutantes para frenar al Club Fuego Infernal.",
+    "note": "Explora el origen de la amistad y rivalidad entre el Profesor X y Magneto en el universo mutante Tierra-10005.",
+    "mcuImpact": "Cimenta la historia de los mutantes y la dualidad entre Charles Xavier y Magneto que conecta con la saga multiversal.",
+    "keyCharacters": [
+      "Charles Xavier",
+      "Magneto",
+      "Mística",
+      "Bestia"
+    ],
+    "mediaSource": {
+      "imdbQuery": "X-Men First Class 2011",
+      "imdbId": "tt1270798",
+      "wikiSlug": "X-Men:_First_Class"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming dentro de la colección X-Men en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
+    },
+    "ratings": {
+      "imdb": 7.7,
+      "rt": 86,
+      "metacritic": 65
+    },
+    "rentOn": {
+      "note": "Precios orientativos de alquiler y compra digital en España (HD/4K)",
+      "offers": [
+        {
+          "store": "Apple TV",
+          "color": "#111827",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://tv.apple.com/es/search?term=X-Men%3A%20Primera%20generaci%C3%B3n"
+        },
+        {
+          "store": "Prime Video",
+          "color": "#0078b8",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.primevideo.com/search?phrase=X-Men%3A%20Primera%20generaci%C3%B3n"
+        },
+        {
+          "store": "Google TV",
+          "color": "#0f766e",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://play.google.com/store/search?q=X-Men%3A%20Primera%20generaci%C3%B3n&c=movies"
+        },
+        {
+          "store": "Rakuten TV",
+          "color": "#b45309",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.rakuten.tv/es/search?q=X-Men%3A%20Primera%20generaci%C3%B3n"
+        }
+      ]
+    }
+  },
+  {
+    "id": "x-men-2000",
+    "order": 7,
+    "title": "X-Men",
+    "original": "X-Men",
+    "type": "movie",
+    "importance": "imprescindible",
+    "episodes": null,
+    "runtimeMin": 104,
+    "chronoYear": "2000 (Tierra-10005)",
+    "releaseYear": 2000,
+    "phase": "Línea X-Men (Tierra-10005)",
+    "saga": "Multiverso Mutante (Tierra-10005)",
+    "universe": "Tierra-10005",
+    "branch": "xmen",
+    "col": 5,
+    "row": 4,
+    "palette": [
+      "#ca8a04",
+      "#334155",
+      "#090d16"
+    ],
+    "poster": "/posters/x-men-2000.webp",
+    "prev": [
+      "x-men-first-class"
+    ],
+    "next": [
+      "x2-x-men-united"
+    ],
+    "synopsis": "En un mundo que teme y desconfía de los mutantes, Lobezno y Pícara se unen a la escuela de Charles Xavier para detener el plan de Magneto en la isla de la Libertad.",
+    "note": "Es la primera presentación del equipo clásico de X-Men en Tierra-10005, cuyo reparto regresa en Avengers: Doomsday.",
+    "mcuImpact": "Presenta a Logan, Charles Xavier, Magneto, Cíclope, Tormenta y Mística como pilares del legado mutante en el Multiverso.",
+    "keyCharacters": [
+      "Logan",
+      "Charles Xavier",
+      "Magneto",
+      "Cíclope",
+      "Tormenta"
+    ],
+    "mediaSource": {
+      "imdbQuery": "X-Men 2000",
+      "imdbId": "tt0120903",
+      "wikiSlug": "X-Men_(film)"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming dentro de la colección X-Men en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
+    },
+    "ratings": {
+      "imdb": 7.3,
+      "rt": 82,
+      "metacritic": 64
+    },
+    "rentOn": {
+      "note": "Precios orientativos de alquiler y compra digital en España (HD/4K)",
+      "offers": [
+        {
+          "store": "Apple TV",
+          "color": "#111827",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://tv.apple.com/es/search?term=X-Men"
+        },
+        {
+          "store": "Prime Video",
+          "color": "#0078b8",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.primevideo.com/search?phrase=X-Men"
+        },
+        {
+          "store": "Google TV",
+          "color": "#0f766e",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://play.google.com/store/search?q=X-Men&c=movies"
+        },
+        {
+          "store": "Rakuten TV",
+          "color": "#b45309",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.rakuten.tv/es/search?q=X-Men"
+        }
+      ]
+    }
+  },
+  {
+    "id": "x2-x-men-united",
+    "order": 8,
+    "title": "X-Men 2",
+    "original": "X2: X-Men United",
+    "type": "movie",
+    "importance": "imprescindible",
+    "episodes": null,
+    "runtimeMin": 134,
+    "chronoYear": "2003 (Tierra-10005)",
+    "releaseYear": 2003,
+    "phase": "Línea X-Men (Tierra-10005)",
+    "saga": "Multiverso Mutante (Tierra-10005)",
+    "universe": "Tierra-10005",
+    "branch": "xmen",
+    "col": 8,
+    "row": 4,
+    "palette": [
+      "#1e3a8a",
+      "#eab308",
+      "#090d16"
+    ],
+    "poster": "/posters/x2-x-men-united.webp",
+    "prev": [
+      "x-men-2000"
+    ],
+    "next": [
+      "x-men-last-stand"
+    ],
+    "synopsis": "Cuando un misterioso mutante asalta la Casa Blanca, los X-Men se ven obligados a aliarse con Magneto para frenar la cruzada de William Stryker contra toda su especie.",
+    "note": "Considerada la cima de la trilogía original de Tierra-10005 e introduce a Rondador Nocturno en acción real.",
+    "mcuImpact": "Reúne a Rondador Nocturno, Mística, Cíclope, Xavier y Magneto, personajes clave confirmados rumbo a Avengers: Doomsday.",
+    "keyCharacters": [
+      "Logan",
+      "Rondador Nocturno",
+      "Charles Xavier",
+      "Magneto",
+      "Jean Grey"
+    ],
+    "mediaSource": {
+      "imdbQuery": "X2 X-Men United 2003",
+      "imdbId": "tt0290334",
+      "wikiSlug": "X2_(film)"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming dentro de la colección X-Men en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
+    },
+    "ratings": {
+      "imdb": 7.4,
+      "rt": 85,
+      "metacritic": 68
+    },
+    "rentOn": {
+      "note": "Precios orientativos de alquiler y compra digital en España (HD/4K)",
+      "offers": [
+        {
+          "store": "Apple TV",
+          "color": "#111827",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://tv.apple.com/es/search?term=X-Men%202"
+        },
+        {
+          "store": "Prime Video",
+          "color": "#0078b8",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.primevideo.com/search?phrase=X-Men%202"
+        },
+        {
+          "store": "Google TV",
+          "color": "#0f766e",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://play.google.com/store/search?q=X-Men%202&c=movies"
+        },
+        {
+          "store": "Rakuten TV",
+          "color": "#b45309",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.rakuten.tv/es/search?q=X-Men%202"
+        }
+      ]
+    }
+  },
+  {
+    "id": "x-men-last-stand",
+    "order": 9,
+    "title": "X-Men: La decisión final",
+    "original": "X-Men: The Last Stand",
+    "type": "movie",
+    "importance": "recomendada",
+    "episodes": null,
+    "runtimeMin": 104,
+    "chronoYear": "2006 (Tierra-10005)",
+    "releaseYear": 2006,
+    "phase": "Línea X-Men (Tierra-10005)",
+    "saga": "Multiverso Mutante (Tierra-10005)",
+    "universe": "Tierra-10005",
+    "branch": "xmen",
+    "col": 11,
+    "row": 4,
+    "palette": [
+      "#991b1b",
+      "#ca8a04",
+      "#18181b"
+    ],
+    "poster": "/posters/x-men-last-stand.webp",
+    "prev": [
+      "x2-x-men-united"
+    ],
+    "next": [
+      "x-men-days-of-future-past"
+    ],
+    "synopsis": "El hallazgo de una cura para el gen mutante divide a la humanidad mientras el descontrolado poder del Fénix Oscuro de Jean Grey desata la guerra total.",
+    "note": "Cierra la trilogía clásica de Fox e introduce al Bestia interpretado por Kelsey Grammer.",
+    "mcuImpact": "Bestia regresa con este mismo diseño clásico en la escena poscréditos de The Marvels conectando ambos universos.",
+    "keyCharacters": [
+      "Bestia",
+      "Jean Grey",
+      "Logan",
+      "Charles Xavier",
+      "Magneto"
+    ],
+    "mediaSource": {
+      "imdbQuery": "X-Men The Last Stand 2006",
+      "imdbId": "tt0376994",
+      "wikiSlug": "X-Men:_The_Last_Stand"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming dentro de la colección X-Men en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
+    },
+    "ratings": {
+      "imdb": 6.6,
+      "rt": 57,
+      "metacritic": 58
+    },
+    "rentOn": {
+      "note": "Precios orientativos de alquiler y compra digital en España (HD/4K)",
+      "offers": [
+        {
+          "store": "Apple TV",
+          "color": "#111827",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://tv.apple.com/es/search?term=X-Men%3A%20La%20decisi%C3%B3n%20final"
+        },
+        {
+          "store": "Prime Video",
+          "color": "#0078b8",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.primevideo.com/search?phrase=X-Men%3A%20La%20decisi%C3%B3n%20final"
+        },
+        {
+          "store": "Google TV",
+          "color": "#0f766e",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://play.google.com/store/search?q=X-Men%3A%20La%20decisi%C3%B3n%20final&c=movies"
+        },
+        {
+          "store": "Rakuten TV",
+          "color": "#b45309",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.rakuten.tv/es/search?q=X-Men%3A%20La%20decisi%C3%B3n%20final"
+        }
+      ]
+    }
+  },
+  {
+    "id": "x-men-days-of-future-past",
+    "order": 18,
+    "title": "X-Men: Días del futuro pasado",
+    "original": "X-Men: Days of Future Past",
+    "type": "movie",
+    "importance": "imprescindible",
+    "episodes": null,
+    "runtimeMin": 132,
+    "chronoYear": "1973 / 2023 (Tierra-10005)",
+    "releaseYear": 2014,
+    "phase": "Línea X-Men (Tierra-10005)",
+    "saga": "Multiverso Mutante (Tierra-10005)",
+    "universe": "Tierra-10005",
+    "branch": "xmen",
+    "col": 14,
+    "row": 4,
+    "palette": [
+      "#1d4ed8",
+      "#b45309",
+      "#090d16"
+    ],
+    "poster": "/posters/x-men-days-of-future-past.webp",
+    "prev": [
+      "x-men-last-stand"
+    ],
+    "next": [
+      "deadpool-1",
+      "avengers-doomsday"
+    ],
+    "synopsis": "Ante el exterminio mutante a manos de los Centinelas, la conciencia de Lobezno viaja a 1973 para reunir a las versiones jóvenes de Xavier y Magneto y reescribir la historia.",
+    "note": "Une las dos generaciones de X-Men y reinicia la línea temporal de Tierra-10005.",
+    "mcuImpact": "Establece el viaje temporal mutante y deja intacto al equipo clásico para su gran salto hacia Avengers: Doomsday.",
+    "keyCharacters": [
+      "Logan",
+      "Charles Xavier",
+      "Magneto",
+      "Mística",
+      "Bestia"
+    ],
+    "mediaSource": {
+      "imdbQuery": "X-Men Days of Future Past 2014",
+      "imdbId": "tt1877832",
+      "wikiSlug": "X-Men:_Days_of_Future_Past"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming dentro de la colección X-Men en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
+    },
+    "ratings": {
+      "imdb": 7.9,
+      "rt": 90,
+      "metacritic": 75
+    },
+    "rentOn": {
+      "note": "Precios orientativos de alquiler y compra digital en España (HD/4K)",
+      "offers": [
+        {
+          "store": "Apple TV",
+          "color": "#111827",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://tv.apple.com/es/search?term=X-Men%3A%20D%C3%ADas%20del%20futuro%20pasado"
+        },
+        {
+          "store": "Prime Video",
+          "color": "#0078b8",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.primevideo.com/search?phrase=X-Men%3A%20D%C3%ADas%20del%20futuro%20pasado"
+        },
+        {
+          "store": "Google TV",
+          "color": "#0f766e",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://play.google.com/store/search?q=X-Men%3A%20D%C3%ADas%20del%20futuro%20pasado&c=movies"
+        },
+        {
+          "store": "Rakuten TV",
+          "color": "#b45309",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.rakuten.tv/es/search?q=X-Men%3A%20D%C3%ADas%20del%20futuro%20pasado"
+        }
+      ]
+    }
+  },
+  {
+    "id": "deadpool-1",
+    "order": 25,
+    "title": "Deadpool",
+    "original": "Deadpool",
+    "type": "movie",
+    "importance": "imprescindible",
+    "episodes": null,
+    "runtimeMin": 108,
+    "chronoYear": "2016 (Tierra-10005)",
+    "releaseYear": 2016,
+    "phase": "Línea X-Men (Tierra-10005)",
+    "saga": "Multiverso Mutante (Tierra-10005)",
+    "universe": "Tierra-10005",
+    "branch": "xmen",
+    "col": 17,
+    "row": 4,
+    "palette": [
+      "#b91c1c",
+      "#18181b",
+      "#7f1d1d"
+    ],
+    "poster": "/posters/deadpool-1.webp",
+    "prev": [
+      "x-men-days-of-future-past"
+    ],
+    "next": [
+      "deadpool-2"
+    ],
+    "synopsis": "Tras someterse a un experimento clandestino que le otorga un factor curativo acelerado, el mercenario Wade Wilson adopta la identidad de Deadpool para cazar a su creador.",
+    "note": "Se sitúa en la línea temporal revisada de Tierra-10005 tras Días del futuro pasado.",
+    "mcuImpact": "Presenta al antihéroe que romperá la barrera del Multiverso entre Fox y Marvel Studios.",
+    "keyCharacters": [
+      "Wade Wilson",
+      "Vanessa",
+      "Coloso",
+      "Negasonic"
+    ],
+    "mediaSource": {
+      "imdbQuery": "Deadpool 2016",
+      "imdbId": "tt1431045",
+      "wikiSlug": "Deadpool_(film)"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming dentro de la colección X-Men en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
+    },
+    "ratings": {
+      "imdb": 8,
+      "rt": 85,
+      "metacritic": 65
+    },
+    "rentOn": {
+      "note": "Precios orientativos de alquiler y compra digital en España (HD/4K)",
+      "offers": [
+        {
+          "store": "Apple TV",
+          "color": "#111827",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://tv.apple.com/es/search?term=Deadpool"
+        },
+        {
+          "store": "Prime Video",
+          "color": "#0078b8",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.primevideo.com/search?phrase=Deadpool"
+        },
+        {
+          "store": "Google TV",
+          "color": "#0f766e",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://play.google.com/store/search?q=Deadpool&c=movies"
+        },
+        {
+          "store": "Rakuten TV",
+          "color": "#b45309",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.rakuten.tv/es/search?q=Deadpool"
+        }
+      ]
+    }
+  },
+  {
+    "id": "deadpool-2",
+    "order": 32,
+    "title": "Deadpool 2",
+    "original": "Deadpool 2",
+    "type": "movie",
+    "importance": "imprescindible",
+    "episodes": null,
+    "runtimeMin": 119,
+    "chronoYear": "2018 (Tierra-10005)",
+    "releaseYear": 2018,
+    "phase": "Línea X-Men (Tierra-10005)",
+    "saga": "Multiverso Mutante (Tierra-10005)",
+    "universe": "Tierra-10005",
+    "branch": "xmen",
+    "col": 19,
+    "row": 4,
+    "palette": [
+      "#991b1b",
+      "#eab308",
+      "#0f172a"
+    ],
+    "poster": "/posters/deadpool-2.webp",
+    "prev": [
+      "deadpool-1"
+    ],
+    "next": [
+      "logan-2017"
+    ],
+    "synopsis": "Wade Wilson forma la X-Force para proteger a un joven mutante de Cable, un soldado cibernético venido del futuro dispuesto a todo para cambiar su tragedia.",
+    "note": "Su dispositivo temporal de Cable explica por qué la AVT vigila de cerca a Wade Wilson en Deadpool y Lobezno.",
+    "mcuImpact": "Dejada directamente la escena poscréditos de saltos temporales que enlaza con la Autoridad de Variación Temporal.",
+    "keyCharacters": [
+      "Wade Wilson",
+      "Cable",
+      "Domino",
+      "Coloso"
+    ],
+    "mediaSource": {
+      "imdbQuery": "Deadpool 2 2018",
+      "imdbId": "tt5463162",
+      "wikiSlug": "Deadpool_2"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming dentro de la colección X-Men en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
+    },
+    "ratings": {
+      "imdb": 7.6,
+      "rt": 84,
+      "metacritic": 66
+    },
+    "rentOn": {
+      "note": "Precios orientativos de alquiler y compra digital en España (HD/4K)",
+      "offers": [
+        {
+          "store": "Apple TV",
+          "color": "#111827",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://tv.apple.com/es/search?term=Deadpool%202"
+        },
+        {
+          "store": "Prime Video",
+          "color": "#0078b8",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.primevideo.com/search?phrase=Deadpool%202"
+        },
+        {
+          "store": "Google TV",
+          "color": "#0f766e",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://play.google.com/store/search?q=Deadpool%202&c=movies"
+        },
+        {
+          "store": "Rakuten TV",
+          "color": "#b45309",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.rakuten.tv/es/search?q=Deadpool%202"
+        }
+      ]
+    }
+  },
+  {
+    "id": "logan-2017",
+    "order": 61,
+    "title": "Logan",
+    "original": "Logan",
+    "type": "movie",
+    "importance": "imprescindible",
+    "episodes": null,
+    "runtimeMin": 137,
+    "chronoYear": "2029 (Futuro Tierra-10005)",
+    "releaseYear": 2017,
+    "phase": "Línea X-Men (Tierra-10005)",
+    "saga": "Multiverso Mutante (Tierra-10005)",
+    "universe": "Tierra-10005",
+    "branch": "xmen",
+    "col": 22,
+    "row": 4,
+    "palette": [
+      "#78350f",
+      "#d97706",
+      "#18181b"
+    ],
+    "poster": "/posters/logan-2017.webp",
+    "prev": [
+      "deadpool-2"
+    ],
+    "next": [
+      "deadpool-and-wolverine"
+    ],
+    "synopsis": "En un futuro crepuscular de 2029, un envejecido Lobezno cuida a Charles Xavier mientras protege a Laura, una joven mutante clonada con sus mismos poderes.",
+    "note": "La muerte de Logan en este futuro es el detonante exacto de la trama del Ser Ancla en Deadpool y Lobezno.",
+    "mcuImpact": "Introduce a Laura (X-23) y sella el destino de Tierra-10005 antes de la intervención de Deadpool y la AVT.",
+    "keyCharacters": [
+      "Logan",
+      "Charles Xavier",
+      "Laura / X-23"
+    ],
+    "mediaSource": {
+      "imdbQuery": "Logan 2017",
+      "imdbId": "tt3315342",
+      "wikiSlug": "Logan_(film)"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming dentro de la colección X-Men en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
+    },
+    "ratings": {
+      "imdb": 8.1,
+      "rt": 93,
+      "metacritic": 77
+    },
+    "rentOn": {
+      "note": "Precios orientativos de alquiler y compra digital en España (HD/4K)",
+      "offers": [
+        {
+          "store": "Apple TV",
+          "color": "#111827",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://tv.apple.com/es/search?term=Logan"
+        },
+        {
+          "store": "Prime Video",
+          "color": "#0078b8",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.primevideo.com/search?phrase=Logan"
+        },
+        {
+          "store": "Google TV",
+          "color": "#0f766e",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://play.google.com/store/search?q=Logan&c=movies"
+        },
+        {
+          "store": "Rakuten TV",
+          "color": "#b45309",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.rakuten.tv/es/search?q=Logan"
+        }
+      ]
+    }
+  }
+]

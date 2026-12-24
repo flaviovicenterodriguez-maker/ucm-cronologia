@@ -5,7 +5,8 @@
     "number": 1,
     "name": "A Normal Amount of Rage",
     "runtime": 38,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/426/1067126.jpg"
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/426/1067126.jpg",
+    "avgRating": 7.2
   },
   {
     "id": "she-hulk-s1e2",
@@ -13,7 +14,8 @@
     "number": 2,
     "name": "Superhuman Law",
     "runtime": 28,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/426/1067127.jpg"
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/426/1067127.jpg",
+    "avgRating": 6.9
   },
   {
     "id": "she-hulk-s1e3",
@@ -21,7 +23,8 @@
     "number": 3,
     "name": "The People vs. Emil Blonsky",
     "runtime": 35,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/426/1067128.jpg"
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/426/1067128.jpg",
+    "avgRating": 7
   },
   {
     "id": "she-hulk-s1e4",
@@ -29,7 +32,8 @@
     "number": 4,
     "name": "Is This Not Real Magic?",
     "runtime": 34,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/426/1067129.jpg"
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/426/1067129.jpg",
+    "avgRating": 6.9
   },
   {
     "id": "she-hulk-s1e5",
@@ -37,7 +41,8 @@
     "number": 5,
     "name": "Mean, Green, and Straight Poured into These Jeans",
     "runtime": 31,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/426/1067130.jpg"
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/426/1067130.jpg",
+    "avgRating": 6.6
   },
   {
     "id": "she-hulk-s1e6",
@@ -45,7 +50,8 @@
     "number": 6,
     "name": "Just Jen",
     "runtime": 29,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/426/1067131.jpg"
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/426/1067131.jpg",
+    "avgRating": 6.6
   },
   {
     "id": "she-hulk-s1e7",
@@ -53,7 +59,8 @@
     "number": 7,
     "name": "The Retreat",
     "runtime": 32,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/426/1067132.jpg"
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/426/1067132.jpg",
+    "avgRating": 6.9
   },
   {
     "id": "she-hulk-s1e8",
@@ -61,7 +68,8 @@
     "number": 8,
     "name": "Ribbit and Rip it",
     "runtime": 34,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/424/1062318.jpg"
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/424/1062318.jpg",
+    "avgRating": 7.6
   },
   {
     "id": "she-hulk-s1e9",
@@ -69,6 +77,7 @@
     "number": 9,
     "name": "Whose Show Is This?",
     "runtime": 35,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/426/1065612.jpg"
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/426/1065612.jpg",
+    "avgRating": 6.7
   }
 ]

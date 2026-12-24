@@ -52,11 +52,15 @@
       "imdb": 7.4,
       "rt": 86,
       "metacritic": 72
+    },
+    "rentOn": {
+      "note": "Exclusiva de suscripción Disney+ (sin alquiler individual en España)",
+      "offers": []
     }
   },
   {
     "id": "fantastic-four-first-steps",
-    "order": 4,
+    "order": 5,
     "title": "Los Cuatro Fantásticos: Primeros pasos",
     "original": "The Fantastic Four: First Steps",
     "type": "movie",
@@ -108,11 +112,44 @@
       "imdb": 7.2,
       "rt": 87,
       "metacritic": 65
+    },
+    "rentOn": {
+      "note": "Precios orientativos de alquiler y compra digital en España (HD/4K)",
+      "offers": [
+        {
+          "store": "Apple TV",
+          "color": "#111827",
+          "rent": "4,99 €",
+          "buy": "14,99 €",
+          "url": "https://tv.apple.com/es/search?term=Los%20Cuatro%20Fant%C3%A1sticos%3A%20Primeros%20pasos"
+        },
+        {
+          "store": "Prime Video",
+          "color": "#0078b8",
+          "rent": "4,99 €",
+          "buy": "14,99 €",
+          "url": "https://www.primevideo.com/search?phrase=Los%20Cuatro%20Fant%C3%A1sticos%3A%20Primeros%20pasos"
+        },
+        {
+          "store": "Google TV",
+          "color": "#0f766e",
+          "rent": "4,99 €",
+          "buy": "14,99 €",
+          "url": "https://play.google.com/store/search?q=Los%20Cuatro%20Fant%C3%A1sticos%3A%20Primeros%20pasos&c=movies"
+        },
+        {
+          "store": "Rakuten TV",
+          "color": "#b45309",
+          "rent": "4,99 €",
+          "buy": "14,99 €",
+          "url": "https://www.rakuten.tv/es/search?q=Los%20Cuatro%20Fant%C3%A1sticos%3A%20Primeros%20pasos"
+        }
+      ]
     }
   },
   {
     "id": "vision-quest",
-    "order": 57,
+    "order": 65,
     "title": "VisionQuest",
     "original": "VisionQuest",
     "type": "series",
@@ -166,11 +203,15 @@
       "imdb": null,
       "rt": null,
       "metacritic": null
+    },
+    "rentOn": {
+      "note": "Exclusiva de suscripción Disney+ (sin alquiler individual en España)",
+      "offers": []
     }
   },
   {
     "id": "spider-man-brand-new-day",
-    "order": 58,
+    "order": 66,
     "title": "Spider-Man: Brand New Day",
     "original": "Spider-Man: Brand New Day",
     "type": "movie",
@@ -224,11 +265,15 @@
       "imdb": null,
       "rt": null,
       "metacritic": null
+    },
+    "rentOn": {
+      "note": "Alquiler digital disponible tras su estreno en cines",
+      "offers": []
     }
   },
   {
     "id": "wonder-man",
-    "order": 59,
+    "order": 67,
     "title": "Wonder Man",
     "original": "Wonder Man",
     "type": "series",
@@ -278,11 +323,15 @@
       "imdb": 7.3,
       "rt": 84,
       "metacritic": 68
+    },
+    "rentOn": {
+      "note": "Exclusiva de suscripción Disney+ (sin alquiler individual en España)",
+      "offers": []
     }
   },
   {
     "id": "avengers-doomsday",
-    "order": 60,
+    "order": 68,
     "title": "Avengers: Doomsday",
     "original": "Avengers: Doomsday",
     "type": "movie",
@@ -309,7 +358,8 @@
       "deadpool-and-wolverine",
       "thunderbolts",
       "vision-quest",
-      "spider-man-brand-new-day"
+      "spider-man-brand-new-day",
+      "x-men-days-of-future-past"
     ],
     "next": [],
     "synopsis": "Las realidades del Multiverso chocan cuando el Doctor Doom emerge como la mayor amenaza existencial, forzando la unión de héroes de múltiples Tierras.",
@@ -339,6 +389,10 @@
       "imdb": null,
       "rt": null,
       "metacritic": null
+    },
+    "rentOn": {
+      "note": "Alquiler digital disponible tras su estreno en cines",
+      "offers": []
     }
   }
 ]

@@ -56,11 +56,44 @@
       "imdb": 6.9,
       "rt": 80,
       "metacritic": 66
+    },
+    "rentOn": {
+      "note": "Precios orientativos de alquiler y compra digital en España (HD/4K)",
+      "offers": [
+        {
+          "store": "Apple TV",
+          "color": "#111827",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://tv.apple.com/es/search?term=Capit%C3%A1n%20Am%C3%A9rica%3A%20El%20primer%20vengador"
+        },
+        {
+          "store": "Prime Video",
+          "color": "#0078b8",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.primevideo.com/search?phrase=Capit%C3%A1n%20Am%C3%A9rica%3A%20El%20primer%20vengador"
+        },
+        {
+          "store": "Google TV",
+          "color": "#0f766e",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://play.google.com/store/search?q=Capit%C3%A1n%20Am%C3%A9rica%3A%20El%20primer%20vengador&c=movies"
+        },
+        {
+          "store": "Rakuten TV",
+          "color": "#b45309",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.rakuten.tv/es/search?q=Capit%C3%A1n%20Am%C3%A9rica%3A%20El%20primer%20vengador"
+        }
+      ]
     }
   },
   {
     "id": "iron-man",
-    "order": 6,
+    "order": 10,
     "title": "Iron Man",
     "original": "Iron Man",
     "type": "movie",
@@ -116,11 +149,44 @@
       "imdb": 7.9,
       "rt": 94,
       "metacritic": 79
+    },
+    "rentOn": {
+      "note": "Precios orientativos de alquiler y compra digital en España (HD/4K)",
+      "offers": [
+        {
+          "store": "Apple TV",
+          "color": "#111827",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://tv.apple.com/es/search?term=Iron%20Man"
+        },
+        {
+          "store": "Prime Video",
+          "color": "#0078b8",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.primevideo.com/search?phrase=Iron%20Man"
+        },
+        {
+          "store": "Google TV",
+          "color": "#0f766e",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://play.google.com/store/search?q=Iron%20Man&c=movies"
+        },
+        {
+          "store": "Rakuten TV",
+          "color": "#b45309",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.rakuten.tv/es/search?q=Iron%20Man"
+        }
+      ]
     }
   },
   {
     "id": "iron-man-2",
-    "order": 7,
+    "order": 11,
     "title": "Iron Man 2",
     "original": "Iron Man 2",
     "type": "movie",
@@ -174,11 +240,44 @@
       "imdb": 6.9,
       "rt": 72,
       "metacritic": 57
+    },
+    "rentOn": {
+      "note": "Precios orientativos de alquiler y compra digital en España (HD/4K)",
+      "offers": [
+        {
+          "store": "Apple TV",
+          "color": "#111827",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://tv.apple.com/es/search?term=Iron%20Man%202"
+        },
+        {
+          "store": "Prime Video",
+          "color": "#0078b8",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.primevideo.com/search?phrase=Iron%20Man%202"
+        },
+        {
+          "store": "Google TV",
+          "color": "#0f766e",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://play.google.com/store/search?q=Iron%20Man%202&c=movies"
+        },
+        {
+          "store": "Rakuten TV",
+          "color": "#b45309",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.rakuten.tv/es/search?q=Iron%20Man%202"
+        }
+      ]
     }
   },
   {
     "id": "incredible-hulk",
-    "order": 8,
+    "order": 12,
     "title": "El increíble Hulk",
     "original": "The Incredible Hulk",
     "type": "movie",
@@ -231,11 +330,44 @@
       "imdb": 6.6,
       "rt": 68,
       "metacritic": 61
+    },
+    "rentOn": {
+      "note": "Precios orientativos de alquiler y compra digital en España (HD/4K)",
+      "offers": [
+        {
+          "store": "Apple TV",
+          "color": "#111827",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://tv.apple.com/es/search?term=El%20incre%C3%ADble%20Hulk"
+        },
+        {
+          "store": "Prime Video",
+          "color": "#0078b8",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.primevideo.com/search?phrase=El%20incre%C3%ADble%20Hulk"
+        },
+        {
+          "store": "Google TV",
+          "color": "#0f766e",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://play.google.com/store/search?q=El%20incre%C3%ADble%20Hulk&c=movies"
+        },
+        {
+          "store": "Rakuten TV",
+          "color": "#b45309",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.rakuten.tv/es/search?q=El%20incre%C3%ADble%20Hulk"
+        }
+      ]
     }
   },
   {
     "id": "thor",
-    "order": 9,
+    "order": 13,
     "title": "Thor",
     "original": "Thor",
     "type": "movie",
@@ -289,11 +421,44 @@
       "imdb": 7,
       "rt": 77,
       "metacritic": 57
+    },
+    "rentOn": {
+      "note": "Precios orientativos de alquiler y compra digital en España (HD/4K)",
+      "offers": [
+        {
+          "store": "Apple TV",
+          "color": "#111827",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://tv.apple.com/es/search?term=Thor"
+        },
+        {
+          "store": "Prime Video",
+          "color": "#0078b8",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.primevideo.com/search?phrase=Thor"
+        },
+        {
+          "store": "Google TV",
+          "color": "#0f766e",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://play.google.com/store/search?q=Thor&c=movies"
+        },
+        {
+          "store": "Rakuten TV",
+          "color": "#b45309",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.rakuten.tv/es/search?q=Thor"
+        }
+      ]
     }
   },
   {
     "id": "avengers",
-    "order": 10,
+    "order": 14,
     "title": "Los Vengadores",
     "original": "The Avengers",
     "type": "movie",
@@ -350,6 +515,39 @@
       "imdb": 8,
       "rt": 91,
       "metacritic": 69
+    },
+    "rentOn": {
+      "note": "Precios orientativos de alquiler y compra digital en España (HD/4K)",
+      "offers": [
+        {
+          "store": "Apple TV",
+          "color": "#111827",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://tv.apple.com/es/search?term=Los%20Vengadores"
+        },
+        {
+          "store": "Prime Video",
+          "color": "#0078b8",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.primevideo.com/search?phrase=Los%20Vengadores"
+        },
+        {
+          "store": "Google TV",
+          "color": "#0f766e",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://play.google.com/store/search?q=Los%20Vengadores&c=movies"
+        },
+        {
+          "store": "Rakuten TV",
+          "color": "#b45309",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.rakuten.tv/es/search?q=Los%20Vengadores"
+        }
+      ]
     }
   }
 ]

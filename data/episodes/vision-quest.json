@@ -5,7 +5,8 @@
     "number": 1,
     "name": "No Strings",
     "runtime": 53,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/646/1615067.jpg"
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/646/1615067.jpg",
+    "avgRating": 8.2
   },
   {
     "id": "vision-quest-s1e2",
@@ -13,7 +14,8 @@
     "number": 2,
     "name": "Theseus",
     "runtime": 45,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/646/1615068.jpg"
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/646/1615068.jpg",
+    "avgRating": 8.1
   },
   {
     "id": "vision-quest-s1e3",
@@ -21,7 +23,8 @@
     "number": 3,
     "name": "Reboot",
     "runtime": 52,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/646/1617395.jpg"
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/646/1617395.jpg",
+    "avgRating": 8.1
   },
   {
     "id": "vision-quest-s1e4",
@@ -29,7 +32,8 @@
     "number": 4,
     "name": "Malware",
     "runtime": 48,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/646/1617400.jpg"
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/646/1617400.jpg",
+    "avgRating": 8.4
   },
   {
     "id": "vision-quest-s1e5",
@@ -37,7 +41,8 @@
     "number": 5,
     "name": "Firewall",
     "runtime": 46,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/648/1620878.jpg"
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/648/1620878.jpg",
+    "avgRating": 8.3
   },
   {
     "id": "vision-quest-s1e6",
@@ -45,7 +50,8 @@
     "number": 6,
     "name": "Deadlock",
     "runtime": 54,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/648/1620880.jpg"
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/648/1620880.jpg",
+    "avgRating": 8.6
   },
   {
     "id": "vision-quest-s1e7",
@@ -53,7 +59,8 @@
     "number": 7,
     "name": "Immolation",
     "runtime": 62,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/649/1624357.jpg"
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/649/1624357.jpg",
+    "avgRating": 8.3
   },
   {
     "id": "vision-quest-s1e8",
@@ -61,6 +68,7 @@
     "number": 8,
     "name": "Forever",
     "runtime": 69,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/650/1627252.jpg"
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/650/1627252.jpg",
+    "avgRating": 8.5
   }
 ]

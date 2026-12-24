@@ -54,11 +54,30 @@
       "imdb": 7.8,
       "rt": 86,
       "metacritic": 72
+    },
+    "rentOn": {
+      "note": "Temporadas disponibles para compra digital además de suscripción en Disney+",
+      "offers": [
+        {
+          "store": "Apple TV",
+          "color": "#111827",
+          "rent": null,
+          "buy": "14,99 € / temp.",
+          "url": "https://tv.apple.com/es/search?term=Agente%20Carter"
+        },
+        {
+          "store": "Prime Video",
+          "color": "#0078b8",
+          "rent": null,
+          "buy": "14,99 € / temp.",
+          "url": "https://www.primevideo.com/search?phrase=Agente%20Carter"
+        }
+      ]
     }
   },
   {
     "id": "thor-dark-world",
-    "order": 11,
+    "order": 15,
     "title": "Thor: El mundo oscuro",
     "original": "Thor: The Dark World",
     "type": "movie",
@@ -112,11 +131,44 @@
       "imdb": 6.7,
       "rt": 67,
       "metacritic": 54
+    },
+    "rentOn": {
+      "note": "Precios orientativos de alquiler y compra digital en España (HD/4K)",
+      "offers": [
+        {
+          "store": "Apple TV",
+          "color": "#111827",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://tv.apple.com/es/search?term=Thor%3A%20El%20mundo%20oscuro"
+        },
+        {
+          "store": "Prime Video",
+          "color": "#0078b8",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.primevideo.com/search?phrase=Thor%3A%20El%20mundo%20oscuro"
+        },
+        {
+          "store": "Google TV",
+          "color": "#0f766e",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://play.google.com/store/search?q=Thor%3A%20El%20mundo%20oscuro&c=movies"
+        },
+        {
+          "store": "Rakuten TV",
+          "color": "#b45309",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.rakuten.tv/es/search?q=Thor%3A%20El%20mundo%20oscuro"
+        }
+      ]
     }
   },
   {
     "id": "iron-man-3",
-    "order": 12,
+    "order": 16,
     "title": "Iron Man 3",
     "original": "Iron Man 3",
     "type": "movie",
@@ -170,11 +222,44 @@
       "imdb": 7.1,
       "rt": 79,
       "metacritic": 62
+    },
+    "rentOn": {
+      "note": "Precios orientativos de alquiler y compra digital en España (HD/4K)",
+      "offers": [
+        {
+          "store": "Apple TV",
+          "color": "#111827",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://tv.apple.com/es/search?term=Iron%20Man%203"
+        },
+        {
+          "store": "Prime Video",
+          "color": "#0078b8",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.primevideo.com/search?phrase=Iron%20Man%203"
+        },
+        {
+          "store": "Google TV",
+          "color": "#0f766e",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://play.google.com/store/search?q=Iron%20Man%203&c=movies"
+        },
+        {
+          "store": "Rakuten TV",
+          "color": "#b45309",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.rakuten.tv/es/search?q=Iron%20Man%203"
+        }
+      ]
     }
   },
   {
     "id": "cap-winter-soldier",
-    "order": 13,
+    "order": 17,
     "title": "Capitán América: El Soldado de Invierno",
     "original": "Captain America: The Winter Soldier",
     "type": "movie",
@@ -231,11 +316,44 @@
       "imdb": 7.7,
       "rt": 90,
       "metacritic": 70
+    },
+    "rentOn": {
+      "note": "Precios orientativos de alquiler y compra digital en España (HD/4K)",
+      "offers": [
+        {
+          "store": "Apple TV",
+          "color": "#111827",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://tv.apple.com/es/search?term=Capit%C3%A1n%20Am%C3%A9rica%3A%20El%20Soldado%20de%20Invierno"
+        },
+        {
+          "store": "Prime Video",
+          "color": "#0078b8",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.primevideo.com/search?phrase=Capit%C3%A1n%20Am%C3%A9rica%3A%20El%20Soldado%20de%20Invierno"
+        },
+        {
+          "store": "Google TV",
+          "color": "#0f766e",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://play.google.com/store/search?q=Capit%C3%A1n%20Am%C3%A9rica%3A%20El%20Soldado%20de%20Invierno&c=movies"
+        },
+        {
+          "store": "Rakuten TV",
+          "color": "#b45309",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.rakuten.tv/es/search?q=Capit%C3%A1n%20Am%C3%A9rica%3A%20El%20Soldado%20de%20Invierno"
+        }
+      ]
     }
   },
   {
     "id": "daredevil-classic",
-    "order": 14,
+    "order": 19,
     "title": "Daredevil (T1–T3)",
     "original": "Marvel's Daredevil",
     "type": "series",
@@ -290,11 +408,30 @@
       "imdb": 8.6,
       "rt": 92,
       "metacritic": 75
+    },
+    "rentOn": {
+      "note": "Temporadas disponibles para compra digital además de suscripción en Disney+",
+      "offers": [
+        {
+          "store": "Apple TV",
+          "color": "#111827",
+          "rent": null,
+          "buy": "14,99 € / temp.",
+          "url": "https://tv.apple.com/es/search?term=Daredevil%20(T1%E2%80%93T3)"
+        },
+        {
+          "store": "Prime Video",
+          "color": "#0078b8",
+          "rent": null,
+          "buy": "14,99 € / temp.",
+          "url": "https://www.primevideo.com/search?phrase=Daredevil%20(T1%E2%80%93T3)"
+        }
+      ]
     }
   },
   {
     "id": "gotg-1",
-    "order": 15,
+    "order": 20,
     "title": "Guardianes de la Galaxia",
     "original": "Guardians of the Galaxy",
     "type": "movie",
@@ -348,11 +485,44 @@
       "imdb": 8,
       "rt": 92,
       "metacritic": 76
+    },
+    "rentOn": {
+      "note": "Precios orientativos de alquiler y compra digital en España (HD/4K)",
+      "offers": [
+        {
+          "store": "Apple TV",
+          "color": "#111827",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://tv.apple.com/es/search?term=Guardianes%20de%20la%20Galaxia"
+        },
+        {
+          "store": "Prime Video",
+          "color": "#0078b8",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.primevideo.com/search?phrase=Guardianes%20de%20la%20Galaxia"
+        },
+        {
+          "store": "Google TV",
+          "color": "#0f766e",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://play.google.com/store/search?q=Guardianes%20de%20la%20Galaxia&c=movies"
+        },
+        {
+          "store": "Rakuten TV",
+          "color": "#b45309",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.rakuten.tv/es/search?q=Guardianes%20de%20la%20Galaxia"
+        }
+      ]
     }
   },
   {
     "id": "avengers-age-of-ultron",
-    "order": 17,
+    "order": 22,
     "title": "Vengadores: La era de Ultrón",
     "original": "Avengers: Age of Ultron",
     "type": "movie",
@@ -407,11 +577,44 @@
       "imdb": 7.3,
       "rt": 76,
       "metacritic": 66
+    },
+    "rentOn": {
+      "note": "Precios orientativos de alquiler y compra digital en España (HD/4K)",
+      "offers": [
+        {
+          "store": "Apple TV",
+          "color": "#111827",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://tv.apple.com/es/search?term=Vengadores%3A%20La%20era%20de%20Ultr%C3%B3n"
+        },
+        {
+          "store": "Prime Video",
+          "color": "#0078b8",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.primevideo.com/search?phrase=Vengadores%3A%20La%20era%20de%20Ultr%C3%B3n"
+        },
+        {
+          "store": "Google TV",
+          "color": "#0f766e",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://play.google.com/store/search?q=Vengadores%3A%20La%20era%20de%20Ultr%C3%B3n&c=movies"
+        },
+        {
+          "store": "Rakuten TV",
+          "color": "#b45309",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.rakuten.tv/es/search?q=Vengadores%3A%20La%20era%20de%20Ultr%C3%B3n"
+        }
+      ]
     }
   },
   {
     "id": "ant-man",
-    "order": 18,
+    "order": 23,
     "title": "Ant-Man",
     "original": "Ant-Man",
     "type": "movie",
@@ -464,6 +667,39 @@
       "imdb": 7.2,
       "rt": 83,
       "metacritic": 64
+    },
+    "rentOn": {
+      "note": "Precios orientativos de alquiler y compra digital en España (HD/4K)",
+      "offers": [
+        {
+          "store": "Apple TV",
+          "color": "#111827",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://tv.apple.com/es/search?term=Ant-Man"
+        },
+        {
+          "store": "Prime Video",
+          "color": "#0078b8",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.primevideo.com/search?phrase=Ant-Man"
+        },
+        {
+          "store": "Google TV",
+          "color": "#0f766e",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://play.google.com/store/search?q=Ant-Man&c=movies"
+        },
+        {
+          "store": "Rakuten TV",
+          "color": "#b45309",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.rakuten.tv/es/search?q=Ant-Man"
+        }
+      ]
     }
   }
 ]

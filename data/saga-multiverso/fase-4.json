@@ -1,7 +1,7 @@
 [
   {
     "id": "black-widow",
-    "order": 20,
+    "order": 26,
     "title": "Viuda Negra",
     "original": "Black Widow",
     "type": "movie",
@@ -55,11 +55,44 @@
       "imdb": 6.6,
       "rt": 79,
       "metacritic": 68
+    },
+    "rentOn": {
+      "note": "Precios orientativos de alquiler y compra digital en España (HD/4K)",
+      "offers": [
+        {
+          "store": "Apple TV",
+          "color": "#111827",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://tv.apple.com/es/search?term=Viuda%20Negra"
+        },
+        {
+          "store": "Prime Video",
+          "color": "#0078b8",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.primevideo.com/search?phrase=Viuda%20Negra"
+        },
+        {
+          "store": "Google TV",
+          "color": "#0f766e",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://play.google.com/store/search?q=Viuda%20Negra&c=movies"
+        },
+        {
+          "store": "Rakuten TV",
+          "color": "#b45309",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.rakuten.tv/es/search?q=Viuda%20Negra"
+        }
+      ]
     }
   },
   {
     "id": "loki-s1",
-    "order": 28,
+    "order": 35,
     "title": "Loki (Temporada 1)",
     "original": "Loki Season 1",
     "type": "series",
@@ -115,11 +148,15 @@
       "imdb": 8.2,
       "rt": 92,
       "metacritic": 74
+    },
+    "rentOn": {
+      "note": "Exclusiva de suscripción Disney+ (sin alquiler individual en España)",
+      "offers": []
     }
   },
   {
     "id": "what-if",
-    "order": 29,
+    "order": 36,
     "title": "¿Qué pasaría si...? (T1–T3)",
     "original": "What If...?",
     "type": "series",
@@ -170,11 +207,15 @@
       "imdb": 7.4,
       "rt": 89,
       "metacritic": 69
+    },
+    "rentOn": {
+      "note": "Exclusiva de suscripción Disney+ (sin alquiler individual en España)",
+      "offers": []
     }
   },
   {
     "id": "wandavision",
-    "order": 30,
+    "order": 37,
     "title": "Bruja Escarlata y Visión",
     "original": "WandaVision",
     "type": "series",
@@ -230,11 +271,15 @@
       "imdb": 7.9,
       "rt": 92,
       "metacritic": 77
+    },
+    "rentOn": {
+      "note": "Exclusiva de suscripción Disney+ (sin alquiler individual en España)",
+      "offers": []
     }
   },
   {
     "id": "falcon-winter-soldier",
-    "order": 31,
+    "order": 38,
     "title": "Falcon y el Soldado de Invierno",
     "original": "The Falcon and the Winter Soldier",
     "type": "series",
@@ -291,11 +336,15 @@
       "imdb": 7.1,
       "rt": 85,
       "metacritic": 74
+    },
+    "rentOn": {
+      "note": "Exclusiva de suscripción Disney+ (sin alquiler individual en España)",
+      "offers": []
     }
   },
   {
     "id": "shang-chi",
-    "order": 32,
+    "order": 39,
     "title": "Shang-Chi y la leyenda de los Diez Anillos",
     "original": "Shang-Chi and the Legend of the Ten Rings",
     "type": "movie",
@@ -351,11 +400,44 @@
       "imdb": 7.4,
       "rt": 92,
       "metacritic": 71
+    },
+    "rentOn": {
+      "note": "Precios orientativos de alquiler y compra digital en España (HD/4K)",
+      "offers": [
+        {
+          "store": "Apple TV",
+          "color": "#111827",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://tv.apple.com/es/search?term=Shang-Chi%20y%20la%20leyenda%20de%20los%20Diez%20Anillos"
+        },
+        {
+          "store": "Prime Video",
+          "color": "#0078b8",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.primevideo.com/search?phrase=Shang-Chi%20y%20la%20leyenda%20de%20los%20Diez%20Anillos"
+        },
+        {
+          "store": "Google TV",
+          "color": "#0f766e",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://play.google.com/store/search?q=Shang-Chi%20y%20la%20leyenda%20de%20los%20Diez%20Anillos&c=movies"
+        },
+        {
+          "store": "Rakuten TV",
+          "color": "#b45309",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.rakuten.tv/es/search?q=Shang-Chi%20y%20la%20leyenda%20de%20los%20Diez%20Anillos"
+        }
+      ]
     }
   },
   {
     "id": "eternals",
-    "order": 34,
+    "order": 41,
     "title": "Eternals",
     "original": "Eternals",
     "type": "movie",
@@ -409,11 +491,44 @@
       "imdb": 6.3,
       "rt": 47,
       "metacritic": 52
+    },
+    "rentOn": {
+      "note": "Precios orientativos de alquiler y compra digital en España (HD/4K)",
+      "offers": [
+        {
+          "store": "Apple TV",
+          "color": "#111827",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://tv.apple.com/es/search?term=Eternals"
+        },
+        {
+          "store": "Prime Video",
+          "color": "#0078b8",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.primevideo.com/search?phrase=Eternals"
+        },
+        {
+          "store": "Google TV",
+          "color": "#0f766e",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://play.google.com/store/search?q=Eternals&c=movies"
+        },
+        {
+          "store": "Rakuten TV",
+          "color": "#b45309",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.rakuten.tv/es/search?q=Eternals"
+        }
+      ]
     }
   },
   {
     "id": "spider-man-no-way-home",
-    "order": 35,
+    "order": 42,
     "title": "Spider-Man: No Way Home",
     "original": "Spider-Man: No Way Home",
     "type": "movie",
@@ -469,11 +584,44 @@
       "imdb": 8.2,
       "rt": 93,
       "metacritic": 71
+    },
+    "rentOn": {
+      "note": "Precios orientativos de alquiler y compra digital en España (HD/4K)",
+      "offers": [
+        {
+          "store": "Apple TV",
+          "color": "#111827",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://tv.apple.com/es/search?term=Spider-Man%3A%20No%20Way%20Home"
+        },
+        {
+          "store": "Prime Video",
+          "color": "#0078b8",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.primevideo.com/search?phrase=Spider-Man%3A%20No%20Way%20Home"
+        },
+        {
+          "store": "Google TV",
+          "color": "#0f766e",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://play.google.com/store/search?q=Spider-Man%3A%20No%20Way%20Home&c=movies"
+        },
+        {
+          "store": "Rakuten TV",
+          "color": "#b45309",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.rakuten.tv/es/search?q=Spider-Man%3A%20No%20Way%20Home"
+        }
+      ]
     }
   },
   {
     "id": "doctor-strange-mom",
-    "order": 36,
+    "order": 43,
     "title": "Doctor Strange en el multiverso de la locura",
     "original": "Doctor Strange in the Multiverse of Madness",
     "type": "movie",
@@ -529,11 +677,44 @@
       "imdb": 6.9,
       "rt": 74,
       "metacritic": 60
+    },
+    "rentOn": {
+      "note": "Precios orientativos de alquiler y compra digital en España (HD/4K)",
+      "offers": [
+        {
+          "store": "Apple TV",
+          "color": "#111827",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://tv.apple.com/es/search?term=Doctor%20Strange%20en%20el%20multiverso%20de%20la%20locura"
+        },
+        {
+          "store": "Prime Video",
+          "color": "#0078b8",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.primevideo.com/search?phrase=Doctor%20Strange%20en%20el%20multiverso%20de%20la%20locura"
+        },
+        {
+          "store": "Google TV",
+          "color": "#0f766e",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://play.google.com/store/search?q=Doctor%20Strange%20en%20el%20multiverso%20de%20la%20locura&c=movies"
+        },
+        {
+          "store": "Rakuten TV",
+          "color": "#b45309",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.rakuten.tv/es/search?q=Doctor%20Strange%20en%20el%20multiverso%20de%20la%20locura"
+        }
+      ]
     }
   },
   {
     "id": "hawkeye",
-    "order": 37,
+    "order": 44,
     "title": "Ojo de Halcón",
     "original": "Hawkeye",
     "type": "series",
@@ -590,11 +771,15 @@
       "imdb": 7.5,
       "rt": 92,
       "metacritic": 66
+    },
+    "rentOn": {
+      "note": "Exclusiva de suscripción Disney+ (sin alquiler individual en España)",
+      "offers": []
     }
   },
   {
     "id": "moon-knight",
-    "order": 38,
+    "order": 45,
     "title": "Caballero Luna",
     "original": "Moon Knight",
     "type": "series",
@@ -648,11 +833,15 @@
       "imdb": 7.3,
       "rt": 86,
       "metacritic": 69
+    },
+    "rentOn": {
+      "note": "Exclusiva de suscripción Disney+ (sin alquiler individual en España)",
+      "offers": []
     }
   },
   {
     "id": "black-panther-wakanda-forever",
-    "order": 39,
+    "order": 46,
     "title": "Black Panther: Wakanda Forever",
     "original": "Black Panther: Wakanda Forever",
     "type": "movie",
@@ -709,11 +898,44 @@
       "imdb": 6.7,
       "rt": 84,
       "metacritic": 67
+    },
+    "rentOn": {
+      "note": "Precios orientativos de alquiler y compra digital en España (HD/4K)",
+      "offers": [
+        {
+          "store": "Apple TV",
+          "color": "#111827",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://tv.apple.com/es/search?term=Black%20Panther%3A%20Wakanda%20Forever"
+        },
+        {
+          "store": "Prime Video",
+          "color": "#0078b8",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.primevideo.com/search?phrase=Black%20Panther%3A%20Wakanda%20Forever"
+        },
+        {
+          "store": "Google TV",
+          "color": "#0f766e",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://play.google.com/store/search?q=Black%20Panther%3A%20Wakanda%20Forever&c=movies"
+        },
+        {
+          "store": "Rakuten TV",
+          "color": "#b45309",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.rakuten.tv/es/search?q=Black%20Panther%3A%20Wakanda%20Forever"
+        }
+      ]
     }
   },
   {
     "id": "she-hulk",
-    "order": 41,
+    "order": 48,
     "title": "She-Hulk: Abogada Hulka",
     "original": "She-Hulk: Attorney at Law",
     "type": "series",
@@ -769,11 +991,15 @@
       "imdb": 5.2,
       "rt": 79,
       "metacritic": 67
+    },
+    "rentOn": {
+      "note": "Exclusiva de suscripción Disney+ (sin alquiler individual en España)",
+      "offers": []
     }
   },
   {
     "id": "ms-marvel",
-    "order": 42,
+    "order": 49,
     "title": "Ms. Marvel",
     "original": "Ms. Marvel",
     "type": "series",
@@ -826,11 +1052,15 @@
       "imdb": 6.2,
       "rt": 98,
       "metacritic": 78
+    },
+    "rentOn": {
+      "note": "Exclusiva de suscripción Disney+ (sin alquiler individual en España)",
+      "offers": []
     }
   },
   {
     "id": "thor-love-and-thunder",
-    "order": 43,
+    "order": 50,
     "title": "Thor: Love and Thunder",
     "original": "Thor: Love and Thunder",
     "type": "movie",
@@ -884,11 +1114,44 @@
       "imdb": 6.1,
       "rt": 63,
       "metacritic": 57
+    },
+    "rentOn": {
+      "note": "Precios orientativos de alquiler y compra digital en España (HD/4K)",
+      "offers": [
+        {
+          "store": "Apple TV",
+          "color": "#111827",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://tv.apple.com/es/search?term=Thor%3A%20Love%20and%20Thunder"
+        },
+        {
+          "store": "Prime Video",
+          "color": "#0078b8",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.primevideo.com/search?phrase=Thor%3A%20Love%20and%20Thunder"
+        },
+        {
+          "store": "Google TV",
+          "color": "#0f766e",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://play.google.com/store/search?q=Thor%3A%20Love%20and%20Thunder&c=movies"
+        },
+        {
+          "store": "Rakuten TV",
+          "color": "#b45309",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.rakuten.tv/es/search?q=Thor%3A%20Love%20and%20Thunder"
+        }
+      ]
     }
   },
   {
     "id": "werewolf-by-night",
-    "order": 44,
+    "order": 51,
     "title": "La maldición del Hombre Lobo",
     "original": "Werewolf by Night",
     "type": "special",
@@ -939,11 +1202,15 @@
       "imdb": 7.1,
       "rt": 90,
       "metacritic": 69
+    },
+    "rentOn": {
+      "note": "Exclusiva de suscripción Disney+ (sin alquiler individual en España)",
+      "offers": []
     }
   },
   {
     "id": "gotg-holiday-special",
-    "order": 45,
+    "order": 52,
     "title": "Guardianes de la Galaxia: Especial Felices Fiestas",
     "original": "The Guardians of the Galaxy Holiday Special",
     "type": "special",
@@ -997,6 +1264,10 @@
       "imdb": 6.9,
       "rt": 94,
       "metacritic": 82
+    },
+    "rentOn": {
+      "note": "Exclusiva de suscripción Disney+ (sin alquiler individual en España)",
+      "offers": []
     }
   }
 ]
