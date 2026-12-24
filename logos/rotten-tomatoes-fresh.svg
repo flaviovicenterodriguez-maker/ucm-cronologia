@@ -1,13 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Rotten Tomatoes Fresh">
-  <defs>
-    <radialGradient id="rtRed" cx="38%" cy="38%" r="65%">
-      <stop offset="0%" stop-color="#FF5A36"/>
-      <stop offset="55%" stop-color="#FA320A"/>
-      <stop offset="100%" stop-color="#C81E00"/>
-    </radialGradient>
-  </defs>
-  <ellipse cx="16" cy="18.2" rx="12.2" ry="10.4" fill="url(#rtRed)"/>
-  <ellipse cx="11.2" cy="14.2" rx="3.4" ry="2.1" transform="rotate(-24 11.2 14.2)" fill="rgba(255,255,255,0.28)"/>
-  <path d="M16 4.5C15 6.8 14.5 8 11.6 7.8C13.2 9.4 13.7 10.6 10.5 11.8C13.6 11.8 14.6 11.3 16 12.6C17.4 11.3 18.4 11.8 21.5 11.8C18.3 10.6 18.8 9.4 20.4 7.8C17.5 8 17 6.8 16 4.5Z" fill="#0AC855"/>
-  <path d="M15.1 4.2C15.5 2.5 17 2.2 17.6 3C16.7 3.6 16.4 4.7 16.3 6.2H15.2C15.1 5.4 15 4.8 15.1 4.2Z" fill="#079A41"/>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg id="svg3390" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" height="141.25" viewBox="0 0 138.75 141.25" width="138.75" version="1.1" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/">
+ <metadata id="metadata3396">
+  <rdf:RDF>
+   <cc:Work rdf:about="">
+    <dc:format>image/svg+xml</dc:format>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title/>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <g id="layer1" fill="#f93208">
+  <path id="path3412" d="m20.154 40.829c-28.149 27.622-13.657 61.011-5.734 71.931 35.254 41.954 92.792 25.339 111.89-5.9071 4.7608-8.2027 22.554-53.467-23.976-78.009z"/>
+  <path id="path3471" d="m39.613 39.265 4.7778-8.8607 28.406-5.0384 11.119 9.2082z"/>
+ </g>
+ <g id="layer2">
+  <path id="path3437" d="m39.436 8.5696 8.9682-5.2826 6.7569 15.479c3.7925-6.3226 13.79-16.316 24.939-4.6684-4.7281 1.2636-7.5161 3.8553-7.7397 8.4768 15.145-4.1697 31.343 3.2127 33.539 9.0911-10.951-4.314-27.695 10.377-41.771 2.334 0.009 15.045-12.617 16.636-19.902 17.076 2.077-4.996 5.591-9.994 1.474-14.987-7.618 8.171-13.874 10.668-33.17 4.668 4.876-1.679 14.843-11.39 24.448-11.425-6.775-2.467-12.29-2.087-17.814-1.475 2.917-3.961 12.149-15.197 28.625-8.476z" fill="#02902e"/>
+ </g>
 </svg>
