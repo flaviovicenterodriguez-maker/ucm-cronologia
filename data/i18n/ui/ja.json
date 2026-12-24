@@ -210,7 +210,7 @@
     "friendsDesc": "コードまたはリンクでフレンドを追加し、カードをタップして視聴履歴を比較できます。",
     "friendPlaceholder": "コードまたはリンクを貼り付け...",
     "addFriend": "追加",
-    "friendInvalidShort": "この端末では短いコードが見つかりません。クラウド連携まではリンクまたはWO1:コードを使用してください。",
+    "friendInvalidShort": "短いコードが見つかりません。LOKI-4829のような形式を確認するか、直接リンクを使ってください。",
     "friendInvalid": "無効なコードです。リンクまたはコード (例: LOKI-4829, WO1:, UCM2:) を入力してください。",
     "friendAdded": "{name}を追加しました!",
     "noFriends": "まだフレンドがいません。上のリンクから共有できます。",
@@ -230,12 +230,30 @@
     "timeRemaining": "残り時間",
     "achievements": "実績バッジ",
     "badges": {
-      "iniciativa": { "title": "アベンジャーズ計画", "desc": "最初の5作品を視聴" },
-      "fase-1": { "title": "初代アベンジャー", "desc": "フェーズ1を完走" },
-      "gemas": { "title": "インフィニティの守護者", "desc": "インフィニティ・サーガ完走" },
-      "series-fan": { "title": "ドラマファン", "desc": "ドラマ・特別編を8作品以上視聴" },
-      "avt": { "title": "TVAエージェント", "desc": "ロキ S1・S2を完走" },
-      "doomsday": { "title": "ドゥームズデイ準備完了", "desc": "必須ルートをすべて完走" }
+      "iniciativa": {
+        "title": "アベンジャーズ計画",
+        "desc": "最初の5作品を視聴"
+      },
+      "fase-1": {
+        "title": "初代アベンジャー",
+        "desc": "フェーズ1を完走"
+      },
+      "gemas": {
+        "title": "インフィニティの守護者",
+        "desc": "インフィニティ・サーガ完走"
+      },
+      "series-fan": {
+        "title": "ドラマファン",
+        "desc": "ドラマ・特別編を8作品以上視聴"
+      },
+      "avt": {
+        "title": "TVAエージェント",
+        "desc": "ロキ S1・S2を完走"
+      },
+      "doomsday": {
+        "title": "ドゥームズデイ準備完了",
+        "desc": "必須ルートをすべて完走"
+      }
     },
     "exportJson": "JSON保存",
     "importJson": "JSON読込",
@@ -259,9 +277,18 @@
     "systemDetected": "自動検出",
     "appearance": "外観テーマ",
     "themes": {
-      "galaxy": { "label": "ギャラクシー4K", "desc": "星と流れ星の明るい宇宙背景" },
-      "light": { "label": "ライト", "desc": "すっきりした明るい画面" },
-      "dark": { "label": "ダーク", "desc": "落ち着いた夜間テーマ" }
+      "galaxy": {
+        "label": "ギャラクシー4K",
+        "desc": "星と流れ星の明るい宇宙背景"
+      },
+      "light": {
+        "label": "ライト",
+        "desc": "すっきりした明るい画面"
+      },
+      "dark": {
+        "label": "ダーク",
+        "desc": "落ち着いた夜間テーマ"
+      }
     },
     "dataBackup": "データとバックアップ",
     "disclaimer": "ファンメイドの非公式ガイドです。視聴データは端末内に保存されます。"

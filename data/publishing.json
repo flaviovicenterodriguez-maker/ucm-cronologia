@@ -22,13 +22,31 @@
     "webAutoAdsWired": true,
     "note": "Requires clicking Reactivar cuenta in AdSense and adding a top-level custom domain (e.g. watchorder.app) for web approval"
   },
+  "webMonetization": {
+    "activeProvider": "adsterra",
+    "website": "app.watchorder.workers.dev",
+    "category": "Movies",
+    "formats": ["banner_320x50_mobile", "banner_728x90_desktop"],
+    "popupsAllowed": false,
+    "adultAdsAllowed": false,
+    "adsterraStatus": "activation_in_progress",
+    "upgradePath": "Switch provider to adsense in src/core/adsConfig.js once custom domain is added"
+  },
+  "cloudflare": {
+    "subdomain": "watchorder",
+    "workerScript": "app",
+    "liveUrl": "https://app.watchorder.workers.dev/",
+    "friendsApiUrl": "https://app.watchorder.workers.dev/api/friends",
+    "kvNamespaceTitle": "watchorder-friends",
+    "kvNamespaceId": "b1d0f36e2f60462d92d9a021e0dd4624"
+  },
   "urls": {
-    "currentWebUrl": "https://flaviovicenterodriguez-maker.github.io/ucm-cronologia/",
+    "currentWebUrl": "https://app.watchorder.workers.dev/",
+    "upstreamWebUrl": "https://flaviovicenterodriguez-maker.github.io/ucm-cronologia/",
     "rootDomainUrl": "https://flaviovicenterodriguez-maker.github.io/",
-    "privacyPolicy": "https://flaviovicenterodriguez-maker.github.io/ucm-cronologia/privacy-policy.html",
-    "appAdsTxt": "https://flaviovicenterodriguez-maker.github.io/app-ads.txt",
-    "adsTxt": "https://flaviovicenterodriguez-maker.github.io/ads.txt",
-    "recommendedCleanUrl": "https://watchorder.pages.dev (Cloudflare Pages) / custom domain (watchorder.app)"
+    "privacyPolicy": "https://app.watchorder.workers.dev/privacy-policy.html",
+    "appAdsTxt": "https://app.watchorder.workers.dev/app-ads.txt",
+    "adsTxt": "https://app.watchorder.workers.dev/ads.txt"
   },
   "i18n": {
     "locales": ["es", "en", "pt", "fr", "de", "it", "ja"],

@@ -210,7 +210,7 @@
     "friendsDesc": "Adicione amigos com código ou link e toque no card para abrir o perfil completo com filmes e séries assistidos.",
     "friendPlaceholder": "Cole o código ou link do seu amigo...",
     "addFriend": "Adicionar",
-    "friendInvalidShort": "Código curto não encontrado neste dispositivo. Peça o link ou código WO1: até ativar a nuvem.",
+    "friendInvalidShort": "Não encontramos esse código curto. Confira (ex.: LOKI-4829) ou peça o link direto.",
     "friendInvalid": "Código inválido. Peça o link ou código (ex.: LOKI-4829, WO1: ou UCM2:).",
     "friendAdded": "{name} adicionado! Toque no card para ver o perfil.",
     "noFriends": "Nenhum amigo ainda. Toque em Copiar link acima para compartilhar o seu.",
@@ -230,12 +230,30 @@
     "timeRemaining": "Tempo restante",
     "achievements": "Conquistas da Maratona",
     "badges": {
-      "iniciativa": { "title": "Iniciativa Vingadores", "desc": "Complete seus primeiros 5 títulos" },
-      "fase-1": { "title": "Vingador Original", "desc": "Termine toda a Fase 1" },
-      "gemas": { "title": "Guardião do Infinito", "desc": "Complete a Saga do Infinito" },
-      "series-fan": { "title": "Fã de Séries", "desc": "Assista ao menos 8 séries ou especiais" },
-      "avt": { "title": "Agente da AVT", "desc": "Complete Loki T1 e T2" },
-      "doomsday": { "title": "Pronto para Doomsday", "desc": "Complete toda a rota essencial" }
+      "iniciativa": {
+        "title": "Iniciativa Vingadores",
+        "desc": "Complete seus primeiros 5 títulos"
+      },
+      "fase-1": {
+        "title": "Vingador Original",
+        "desc": "Termine toda a Fase 1"
+      },
+      "gemas": {
+        "title": "Guardião do Infinito",
+        "desc": "Complete a Saga do Infinito"
+      },
+      "series-fan": {
+        "title": "Fã de Séries",
+        "desc": "Assista ao menos 8 séries ou especiais"
+      },
+      "avt": {
+        "title": "Agente da AVT",
+        "desc": "Complete Loki T1 e T2"
+      },
+      "doomsday": {
+        "title": "Pronto para Doomsday",
+        "desc": "Complete toda a rota essencial"
+      }
     },
     "exportJson": "Exportar JSON",
     "importJson": "Importar JSON",
@@ -259,9 +277,18 @@
     "systemDetected": "Detectado",
     "appearance": "Aparência",
     "themes": {
-      "galaxy": { "label": "Galáxia 4K", "desc": "Céu cósmico luminoso com estrelas e meteoros" },
-      "light": { "label": "Claro", "desc": "Visual editorial limpo" },
-      "dark": { "label": "Escuro", "desc": "Tema noturno discreto" }
+      "galaxy": {
+        "label": "Galáxia 4K",
+        "desc": "Céu cósmico luminoso com estrelas e meteoros"
+      },
+      "light": {
+        "label": "Claro",
+        "desc": "Visual editorial limpo"
+      },
+      "dark": {
+        "label": "Escuro",
+        "desc": "Tema noturno discreto"
+      }
     },
     "dataBackup": "Dados e backup",
     "disclaimer": "Guia não oficial criado por fãs. Cada dispositivo salva seu progresso localmente."

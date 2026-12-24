@@ -210,7 +210,7 @@
     "friendsDesc": "Aggiungi amici con codice o link e tocca la loro scheda per aprire il profilo completo.",
     "friendPlaceholder": "Incolla codice o link...",
     "addFriend": "Aggiungi",
-    "friendInvalidShort": "Codice breve non trovato qui. Chiedi il link o codice WO1: finché non attivi il cloud.",
+    "friendInvalidShort": "Codice breve non trovato. Controllalo (es. LOKI-4829) o chiedi il link diretto.",
     "friendInvalid": "Codice non valido. Prova con link o codice (es. LOKI-4829, WO1: o UCM2:).",
     "friendAdded": "{name} aggiunto! Tocca la scheda per il profilo.",
     "noFriends": "Nessun amico ancora. Tocca Copia link sopra per condividere il tuo.",
@@ -230,12 +230,30 @@
     "timeRemaining": "Rimanente",
     "achievements": "Obiettivi",
     "badges": {
-      "iniciativa": { "title": "Iniziativa Avengers", "desc": "Completa i primi 5 titoli" },
-      "fase-1": { "title": "Avenger Originale", "desc": "Completa tutta la Fase 1" },
-      "gemas": { "title": "Guardiano dell'Infinito", "desc": "Completa la Saga dell'Infinito" },
-      "series-fan": { "title": "Fan delle Serie", "desc": "Guarda almeno 8 serie o speciali" },
-      "avt": { "title": "Agente della TVA", "desc": "Completa Loki S1 e S2" },
-      "doomsday": { "title": "Pronto per Doomsday", "desc": "Completa il percorso essenziale" }
+      "iniciativa": {
+        "title": "Iniziativa Avengers",
+        "desc": "Completa i primi 5 titoli"
+      },
+      "fase-1": {
+        "title": "Avenger Originale",
+        "desc": "Completa tutta la Fase 1"
+      },
+      "gemas": {
+        "title": "Guardiano dell'Infinito",
+        "desc": "Completa la Saga dell'Infinito"
+      },
+      "series-fan": {
+        "title": "Fan delle Serie",
+        "desc": "Guarda almeno 8 serie o speciali"
+      },
+      "avt": {
+        "title": "Agente della TVA",
+        "desc": "Completa Loki S1 e S2"
+      },
+      "doomsday": {
+        "title": "Pronto per Doomsday",
+        "desc": "Completa il percorso essenziale"
+      }
     },
     "exportJson": "Esporta JSON",
     "importJson": "Importa JSON",
@@ -259,9 +277,18 @@
     "systemDetected": "Rilevata",
     "appearance": "Aspetto",
     "themes": {
-      "galaxy": { "label": "Galassia 4K", "desc": "Cielo cosmico luminoso con meteore" },
-      "light": { "label": "Chiaro", "desc": "Stile editoriale pulito" },
-      "dark": { "label": "Scuro", "desc": "Tema notturno essenziale" }
+      "galaxy": {
+        "label": "Galassia 4K",
+        "desc": "Cielo cosmico luminoso con meteore"
+      },
+      "light": {
+        "label": "Chiaro",
+        "desc": "Stile editoriale pulito"
+      },
+      "dark": {
+        "label": "Scuro",
+        "desc": "Tema notturno essenziale"
+      }
     },
     "dataBackup": "Dati e backup",
     "disclaimer": "Guida non ufficiale creata dai fan. I dati restano in locale sul tuo dispositivo."

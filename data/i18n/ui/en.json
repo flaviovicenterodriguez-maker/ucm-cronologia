@@ -210,7 +210,7 @@
     "friendsDesc": "Add friends using their code or link and tap their card to view their full profile with watched movies and series.",
     "friendPlaceholder": "Paste your friend's code or link...",
     "addFriend": "Add friend",
-    "friendInvalidShort": "Short code not found on this device. Ask your friend for their link or WO1: code until cloud sync is enabled.",
+    "friendInvalidShort": "We could not find that short code. Check spelling (e.g. LOKI-4829) or ask for the direct link.",
     "friendInvalid": "Invalid code. Ask your friend for their link or code (e.g. LOKI-4829, WO1:, or UCM2:).",
     "friendAdded": "{name} added! Tap their card to view their profile.",
     "noFriends": "No friends added yet. Tap Copy link above to share yours.",
@@ -230,12 +230,30 @@
     "timeRemaining": "Time left",
     "achievements": "Marathon Achievements",
     "badges": {
-      "iniciativa": { "title": "Avengers Initiative", "desc": "Complete your first 5 titles" },
-      "fase-1": { "title": "Original Avenger", "desc": "Finish all of Phase 1" },
-      "gemas": { "title": "Infinity Guardian", "desc": "Complete the Infinity Saga" },
-      "series-fan": { "title": "Series Fan", "desc": "Watch at least 8 series or specials" },
-      "avt": { "title": "TVA Agent", "desc": "Complete Loki S1 and S2" },
-      "doomsday": { "title": "Ready for Doomsday", "desc": "Complete the full essential route" }
+      "iniciativa": {
+        "title": "Avengers Initiative",
+        "desc": "Complete your first 5 titles"
+      },
+      "fase-1": {
+        "title": "Original Avenger",
+        "desc": "Finish all of Phase 1"
+      },
+      "gemas": {
+        "title": "Infinity Guardian",
+        "desc": "Complete the Infinity Saga"
+      },
+      "series-fan": {
+        "title": "Series Fan",
+        "desc": "Watch at least 8 series or specials"
+      },
+      "avt": {
+        "title": "TVA Agent",
+        "desc": "Complete Loki S1 and S2"
+      },
+      "doomsday": {
+        "title": "Ready for Doomsday",
+        "desc": "Complete the full essential route"
+      }
     },
     "exportJson": "Export JSON",
     "importJson": "Import JSON",
@@ -259,9 +277,18 @@
     "systemDetected": "Detected",
     "appearance": "Appearance",
     "themes": {
-      "galaxy": { "label": "4K Galaxy", "desc": "Bright cosmic sky with stars and meteors" },
-      "light": { "label": "Light", "desc": "Clean editorial look" },
-      "dark": { "label": "Dark", "desc": "Minimal night theme" }
+      "galaxy": {
+        "label": "4K Galaxy",
+        "desc": "Bright cosmic sky with stars and meteors"
+      },
+      "light": {
+        "label": "Light",
+        "desc": "Clean editorial look"
+      },
+      "dark": {
+        "label": "Dark",
+        "desc": "Minimal night theme"
+      }
     },
     "dataBackup": "Data & backup",
     "disclaimer": "Unofficial fan-made guide. Each device stores its progress locally without interfering with other devices."

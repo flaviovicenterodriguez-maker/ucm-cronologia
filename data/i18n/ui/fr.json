@@ -210,7 +210,7 @@
     "friendsDesc": "Ajoutez vos amis avec leur code ou lien, puis touchez leur carte pour voir leur profil complet.",
     "friendPlaceholder": "Collez le code ou lien...",
     "addFriend": "Ajouter",
-    "friendInvalidShort": "Code court introuvable ici. Demandez le lien ou code WO1: en attendant le cloud.",
+    "friendInvalidShort": "Code court introuvable. Vérifiez-le (ex. LOKI-4829) ou demandez le lien direct.",
     "friendInvalid": "Code invalide. Essayez un lien ou code (ex. LOKI-4829, WO1: ou UCM2:).",
     "friendAdded": "{name} ajouté ! Touchez sa carte pour voir son profil.",
     "noFriends": "Aucun ami. Touchez Copier le lien pour partager le vôtre.",
@@ -230,12 +230,30 @@
     "timeRemaining": "Temps restant",
     "achievements": "Succès du marathon",
     "badges": {
-      "iniciativa": { "title": "Initiative Avengers", "desc": "Terminez vos 5 premiers titres" },
-      "fase-1": { "title": "Avenger d'origine", "desc": "Terminez toute la Phase 1" },
-      "gemas": { "title": "Gardien de l'Infini", "desc": "Terminez la Saga de l'Infini" },
-      "series-fan": { "title": "Fan de séries", "desc": "Regardez au moins 8 séries ou spéciaux" },
-      "avt": { "title": "Agent du TVA", "desc": "Terminez Loki S1 et S2" },
-      "doomsday": { "title": "Prêt pour Doomsday", "desc": "Terminez le parcours essentiel" }
+      "iniciativa": {
+        "title": "Initiative Avengers",
+        "desc": "Terminez vos 5 premiers titres"
+      },
+      "fase-1": {
+        "title": "Avenger d'origine",
+        "desc": "Terminez toute la Phase 1"
+      },
+      "gemas": {
+        "title": "Gardien de l'Infini",
+        "desc": "Terminez la Saga de l'Infini"
+      },
+      "series-fan": {
+        "title": "Fan de séries",
+        "desc": "Regardez au moins 8 séries ou spéciaux"
+      },
+      "avt": {
+        "title": "Agent du TVA",
+        "desc": "Terminez Loki S1 et S2"
+      },
+      "doomsday": {
+        "title": "Prêt pour Doomsday",
+        "desc": "Terminez le parcours essentiel"
+      }
     },
     "exportJson": "Exporter JSON",
     "importJson": "Importer JSON",
@@ -259,9 +277,18 @@
     "systemDetected": "Détectée",
     "appearance": "Apparence",
     "themes": {
-      "galaxy": { "label": "Galaxie 4K", "desc": "Ciel cosmique lumineux et météores" },
-      "light": { "label": "Clair", "desc": "Style éditorial épuré" },
-      "dark": { "label": "Sombre", "desc": "Thème nocturne sobre" }
+      "galaxy": {
+        "label": "Galaxie 4K",
+        "desc": "Ciel cosmique lumineux et météores"
+      },
+      "light": {
+        "label": "Clair",
+        "desc": "Style éditorial épuré"
+      },
+      "dark": {
+        "label": "Sombre",
+        "desc": "Thème nocturne sobre"
+      }
     },
     "dataBackup": "Données et sauvegarde",
     "disclaimer": "Guide non officiel créé par des fans. Vos données restent stockées localement."

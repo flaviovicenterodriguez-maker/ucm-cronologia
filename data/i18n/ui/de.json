@@ -210,7 +210,7 @@
     "friendsDesc": "Füge Freunde per Code oder Link hinzu und tippe auf ihre Karte für ihr volles Profil.",
     "friendPlaceholder": "Code oder Link einfügen...",
     "addFriend": "Hinzufügen",
-    "friendInvalidShort": "Kurzcode hier nicht gefunden. Nutze bis zur Cloud-Sync den Link oder WO1:-Code.",
+    "friendInvalidShort": "Kurzcode nicht gefunden. Prüfe ihn (z. B. LOKI-4829) oder nutze den Direktlink.",
     "friendInvalid": "Ungültiger Code. Nutze Link oder Code (z. B. LOKI-4829, WO1: oder UCM2:).",
     "friendAdded": "{name} hinzugefügt! Tippe auf die Karte für das Profil.",
     "noFriends": "Noch keine Freunde. Teile oben deinen Link.",
@@ -230,12 +230,30 @@
     "timeRemaining": "Verbleibend",
     "achievements": "Erfolge",
     "badges": {
-      "iniciativa": { "title": "Avengers-Initiative", "desc": "Erste 5 Titel abgeschlossen" },
-      "fase-1": { "title": "Original-Avenger", "desc": "Phase 1 komplett" },
-      "gemas": { "title": "Infinity-Wächter", "desc": "Infinity-Saga komplett" },
-      "series-fan": { "title": "Serien-Fan", "desc": "Mindestens 8 Serien oder Specials" },
-      "avt": { "title": "TVA-Agent", "desc": "Loki S1 & S2 komplett" },
-      "doomsday": { "title": "Bereit für Doomsday", "desc": "Pflicht-Route komplett" }
+      "iniciativa": {
+        "title": "Avengers-Initiative",
+        "desc": "Erste 5 Titel abgeschlossen"
+      },
+      "fase-1": {
+        "title": "Original-Avenger",
+        "desc": "Phase 1 komplett"
+      },
+      "gemas": {
+        "title": "Infinity-Wächter",
+        "desc": "Infinity-Saga komplett"
+      },
+      "series-fan": {
+        "title": "Serien-Fan",
+        "desc": "Mindestens 8 Serien oder Specials"
+      },
+      "avt": {
+        "title": "TVA-Agent",
+        "desc": "Loki S1 & S2 komplett"
+      },
+      "doomsday": {
+        "title": "Bereit für Doomsday",
+        "desc": "Pflicht-Route komplett"
+      }
     },
     "exportJson": "JSON export.",
     "importJson": "JSON import.",
@@ -259,9 +277,18 @@
     "systemDetected": "Erkannt",
     "appearance": "Darstellung",
     "themes": {
-      "galaxy": { "label": "4K-Galaxie", "desc": "Heller Kosmos mit Sternen & Meteoren" },
-      "light": { "label": "Hell", "desc": "Klares Editorial-Design" },
-      "dark": { "label": "Dunkel", "desc": "Schlichtes Nacht-Design" }
+      "galaxy": {
+        "label": "4K-Galaxie",
+        "desc": "Heller Kosmos mit Sternen & Meteoren"
+      },
+      "light": {
+        "label": "Hell",
+        "desc": "Klares Editorial-Design"
+      },
+      "dark": {
+        "label": "Dunkel",
+        "desc": "Schlichtes Nacht-Design"
+      }
     },
     "dataBackup": "Daten & Backup",
     "disclaimer": "Inoffizieller Fan-Guide. Alle Daten werden lokal auf deinem Gerät gespeichert."

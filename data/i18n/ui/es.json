@@ -210,7 +210,7 @@
     "friendsDesc": "Añade a tus amigos con su código o enlace y pulsa sobre su tarjeta para entrar a su perfil completo con sus películas y series vistas.",
     "friendPlaceholder": "Pega el código o enlace de tu amigo...",
     "addFriend": "Añadir amigo",
-    "friendInvalidShort": "Código corto no encontrado en este dispositivo. Pide a tu amigo su enlace o código WO1: hasta activar la sincronización en la nube.",
+    "friendInvalidShort": "No encontramos ese código corto. Comprueba que esté bien escrito (p. ej. LOKI-4829) o pide el enlace directo.",
     "friendInvalid": "Código no válido. Pide a tu amigo su enlace o código (p. ej. LOKI-4829, WO1: o UCM2:).",
     "friendAdded": "¡{name} añadido! Pulsa sobre su tarjeta para ver su perfil.",
     "noFriends": "Aún no has añadido amigos. Pulsa Copiar enlace arriba para compartir el tuyo.",
@@ -230,12 +230,30 @@
     "timeRemaining": "Tiempo restante",
     "achievements": "Logros del Maratón",
     "badges": {
-      "iniciativa": { "title": "Iniciativa Vengadores", "desc": "Completa tus primeras 5 entregas" },
-      "fase-1": { "title": "Vengador Original", "desc": "Termina toda la Fase 1" },
-      "gemas": { "title": "Guardián del Infinito", "desc": "Completa la Saga del Infinito" },
-      "series-fan": { "title": "Fan de las Series", "desc": "Mira al menos 8 series o especiales" },
-      "avt": { "title": "Agente de la AVT", "desc": "Completa Loki T1 y T2" },
-      "doomsday": { "title": "Listo para Doomsday", "desc": "Completa toda la ruta imprescindible" }
+      "iniciativa": {
+        "title": "Iniciativa Vengadores",
+        "desc": "Completa tus primeras 5 entregas"
+      },
+      "fase-1": {
+        "title": "Vengador Original",
+        "desc": "Termina toda la Fase 1"
+      },
+      "gemas": {
+        "title": "Guardián del Infinito",
+        "desc": "Completa la Saga del Infinito"
+      },
+      "series-fan": {
+        "title": "Fan de las Series",
+        "desc": "Mira al menos 8 series o especiales"
+      },
+      "avt": {
+        "title": "Agente de la AVT",
+        "desc": "Completa Loki T1 y T2"
+      },
+      "doomsday": {
+        "title": "Listo para Doomsday",
+        "desc": "Completa toda la ruta imprescindible"
+      }
     },
     "exportJson": "Exportar JSON",
     "importJson": "Importar JSON",
@@ -259,9 +277,18 @@
     "systemDetected": "Detectado",
     "appearance": "Apariencia",
     "themes": {
-      "galaxy": { "label": "Galaxia 4K", "desc": "Cielo cósmico luminoso con estrellas y meteoros" },
-      "light": { "label": "Claro", "desc": "Fondo limpio editorial" },
-      "dark": { "label": "Oscuro", "desc": "Fondo nocturno sobrio" }
+      "galaxy": {
+        "label": "Galaxia 4K",
+        "desc": "Cielo cósmico luminoso con estrellas y meteoros"
+      },
+      "light": {
+        "label": "Claro",
+        "desc": "Fondo limpio editorial"
+      },
+      "dark": {
+        "label": "Oscuro",
+        "desc": "Fondo nocturno sobrio"
+      }
     },
     "dataBackup": "Datos y copia de seguridad",
     "disclaimer": "Guía no oficial creada por fans. Cada dispositivo guarda su progreso en local sin interferir con otros dispositivos."
