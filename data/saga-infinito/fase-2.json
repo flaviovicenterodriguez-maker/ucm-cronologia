@@ -1,0 +1,365 @@
+[
+  {
+    "id": "agent-carter",
+    "order": 3,
+    "title": "Agente Carter",
+    "original": "Marvel's Agent Carter",
+    "type": "series",
+    "importance": "opcional",
+    "episodes": 18,
+    "runtimeMin": 756,
+    "chronoYear": "1946–1947",
+    "releaseYear": "2015–2016",
+    "phase": "Fase 2",
+    "saga": "Saga del Infinito",
+    "universe": "Tierra-616",
+    "branch": "sacred",
+    "col": 2,
+    "row": -1,
+    "palette": [
+      "#1e3a8a",
+      "#b91c1c",
+      "#1e293b"
+    ],
+    "poster": "/posters/agent-carter.webp",
+    "prev": [
+      "cap-first-avenger"
+    ],
+    "next": [
+      "captain-marvel"
+    ],
+    "synopsis": "Tras el final de la guerra, Peggy Carter trabaja en secreto para Howard Stark mientras limpia su nombre y sienta las bases de S.H.I.E.L.D.",
+    "note": "Retoma la historia justo después de Capitán América: El primer vengador y cubre el puente histórico hacia la fundación de S.H.I.E.L.D.",
+    "mcuImpact": "Amplía el legado de Peggy Carter y presenta al Edwin Jarvis humano que inspiró la IA de Tony Stark.",
+    "keyCharacters": [
+      "Peggy Carter",
+      "Howard Stark",
+      "Edwin Jarvis",
+      "Daniel Sousa"
+    ],
+    "mediaSource": {
+      "tvmazeQuery": "Marvel's Agent Carter",
+      "imdbQuery": "Agent Carter 2015",
+      "wikiSlug": "Agent_Carter_(TV_series)"
+    }
+  },
+  {
+    "id": "thor-dark-world",
+    "order": 11,
+    "title": "Thor: El mundo oscuro",
+    "original": "Thor: The Dark World",
+    "type": "movie",
+    "importance": "imprescindible",
+    "episodes": null,
+    "runtimeMin": 112,
+    "chronoYear": "Otoño 2013",
+    "releaseYear": 2013,
+    "phase": "Fase 2",
+    "saga": "Saga del Infinito",
+    "universe": "Tierra-616",
+    "branch": "sacred",
+    "col": 6,
+    "row": -1,
+    "palette": [
+      "#450a0a",
+      "#334155",
+      "#090d16"
+    ],
+    "poster": "/posters/thor-dark-world.webp",
+    "prev": [
+      "avengers"
+    ],
+    "next": [
+      "cap-winter-soldier"
+    ],
+    "synopsis": "Thor debe forjar una alianza incómoda con Loki para detener a Malekith y los Elfos Oscuros, que buscan sumir los Nueve Reinos en la oscuridad con el Éter.",
+    "note": "La cronología oficial la sitúa en otoño de 2013, justo antes de las Navidades de Iron Man 3.",
+    "mcuImpact": "Presenta la Gema de la Realidad y un momento clave revisitado durante el Atraco en el Tiempo de Endgame.",
+    "keyCharacters": [
+      "Thor",
+      "Loki",
+      "Jane Foster",
+      "Frigga",
+      "Malekith"
+    ],
+    "mediaSource": {
+      "imdbQuery": "Thor The Dark World 2013",
+      "imdbId": "tt1981115",
+      "wikiSlug": "Thor:_The_Dark_World"
+    }
+  },
+  {
+    "id": "iron-man-3",
+    "order": 12,
+    "title": "Iron Man 3",
+    "original": "Iron Man 3",
+    "type": "movie",
+    "importance": "imprescindible",
+    "episodes": null,
+    "runtimeMin": 130,
+    "chronoYear": "Diciembre 2013",
+    "releaseYear": 2013,
+    "phase": "Fase 2",
+    "saga": "Saga del Infinito",
+    "universe": "Tierra-616",
+    "branch": "sacred",
+    "col": 6,
+    "row": 1,
+    "palette": [
+      "#9a3412",
+      "#ca8a04",
+      "#1c1917"
+    ],
+    "poster": "/posters/iron-man-3.webp",
+    "prev": [
+      "avengers"
+    ],
+    "next": [
+      "cap-winter-soldier"
+    ],
+    "synopsis": "Atormentado por pesadillas tras Nueva York, Tony Stark se enfrenta al falso Mandarín y a Aldrich Killian, descubriendo que el héroe es el hombre y no la armadura.",
+    "note": "Ambientada en las Navidades de 2013, muestra las secuelas psicológicas de la Batalla de Nueva York en Tony Stark.",
+    "mcuImpact": "Presenta a Trevor Slattery y la amenaza de los Diez Anillos, retomados en Shang-Chi y Wonder Man.",
+    "keyCharacters": [
+      "Tony Stark",
+      "Pepper Potts",
+      "Trevor Slattery",
+      "Aldrich Killian",
+      "James Rhodes"
+    ],
+    "mediaSource": {
+      "imdbQuery": "Iron Man 3 2013",
+      "imdbId": "tt1300854",
+      "wikiSlug": "Iron_Man_3"
+    }
+  },
+  {
+    "id": "cap-winter-soldier",
+    "order": 13,
+    "title": "Capitán América: El Soldado de Invierno",
+    "original": "Captain America: The Winter Soldier",
+    "type": "movie",
+    "importance": "imprescindible",
+    "episodes": null,
+    "runtimeMin": 136,
+    "chronoYear": "Primavera 2014",
+    "releaseYear": 2014,
+    "phase": "Fase 2",
+    "saga": "Saga del Infinito",
+    "universe": "Tierra-616",
+    "branch": "sacred",
+    "col": 7,
+    "row": 0,
+    "palette": [
+      "#1e293b",
+      "#334155",
+      "#0f172a"
+    ],
+    "poster": "/posters/cap-winter-soldier.webp",
+    "prev": [
+      "thor-dark-world",
+      "iron-man-3"
+    ],
+    "next": [
+      "daredevil-classic",
+      "avengers-age-of-ultron",
+      "gotg-1"
+    ],
+    "synopsis": "Steve Rogers descubre una conspiración dentro de S.H.I.E.L.D. mientras es perseguido por un letal asesino del pasado: el Soldado de Invierno.",
+    "note": "La caída de S.H.I.E.L.D. al revelarse la infiltración de HYDRA transforma todo el equilibrio geopolítico del UCM.",
+    "mcuImpact": "Presenta a Sam Wilson (Falcon) y trae de vuelta a Bucky Barnes, eje de Civil War, Falcon y Thunderbolts*.",
+    "keyCharacters": [
+      "Steve Rogers",
+      "Natasha Romanoff",
+      "Bucky Barnes",
+      "Sam Wilson",
+      "Nick Fury"
+    ],
+    "mediaSource": {
+      "imdbQuery": "Captain America The Winter Soldier 2014",
+      "imdbId": "tt1843866",
+      "wikiSlug": "Captain_America:_The_Winter_Soldier"
+    }
+  },
+  {
+    "id": "daredevil-classic",
+    "order": 14,
+    "title": "Daredevil (T1–T3)",
+    "original": "Marvel's Daredevil",
+    "type": "series",
+    "importance": "recomendada",
+    "episodes": 39,
+    "runtimeMin": 2106,
+    "chronoYear": "2014–2017",
+    "releaseYear": "2015–2018",
+    "phase": "Fase 2",
+    "saga": "Saga del Infinito",
+    "universe": "Tierra-616",
+    "branch": "street",
+    "col": 8,
+    "row": 1,
+    "palette": [
+      "#7f1d1d",
+      "#18181b",
+      "#dc2626"
+    ],
+    "poster": "/posters/daredevil-classic.webp",
+    "prev": [
+      "cap-winter-soldier"
+    ],
+    "next": [
+      "hawkeye",
+      "daredevil-born-again"
+    ],
+    "synopsis": "El abogado ciego Matt Murdock defiende Hell's Kitchen de noche como el vigilante Daredevil mientras lucha contra el imperio criminal de Wilson Fisk.",
+    "note": "Sus tres temporadas cubren la etapa callejera de Nueva York tras la Batalla de Nueva York y antes de Infinity War.",
+    "mcuImpact": "Define la rivalidad entre Daredevil y Kingpin, base directa para Ojo de Halcón, Echo y Daredevil: Born Again.",
+    "keyCharacters": [
+      "Matt Murdock",
+      "Wilson Fisk",
+      "Karen Page",
+      "Foggy Nelson",
+      "Frank Castle"
+    ],
+    "mediaSource": {
+      "tvmazeQuery": "Marvel's Daredevil",
+      "imdbQuery": "Daredevil 2015",
+      "wikiSlug": "Daredevil_(TV_series)"
+    }
+  },
+  {
+    "id": "gotg-1",
+    "order": 15,
+    "title": "Guardianes de la Galaxia",
+    "original": "Guardians of the Galaxy",
+    "type": "movie",
+    "importance": "imprescindible",
+    "episodes": null,
+    "runtimeMin": 121,
+    "chronoYear": "Verano 2014",
+    "releaseYear": 2014,
+    "phase": "Fase 2",
+    "saga": "Saga del Infinito",
+    "universe": "Tierra-616",
+    "branch": "cosmic",
+    "col": 8,
+    "row": 2,
+    "palette": [
+      "#581c87",
+      "#c026d3",
+      "#1e1b4b"
+    ],
+    "poster": "/posters/gotg-1.webp",
+    "prev": [
+      "cap-winter-soldier"
+    ],
+    "next": [
+      "gotg-2"
+    ],
+    "synopsis": "Un grupo de inadaptados galácticos liderados por Peter Quill debe unirse para impedir que Ronan el Acusador destruya Xandar con el Orbe.",
+    "note": "Abre de lleno la rama cósmica del UCM lejos de la Tierra en el verano de 2014.",
+    "mcuImpact": "Presenta a los Guardianes, a Thanos en persona y explica el origen cósmico de las seis Gemas del Infinito.",
+    "keyCharacters": [
+      "Peter Quill",
+      "Gamora",
+      "Rocket",
+      "Drax",
+      "Groot"
+    ],
+    "mediaSource": {
+      "imdbQuery": "Guardians of the Galaxy 2014",
+      "imdbId": "tt2015381",
+      "wikiSlug": "Guardians_of_the_Galaxy_(film)"
+    }
+  },
+  {
+    "id": "avengers-age-of-ultron",
+    "order": 17,
+    "title": "Vengadores: La era de Ultrón",
+    "original": "Avengers: Age of Ultron",
+    "type": "movie",
+    "importance": "imprescindible",
+    "episodes": null,
+    "runtimeMin": 141,
+    "chronoYear": "Primavera 2015",
+    "releaseYear": 2015,
+    "phase": "Fase 2",
+    "saga": "Saga del Infinito",
+    "universe": "Tierra-616",
+    "branch": "sacred",
+    "col": 8,
+    "row": 0,
+    "palette": [
+      "#7f1d1d",
+      "#475569",
+      "#0f172a"
+    ],
+    "poster": "/posters/avengers-age-of-ultron.webp",
+    "prev": [
+      "cap-winter-soldier"
+    ],
+    "next": [
+      "ant-man",
+      "cap-civil-war"
+    ],
+    "synopsis": "Un programa de defensa global creado por Tony Stark cobra conciencia propia como Ultrón y decide extinguir a la humanidad.",
+    "note": "La destrucción de Sokovia provoca directamente el debate político que desencadena los Acuerdos de Sokovia.",
+    "mcuImpact": "Nace Visión y se une Wanda Maximoff, protagonistas clave de Bruja Escarlata y Visión y VisionQuest.",
+    "keyCharacters": [
+      "Tony Stark",
+      "Steve Rogers",
+      "Wanda Maximoff",
+      "Visión",
+      "Ultrón"
+    ],
+    "mediaSource": {
+      "imdbQuery": "Avengers Age of Ultron 2015",
+      "imdbId": "tt2395427",
+      "wikiSlug": "Avengers:_Age_of_Ultron"
+    }
+  },
+  {
+    "id": "ant-man",
+    "order": 18,
+    "title": "Ant-Man",
+    "original": "Ant-Man",
+    "type": "movie",
+    "importance": "imprescindible",
+    "episodes": null,
+    "runtimeMin": 117,
+    "chronoYear": "Verano 2015",
+    "releaseYear": 2015,
+    "phase": "Fase 2",
+    "saga": "Saga del Infinito",
+    "universe": "Tierra-616",
+    "branch": "sacred",
+    "col": 9,
+    "row": -1,
+    "palette": [
+      "#991b1b",
+      "#334155",
+      "#090d16"
+    ],
+    "poster": "/posters/ant-man.webp",
+    "prev": [
+      "avengers-age-of-ultron"
+    ],
+    "next": [
+      "cap-civil-war"
+    ],
+    "synopsis": "El ladrón reformado Scott Lang recibe de Hank Pym un traje capaz de encoger su tamaño para ejecutar un robo decisivo.",
+    "note": "Scott Lang se infiltra en el nuevo complejo de los Vengadores semanas después de la batalla de Sokovia.",
+    "mcuImpact": "Introduce el Reino Cuántico, la tecnología esencial para revertir el chasquido en Vengadores: Endgame.",
+    "keyCharacters": [
+      "Scott Lang",
+      "Hope van Dyne",
+      "Hank Pym",
+      "Darren Cross"
+    ],
+    "mediaSource": {
+      "imdbQuery": "Ant-Man 2015",
+      "imdbId": "tt0478970",
+      "wikiSlug": "Ant-Man_(film)"
+    }
+  }
+]

@@ -1,0 +1,781 @@
+[
+  {
+    "id": "black-widow",
+    "order": 20,
+    "title": "Viuda Negra",
+    "original": "Black Widow",
+    "type": "movie",
+    "importance": "imprescindible",
+    "episodes": null,
+    "runtimeMin": 134,
+    "chronoYear": "Primavera–Verano 2016",
+    "releaseYear": 2021,
+    "phase": "Fase 4",
+    "saga": "Saga del Multiverso",
+    "universe": "Tierra-616",
+    "branch": "sacred",
+    "col": 11,
+    "row": -1,
+    "palette": [
+      "#7f1d1d",
+      "#18181b",
+      "#dc2626"
+    ],
+    "poster": "/posters/black-widow.webp",
+    "prev": [
+      "cap-civil-war"
+    ],
+    "next": [
+      "avengers-infinity-war",
+      "hawkeye"
+    ],
+    "synopsis": "Prófuga tras Civil War, Natasha Romanoff se reencuentra con su familia espía para destruir definitivamente la Habitación Roja.",
+    "note": "Aunque se estrenó en la Fase 4, transcurre justo después de la huida de Natasha tras Capitán América: Civil War.",
+    "mcuImpact": "Presenta a Yelena Belova, Guardián Rojo y Taskmaster, futuros protagonistas de Ojo de Halcón y Thunderbolts*.",
+    "keyCharacters": [
+      "Natasha Romanoff",
+      "Yelena Belova",
+      "Alexei Shostakov",
+      "Melina Vostokoff"
+    ],
+    "mediaSource": {
+      "imdbQuery": "Black Widow 2021",
+      "imdbId": "tt3480822",
+      "wikiSlug": "Black_Widow_(2021_film)"
+    }
+  },
+  {
+    "id": "loki-s1",
+    "order": 28,
+    "title": "Loki (Temporada 1)",
+    "original": "Loki Season 1",
+    "type": "series",
+    "importance": "imprescindible",
+    "episodes": 6,
+    "runtimeMin": 285,
+    "chronoYear": "Fuera del Tiempo (Post-Endgame)",
+    "releaseYear": 2021,
+    "phase": "Fase 4",
+    "saga": "Saga del Multiverso",
+    "universe": "AVT / Multiverso",
+    "branch": "e10005",
+    "col": 15,
+    "row": 3,
+    "palette": [
+      "#065f46",
+      "#d97706",
+      "#090d16"
+    ],
+    "poster": "/posters/loki-s1.webp",
+    "prev": [
+      "avengers-endgame"
+    ],
+    "next": [
+      "what-if",
+      "loki-s2"
+    ],
+    "synopsis": "El Loki que escapó con el Teseracto en 2012 es capturado por la Autoridad de Variación Temporal y descubre la fragilidad de la Sagrada Línea Temporal.",
+    "note": "Aunque ocurre fuera del tiempo, nace directamente de la fuga de Loki durante el Atraco en el Tiempo de Endgame.",
+    "mcuImpact": "Rompe la Sagrada Línea Temporal, libera el Multiverso y presenta a la AVT y a Aquel Que Permanece.",
+    "keyCharacters": [
+      "Loki",
+      "Mobius",
+      "Sylvie",
+      "Ravonna Renslayer",
+      "Aquel Que Permanece"
+    ],
+    "mediaSource": {
+      "tvmazeQuery": "Loki",
+      "tvmazeSeason": 1,
+      "imdbQuery": "Loki 2021",
+      "wikiSlug": "Loki_(TV_series)"
+    }
+  },
+  {
+    "id": "what-if",
+    "order": 29,
+    "title": "¿Qué pasaría si...? (T1–T3)",
+    "original": "What If...?",
+    "type": "series",
+    "importance": "opcional",
+    "episodes": 26,
+    "runtimeMin": 830,
+    "chronoYear": "Multiverso (Infinito)",
+    "releaseYear": "2021–2024",
+    "phase": "Fase 4",
+    "saga": "Saga del Multiverso",
+    "universe": "AVT / Multiverso",
+    "branch": "e10005",
+    "col": 16,
+    "row": 3,
+    "palette": [
+      "#1e3a8a",
+      "#7c3aed",
+      "#090d16"
+    ],
+    "poster": "/posters/what-if.webp",
+    "prev": [
+      "loki-s1"
+    ],
+    "next": [],
+    "synopsis": "El Vigilante observa realidades alternativas donde un único cambio en la historia del UCM transforma por completo el destino de los héroes.",
+    "note": "Se despliega justo después de que el final de Loki T1 libere infinitas ramas en el Multiverso.",
+    "mcuImpact": "Amplía visualmente las reglas del Multiverso y presenta a la Capitana Carter y al Vigilante.",
+    "keyCharacters": [
+      "El Vigilante",
+      "Capitana Carter",
+      "Doctor Strange Supremo",
+      "Kahhori"
+    ],
+    "mediaSource": {
+      "tvmazeQuery": "What If...?",
+      "imdbQuery": "What If 2021",
+      "wikiSlug": "What_If...%3F_(TV_series)"
+    }
+  },
+  {
+    "id": "wandavision",
+    "order": 30,
+    "title": "Bruja Escarlata y Visión",
+    "original": "WandaVision",
+    "type": "series",
+    "importance": "imprescindible",
+    "episodes": 9,
+    "runtimeMin": 350,
+    "chronoYear": "Otoño 2023",
+    "releaseYear": 2021,
+    "phase": "Fase 4",
+    "saga": "Saga del Multiverso",
+    "universe": "Tierra-616",
+    "branch": "sacred",
+    "col": 15,
+    "row": -1,
+    "palette": [
+      "#991b1b",
+      "#4c1d95",
+      "#0f172a"
+    ],
+    "poster": "/posters/wandavision.webp",
+    "prev": [
+      "avengers-endgame"
+    ],
+    "next": [
+      "doctor-strange-mom",
+      "the-marvels",
+      "agatha-all-along",
+      "vision-quest"
+    ],
+    "synopsis": "Sumida en el duelo tras Endgame, Wanda Maximoff crea una realidad ideal inspirada en comedias clásicas en Westview mientras pierde el control sobre su magia.",
+    "note": "Se sitúa apenas tres semanas después de Vengadores: Endgame, inaugurando la era pos-Lapso.",
+    "mcuImpact": "Convierte a Wanda en la Bruja Escarlata, crea a Visión Blanco, da poderes a Monica Rambeau y presenta a Agatha Harkness.",
+    "keyCharacters": [
+      "Wanda Maximoff",
+      "Visión",
+      "Agatha Harkness",
+      "Monica Rambeau"
+    ],
+    "mediaSource": {
+      "tvmazeQuery": "WandaVision",
+      "imdbQuery": "WandaVision 2021",
+      "wikiSlug": "WandaVision"
+    }
+  },
+  {
+    "id": "falcon-winter-soldier",
+    "order": 31,
+    "title": "Falcon y el Soldado de Invierno",
+    "original": "The Falcon and the Winter Soldier",
+    "type": "series",
+    "importance": "imprescindible",
+    "episodes": 6,
+    "runtimeMin": 315,
+    "chronoYear": "Primavera 2024",
+    "releaseYear": 2021,
+    "phase": "Fase 4",
+    "saga": "Saga del Multiverso",
+    "universe": "Tierra-616",
+    "branch": "sacred",
+    "col": 15,
+    "row": 0,
+    "palette": [
+      "#1e3a8a",
+      "#dc2626",
+      "#1e293b"
+    ],
+    "poster": "/posters/falcon-winter-soldier.webp",
+    "prev": [
+      "avengers-endgame"
+    ],
+    "next": [
+      "shang-chi",
+      "spider-man-far-from-home",
+      "cap-brave-new-world",
+      "thunderbolts"
+    ],
+    "synopsis": "Seis meses después de Endgame, Sam Wilson y Bucky Barnes se unen para frenar a los Sin Banderas mientras el gobierno nombra a un nuevo Capitán América.",
+    "note": "Transcurre en la primavera de 2024, medio año después del regreso de la mitad de la población.",
+    "mcuImpact": "Consagra a Sam Wilson como el nuevo Capitán América y presenta a John Walker, Joaquín Torres y Valentina Allegra.",
+    "keyCharacters": [
+      "Sam Wilson",
+      "Bucky Barnes",
+      "John Walker",
+      "Barón Zemo",
+      "Valentina Allegra"
+    ],
+    "mediaSource": {
+      "tvmazeQuery": "The Falcon and the Winter Soldier",
+      "imdbQuery": "The Falcon and the Winter Soldier 2021",
+      "wikiSlug": "The_Falcon_and_the_Winter_Soldier"
+    }
+  },
+  {
+    "id": "shang-chi",
+    "order": 32,
+    "title": "Shang-Chi y la leyenda de los Diez Anillos",
+    "original": "Shang-Chi and the Legend of the Ten Rings",
+    "type": "movie",
+    "importance": "imprescindible",
+    "episodes": null,
+    "runtimeMin": 132,
+    "chronoYear": "Primavera 2024",
+    "releaseYear": 2021,
+    "phase": "Fase 4",
+    "saga": "Saga del Multiverso",
+    "universe": "Tierra-616",
+    "branch": "sacred",
+    "col": 16,
+    "row": 0,
+    "palette": [
+      "#b91c1c",
+      "#f59e0b",
+      "#1c1917"
+    ],
+    "poster": "/posters/shang-chi.webp",
+    "prev": [
+      "falcon-winter-soldier"
+    ],
+    "next": [
+      "eternals",
+      "she-hulk",
+      "wonder-man"
+    ],
+    "synopsis": "Shang-Chi debe afrontar el pasado que creía haber dejado atrás cuando es arrastrado a la red de la organización de los Diez Anillos.",
+    "note": "Ambientada durante el Festival Qingming en abril de 2024, meses después de Endgame.",
+    "mcuImpact": "Introduce los Diez Anillos y recupera a Wong, Abominación y Trevor Slattery para futuras series y películas.",
+    "keyCharacters": [
+      "Shang-Chi",
+      "Wenwu",
+      "Katy",
+      "Xialing",
+      "Trevor Slattery"
+    ],
+    "mediaSource": {
+      "imdbQuery": "Shang-Chi 2021",
+      "imdbId": "tt9376612",
+      "wikiSlug": "Shang-Chi_and_the_Legend_of_the_Ten_Rings"
+    }
+  },
+  {
+    "id": "eternals",
+    "order": 34,
+    "title": "Eternals",
+    "original": "Eternals",
+    "type": "movie",
+    "importance": "imprescindible",
+    "episodes": null,
+    "runtimeMin": 156,
+    "chronoYear": "Otoño 2024",
+    "releaseYear": 2021,
+    "phase": "Fase 4",
+    "saga": "Saga del Multiverso",
+    "universe": "Tierra-616",
+    "branch": "sacred",
+    "col": 17,
+    "row": -1,
+    "palette": [
+      "#1e3a8a",
+      "#d97706",
+      "#090d16"
+    ],
+    "poster": "/posters/eternals.webp",
+    "prev": [
+      "shang-chi"
+    ],
+    "next": [
+      "cap-brave-new-world"
+    ],
+    "synopsis": "Una raza de seres inmortales que han vivido en secreto en la Tierra durante milenios se reúne para proteger a la humanidad de los Desviantes.",
+    "note": "Aunque repasa 7.000 años de historia, su trama principal sucede en otoño de 2024 tras la energía del regreso del Lapso.",
+    "mcuImpact": "Deja la Isla Celestial (Tiamut) emergiendo en el océano, origen directo del adamantium en Brave New World.",
+    "keyCharacters": [
+      "Sersi",
+      "Ikaris",
+      "Thena",
+      "Phastos",
+      "Ajak"
+    ],
+    "mediaSource": {
+      "imdbQuery": "Eternals 2021",
+      "imdbId": "tt9032400",
+      "wikiSlug": "Eternals_(film)"
+    }
+  },
+  {
+    "id": "spider-man-no-way-home",
+    "order": 35,
+    "title": "Spider-Man: No Way Home",
+    "original": "Spider-Man: No Way Home",
+    "type": "movie",
+    "importance": "imprescindible",
+    "episodes": null,
+    "runtimeMin": 148,
+    "chronoYear": "Otoño–Invierno 2024",
+    "releaseYear": 2021,
+    "phase": "Fase 4",
+    "saga": "Saga del Multiverso",
+    "universe": "Tierra-616",
+    "branch": "sacred",
+    "col": 17,
+    "row": 1,
+    "palette": [
+      "#991b1b",
+      "#1e3a8a",
+      "#7e22ce"
+    ],
+    "poster": "/posters/spider-man-no-way-home.webp",
+    "prev": [
+      "spider-man-far-from-home"
+    ],
+    "next": [
+      "doctor-strange-mom",
+      "hawkeye",
+      "spider-man-brand-new-day"
+    ],
+    "synopsis": "Al pedir ayuda a Doctor Strange para ocultar su identidad, un hechizo fallido abre el Multiverso y trae a villanos y héroes de otras realidades.",
+    "note": "Arranca inmediatamente tras el final de Lejos de casa y se extiende hasta la Navidad de 2024.",
+    "mcuImpact": "Reinicia la vida de Peter Parker, reintroduce a Matt Murdock en cine y abre brechas entre universos.",
+    "keyCharacters": [
+      "Peter Parker",
+      "Doctor Strange",
+      "MJ",
+      "Duende Verde",
+      "Matt Murdock"
+    ],
+    "mediaSource": {
+      "imdbQuery": "Spider-Man No Way Home 2021",
+      "imdbId": "tt10872600",
+      "wikiSlug": "Spider-Man:_No_Way_Home"
+    }
+  },
+  {
+    "id": "doctor-strange-mom",
+    "order": 36,
+    "title": "Doctor Strange en el multiverso de la locura",
+    "original": "Doctor Strange in the Multiverse of Madness",
+    "type": "movie",
+    "importance": "imprescindible",
+    "episodes": null,
+    "runtimeMin": 126,
+    "chronoYear": "Noviembre 2024",
+    "releaseYear": 2022,
+    "phase": "Fase 4",
+    "saga": "Saga del Multiverso",
+    "universe": "Tierra-616",
+    "branch": "sacred",
+    "col": 18,
+    "row": -1,
+    "palette": [
+      "#7f1d1d",
+      "#581c87",
+      "#0f172a"
+    ],
+    "poster": "/posters/doctor-strange-mom.webp",
+    "prev": [
+      "wandavision",
+      "spider-man-no-way-home"
+    ],
+    "next": [
+      "moon-knight",
+      "black-panther-wakanda-forever"
+    ],
+    "synopsis": "Stephen Strange viaja por realidades alternativas junto a América Chávez para frenar a una Bruja Escarlata corrompida por el Darkhold.",
+    "note": "Continúa directamente el arco de Wanda tras Bruja Escarlata y Visión y las grietas vistas en No Way Home.",
+    "mcuImpact": "Explica el peligro de las incursiones entre universos, el Darkhold y presenta a los Illuminati y a América Chávez.",
+    "keyCharacters": [
+      "Stephen Strange",
+      "Wanda Maximoff",
+      "América Chávez",
+      "Wong",
+      "Clea"
+    ],
+    "mediaSource": {
+      "imdbQuery": "Doctor Strange in the Multiverse of Madness 2022",
+      "imdbId": "tt9419884",
+      "wikiSlug": "Doctor_Strange_in_the_Multiverse_of_Madness"
+    }
+  },
+  {
+    "id": "hawkeye",
+    "order": 37,
+    "title": "Ojo de Halcón",
+    "original": "Hawkeye",
+    "type": "series",
+    "importance": "imprescindible",
+    "episodes": 6,
+    "runtimeMin": 290,
+    "chronoYear": "Diciembre 2024",
+    "releaseYear": 2021,
+    "phase": "Fase 4",
+    "saga": "Saga del Multiverso",
+    "universe": "Tierra-616",
+    "branch": "street",
+    "col": 18,
+    "row": 1,
+    "palette": [
+      "#581c87",
+      "#1e293b",
+      "#dc2626"
+    ],
+    "poster": "/posters/hawkeye.webp",
+    "prev": [
+      "daredevil-classic",
+      "black-widow",
+      "spider-man-no-way-home"
+    ],
+    "next": [
+      "echo",
+      "thunderbolts"
+    ],
+    "synopsis": "Durante la Navidad de 2024 en Nueva York, Clint Barton forma equipo con la joven arquera Kate Bishop para cerrar las cuentas pendientes de su pasado como Ronin.",
+    "note": "Transcurre en la misma Navidad de 2024 que el cierre de Spider-Man: No Way Home.",
+    "mcuImpact": "Presenta a Kate Bishop y Maya Lopez (Echo), reintroduce a Kingpin en el UCM y continúa el duelo de Yelena Belova.",
+    "keyCharacters": [
+      "Clint Barton",
+      "Kate Bishop",
+      "Yelena Belova",
+      "Maya Lopez",
+      "Wilson Fisk"
+    ],
+    "mediaSource": {
+      "tvmazeQuery": "Hawkeye",
+      "imdbQuery": "Hawkeye 2021",
+      "wikiSlug": "Hawkeye_(miniseries)"
+    }
+  },
+  {
+    "id": "moon-knight",
+    "order": 38,
+    "title": "Caballero Luna",
+    "original": "Moon Knight",
+    "type": "series",
+    "importance": "recomendada",
+    "episodes": 6,
+    "runtimeMin": 287,
+    "chronoYear": "Primavera 2025",
+    "releaseYear": 2022,
+    "phase": "Fase 4",
+    "saga": "Saga del Multiverso",
+    "universe": "Tierra-616",
+    "branch": "sacred",
+    "col": 19,
+    "row": -1,
+    "palette": [
+      "#334155",
+      "#ca8a04",
+      "#090d16"
+    ],
+    "poster": "/posters/moon-knight.webp",
+    "prev": [
+      "doctor-strange-mom"
+    ],
+    "next": [
+      "she-hulk"
+    ],
+    "synopsis": "Steven Grant descubre que comparte cuerpo con el mercenario Marc Spector y que es el avatar del dios egipcio Khonshu en una batalla entre dioses.",
+    "note": "Ubicada en la primavera de 2025 como una aventura independiente en Londres y Egipto.",
+    "mcuImpact": "Introduce el panteón de los dioses egipcios y un nuevo héroe sobrenatural en Tierra-616.",
+    "keyCharacters": [
+      "Marc Spector",
+      "Steven Grant",
+      "Layla El-Faouly",
+      "Arthur Harrow",
+      "Khonshu"
+    ],
+    "mediaSource": {
+      "tvmazeQuery": "Moon Knight",
+      "imdbQuery": "Moon Knight 2022",
+      "wikiSlug": "Moon_Knight_(miniseries)"
+    }
+  },
+  {
+    "id": "black-panther-wakanda-forever",
+    "order": 39,
+    "title": "Black Panther: Wakanda Forever",
+    "original": "Black Panther: Wakanda Forever",
+    "type": "movie",
+    "importance": "imprescindible",
+    "episodes": null,
+    "runtimeMin": 161,
+    "chronoYear": "Primavera 2025",
+    "releaseYear": 2022,
+    "phase": "Fase 4",
+    "saga": "Saga del Multiverso",
+    "universe": "Tierra-616",
+    "branch": "sacred",
+    "col": 19,
+    "row": 0,
+    "palette": [
+      "#1e1b4b",
+      "#0d9488",
+      "#0f172a"
+    ],
+    "poster": "/posters/black-panther-wakanda-forever.webp",
+    "prev": [
+      "doctor-strange-mom"
+    ],
+    "next": [
+      "ms-marvel",
+      "thor-love-and-thunder",
+      "ant-man-quantumania",
+      "ironheart"
+    ],
+    "synopsis": "Tras la muerte del rey T'Challa, Shuri y los líderes de Wakanda protegen su nación del reino submarino de Talokan y su soberano, Namor.",
+    "note": "La cronología oficial la sitúa en primavera de 2025, un año después del fallecimiento de T'Challa.",
+    "mcuImpact": "Coronoa a Shuri como nueva Black Panther, presenta a Namor y Talokan y hace debutar a Riri Williams (Ironheart).",
+    "keyCharacters": [
+      "Shuri",
+      "Namor",
+      "Okoye",
+      "Riri Williams",
+      "Ramonda"
+    ],
+    "mediaSource": {
+      "imdbQuery": "Black Panther Wakanda Forever 2022",
+      "imdbId": "tt9114286",
+      "wikiSlug": "Black_Panther:_Wakanda_Forever"
+    }
+  },
+  {
+    "id": "she-hulk",
+    "order": 41,
+    "title": "She-Hulk: Abogada Hulka",
+    "original": "She-Hulk: Attorney at Law",
+    "type": "series",
+    "importance": "recomendada",
+    "episodes": 9,
+    "runtimeMin": 295,
+    "chronoYear": "Verano 2025",
+    "releaseYear": 2022,
+    "phase": "Fase 4",
+    "saga": "Saga del Multiverso",
+    "universe": "Tierra-616",
+    "branch": "sacred",
+    "col": 20,
+    "row": -1,
+    "palette": [
+      "#15803d",
+      "#6b21a8",
+      "#0f172a"
+    ],
+    "poster": "/posters/she-hulk.webp",
+    "prev": [
+      "shang-chi",
+      "moon-knight"
+    ],
+    "next": [
+      "werewolf-by-night",
+      "ant-man-quantumania"
+    ],
+    "synopsis": "La abogada Jennifer Walters adquiere poderes gamma tras un accidente con su primo Bruce Banner y lidera una división legal especializada en superhumanos.",
+    "note": "Ocurre en el verano de 2025 con cameos de Wong, Abominación, Daredevil y Bruce Banner.",
+    "mcuImpact": "Presenta a Jennifer Walters, al hijo de Hulk (Skaar) y recupera a Matt Murdock con humor en Tierra-616.",
+    "keyCharacters": [
+      "Jennifer Walters",
+      "Bruce Banner",
+      "Emil Blonsky",
+      "Matt Murdock",
+      "Wong"
+    ],
+    "mediaSource": {
+      "tvmazeQuery": "She-Hulk: Attorney at Law",
+      "imdbQuery": "She-Hulk Attorney at Law 2022",
+      "wikiSlug": "She-Hulk:_Attorney_at_Law"
+    }
+  },
+  {
+    "id": "ms-marvel",
+    "order": 42,
+    "title": "Ms. Marvel",
+    "original": "Ms. Marvel",
+    "type": "series",
+    "importance": "imprescindible",
+    "episodes": 6,
+    "runtimeMin": 270,
+    "chronoYear": "Otoño 2025",
+    "releaseYear": 2022,
+    "phase": "Fase 4",
+    "saga": "Saga del Multiverso",
+    "universe": "Tierra-616",
+    "branch": "cosmic",
+    "col": 20,
+    "row": 2,
+    "palette": [
+      "#1d4ed8",
+      "#d97706",
+      "#991b1b"
+    ],
+    "poster": "/posters/ms-marvel.webp",
+    "prev": [
+      "black-panther-wakanda-forever"
+    ],
+    "next": [
+      "the-marvels"
+    ],
+    "synopsis": "Kamala Khan, una adolescente fan de Capitana Marvel en Nueva Jersey, desbloquea poderes cósmicos gracias a un antiguo brazalete familiar.",
+    "note": "Su escena poscréditos intercambia su posición directamente con Carol Danvers, enlazando con The Marvels.",
+    "mcuImpact": "Presenta a Kamala Khan, el brazalete cuántico y menciona por primera vez la palabra mutante en Tierra-616.",
+    "keyCharacters": [
+      "Kamala Khan",
+      "Bruno Carrelli",
+      "Nakia Bahadir",
+      "Muneeba Khan"
+    ],
+    "mediaSource": {
+      "tvmazeQuery": "Ms. Marvel",
+      "imdbQuery": "Ms Marvel 2022",
+      "wikiSlug": "Ms._Marvel_(miniseries)"
+    }
+  },
+  {
+    "id": "thor-love-and-thunder",
+    "order": 43,
+    "title": "Thor: Love and Thunder",
+    "original": "Thor: Love and Thunder",
+    "type": "movie",
+    "importance": "imprescindible",
+    "episodes": null,
+    "runtimeMin": 119,
+    "chronoYear": "Otoño 2025",
+    "releaseYear": 2022,
+    "phase": "Fase 4",
+    "saga": "Saga del Multiverso",
+    "universe": "Tierra-616",
+    "branch": "sacred",
+    "col": 20,
+    "row": 0,
+    "palette": [
+      "#db2777",
+      "#2563eb",
+      "#1e1b4b"
+    ],
+    "poster": "/posters/thor-love-and-thunder.webp",
+    "prev": [
+      "black-panther-wakanda-forever"
+    ],
+    "next": [
+      "gotg-holiday-special"
+    ],
+    "synopsis": "Thor busca paz interior hasta que Gorr el Carnicero de Dioses amenaza a todos los inmortales, obligándolo a aliarse con Jane Foster como Mighty Thor.",
+    "note": "Transcurre en otoño de 2025 y muestra la despedida de Thor junto a los Guardianes de la Galaxia.",
+    "mcuImpact": "Presenta a Zeus, a la hija adoptiva de Thor (Amor) y establece el camino separado de los Guardianes.",
+    "keyCharacters": [
+      "Thor",
+      "Jane Foster",
+      "Gorr",
+      "Valquiria",
+      "Korg"
+    ],
+    "mediaSource": {
+      "imdbQuery": "Thor Love and Thunder 2022",
+      "imdbId": "tt10648342",
+      "wikiSlug": "Thor:_Love_and_Thunder"
+    }
+  },
+  {
+    "id": "werewolf-by-night",
+    "order": 44,
+    "title": "La maldición del Hombre Lobo",
+    "original": "Werewolf by Night",
+    "type": "special",
+    "importance": "opcional",
+    "episodes": null,
+    "runtimeMin": 53,
+    "chronoYear": "Otoño 2025",
+    "releaseYear": 2022,
+    "phase": "Fase 4",
+    "saga": "Saga del Multiverso",
+    "universe": "Tierra-616",
+    "branch": "sacred",
+    "col": 21,
+    "row": -1,
+    "palette": [
+      "#18181b",
+      "#475569",
+      "#7f1d1d"
+    ],
+    "poster": "/posters/werewolf-by-night.webp",
+    "prev": [
+      "she-hulk"
+    ],
+    "next": [],
+    "synopsis": "Una sociedad secreta de cazadores de monstruos se reúne en una mansión gótica para competir por la Piedra de Sangre.",
+    "note": "Especial de Halloween en blanco y negro ubicado dentro del rincón sobrenatural de 2025.",
+    "mcuImpact": "Presenta a Jack Russell, Elsa Bloodstone y Man-Thing en el lado más terrorífico del UCM.",
+    "keyCharacters": [
+      "Jack Russell",
+      "Elsa Bloodstone",
+      "Man-Thing",
+      "Verussa Bloodstone"
+    ],
+    "mediaSource": {
+      "imdbQuery": "Werewolf by Night 2022",
+      "imdbId": "tt15318872",
+      "wikiSlug": "Werewolf_by_Night_(TV_special)"
+    }
+  },
+  {
+    "id": "gotg-holiday-special",
+    "order": 45,
+    "title": "Guardianes de la Galaxia: Especial Felices Fiestas",
+    "original": "The Guardians of the Galaxy Holiday Special",
+    "type": "special",
+    "importance": "imprescindible",
+    "episodes": null,
+    "runtimeMin": 44,
+    "chronoYear": "Diciembre 2025",
+    "releaseYear": 2022,
+    "phase": "Fase 4",
+    "saga": "Saga del Multiverso",
+    "universe": "Tierra-616",
+    "branch": "cosmic",
+    "col": 21,
+    "row": 2,
+    "palette": [
+      "#b91c1c",
+      "#15803d",
+      "#0f172a"
+    ],
+    "poster": "/posters/gotg-holiday-special.webp",
+    "prev": [
+      "thor-love-and-thunder"
+    ],
+    "next": [
+      "gotg-3"
+    ],
+    "synopsis": "Para animar a Peter Quill en Navidad, Mantis y Drax viajan a la Tierra con el absurdo plan de regalarle a Kevin Bacon.",
+    "note": "Puente directo en la Navidad de 2025 entre Love and Thunder y Guardianes de la Galaxia Vol. 3.",
+    "mcuImpact": "Revela que Mantis es hermana de Peter Quill y muestra a los Guardianes ya establecidos en Sapiencial.",
+    "keyCharacters": [
+      "Mantis",
+      "Drax",
+      "Peter Quill",
+      "Kevin Bacon",
+      "Cosmo"
+    ],
+    "mediaSource": {
+      "imdbQuery": "Guardians of the Galaxy Holiday Special 2022",
+      "imdbId": "tt13623136",
+      "wikiSlug": "The_Guardians_of_the_Galaxy_Holiday_Special"
+    }
+  }
+]

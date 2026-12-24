@@ -1,0 +1,17 @@
+{
+  "name": "UCM · Cronología Completa",
+  "short_name": "UCM",
+  "description": "Árbol cronológico interactivo del UCM con películas, series, especiales y carátulas oficiales",
+  "start_url": "./",
+  "display": "standalone",
+  "theme_color": "#e11d2a",
+  "background_color": "#f4f6fb",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

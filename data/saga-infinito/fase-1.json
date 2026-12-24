@@ -1,0 +1,277 @@
+[
+  {
+    "id": "cap-first-avenger",
+    "order": 2,
+    "title": "Capitán América: El primer vengador",
+    "original": "Captain America: The First Avenger",
+    "type": "movie",
+    "importance": "imprescindible",
+    "episodes": null,
+    "runtimeMin": 124,
+    "chronoYear": "1943–1945",
+    "releaseYear": 2011,
+    "phase": "Fase 1",
+    "saga": "Saga del Infinito",
+    "universe": "Tierra-616",
+    "branch": "sacred",
+    "col": 1,
+    "row": 0,
+    "palette": [
+      "#1e3a8a",
+      "#991b1b",
+      "#0f172a"
+    ],
+    "poster": "/posters/cap-first-avenger.webp",
+    "prev": [
+      "eyes-of-wakanda"
+    ],
+    "next": [
+      "agent-carter",
+      "captain-marvel"
+    ],
+    "synopsis": "El joven Steve Rogers se somete al experimento del supersoldado durante la Segunda Guerra Mundial para detener a Cráneo Rojo y la organización HYDRA.",
+    "note": "Ambientada en la Segunda Guerra Mundial, presenta el origen de Steve Rogers, el Teseracto y la amenaza histórica de HYDRA.",
+    "mcuImpact": "Introduce el suero del supersoldado, el escudo de vibranium y la primera Gema del Infinito vista en la saga.",
+    "keyCharacters": [
+      "Steve Rogers",
+      "Peggy Carter",
+      "Bucky Barnes",
+      "Cráneo Rojo",
+      "Howard Stark"
+    ],
+    "mediaSource": {
+      "imdbQuery": "Captain America The First Avenger 2011",
+      "imdbId": "tt0458339",
+      "wikiSlug": "Captain_America:_The_First_Avenger"
+    }
+  },
+  {
+    "id": "iron-man",
+    "order": 6,
+    "title": "Iron Man",
+    "original": "Iron Man",
+    "type": "movie",
+    "importance": "imprescindible",
+    "episodes": null,
+    "runtimeMin": 126,
+    "chronoYear": "2008",
+    "releaseYear": 2008,
+    "phase": "Fase 1",
+    "saga": "Saga del Infinito",
+    "universe": "Tierra-616",
+    "branch": "sacred",
+    "col": 3,
+    "row": 0,
+    "palette": [
+      "#991b1b",
+      "#d97706",
+      "#450a0a"
+    ],
+    "poster": "/posters/iron-man.webp",
+    "prev": [
+      "captain-marvel"
+    ],
+    "next": [
+      "iron-man-2",
+      "incredible-hulk",
+      "thor"
+    ],
+    "synopsis": "Tras ser secuestrado, el genio multimillonario Tony Stark construye una armadura de alta tecnología para escapar y decide usar su ingenio para proteger el mundo.",
+    "note": "Tony Stark construye su armadura y revela al mundo que es Iron Man. Nick Fury le presenta por primera vez la Iniciativa Vengadores.",
+    "mcuImpact": "Da comienzo a la era moderna de los superhéroes y establece el pilar central de toda la Saga del Infinito.",
+    "keyCharacters": [
+      "Tony Stark",
+      "Pepper Potts",
+      "James Rhodes",
+      "Obadiah Stane",
+      "Nick Fury"
+    ],
+    "mediaSource": {
+      "imdbQuery": "Iron Man 2008",
+      "imdbId": "tt0371746",
+      "wikiSlug": "Iron_Man_(2008_film)"
+    }
+  },
+  {
+    "id": "iron-man-2",
+    "order": 7,
+    "title": "Iron Man 2",
+    "original": "Iron Man 2",
+    "type": "movie",
+    "importance": "imprescindible",
+    "episodes": null,
+    "runtimeMin": 124,
+    "chronoYear": "2010",
+    "releaseYear": 2010,
+    "phase": "Fase 1",
+    "saga": "Saga del Infinito",
+    "universe": "Tierra-616",
+    "branch": "sacred",
+    "col": 4,
+    "row": -1,
+    "palette": [
+      "#7f1d1d",
+      "#b45309",
+      "#1e293b"
+    ],
+    "poster": "/posters/iron-man-2.webp",
+    "prev": [
+      "iron-man"
+    ],
+    "next": [
+      "avengers"
+    ],
+    "synopsis": "Con su identidad ya pública, Tony Stark afronta la presión del gobierno, el envenenamiento por paladio y la venganza de Ivan Vanko.",
+    "note": "Forma parte de la Gran Semana de Fury junto a El increíble Hulk y Thor, ampliando la presencia de S.H.I.E.L.D.",
+    "mcuImpact": "Presenta a Natasha Romanoff (Viuda Negra), convierte a Rhodey en Máquina de Guerra y profundiza en el legado de Howard Stark.",
+    "keyCharacters": [
+      "Tony Stark",
+      "Natasha Romanoff",
+      "James Rhodes",
+      "Ivan Vanko",
+      "Nick Fury"
+    ],
+    "mediaSource": {
+      "imdbQuery": "Iron Man 2 2010",
+      "imdbId": "tt1228705",
+      "wikiSlug": "Iron_Man_2"
+    }
+  },
+  {
+    "id": "incredible-hulk",
+    "order": 8,
+    "title": "El increíble Hulk",
+    "original": "The Incredible Hulk",
+    "type": "movie",
+    "importance": "imprescindible",
+    "episodes": null,
+    "runtimeMin": 112,
+    "chronoYear": "2010",
+    "releaseYear": 2008,
+    "phase": "Fase 1",
+    "saga": "Saga del Infinito",
+    "universe": "Tierra-616",
+    "branch": "sacred",
+    "col": 4,
+    "row": 0,
+    "palette": [
+      "#14532d",
+      "#15803d",
+      "#052e16"
+    ],
+    "poster": "/posters/incredible-hulk.webp",
+    "prev": [
+      "iron-man"
+    ],
+    "next": [
+      "avengers"
+    ],
+    "synopsis": "Bruce Banner busca una cura para su radiación gamma mientras huye del general Ross y se enfrenta a la monstruosa Abominación.",
+    "note": "Transcurre en paralelo a Iron Man 2 y Thor durante la misma semana, como confirman los monitores de S.H.I.E.L.D.",
+    "mcuImpact": "Introduce a Bruce Banner, al general Thaddeus Ross y a Abominación, personajes que regresan en fases posteriores.",
+    "keyCharacters": [
+      "Bruce Banner",
+      "Betty Ross",
+      "Thaddeus Ross",
+      "Emil Blonsky"
+    ],
+    "mediaSource": {
+      "imdbQuery": "The Incredible Hulk 2008",
+      "imdbId": "tt0800080",
+      "wikiSlug": "The_Incredible_Hulk_(film)"
+    }
+  },
+  {
+    "id": "thor",
+    "order": 9,
+    "title": "Thor",
+    "original": "Thor",
+    "type": "movie",
+    "importance": "imprescindible",
+    "episodes": null,
+    "runtimeMin": 115,
+    "chronoYear": "2010",
+    "releaseYear": 2011,
+    "phase": "Fase 1",
+    "saga": "Saga del Infinito",
+    "universe": "Tierra-616",
+    "branch": "sacred",
+    "col": 4,
+    "row": 1,
+    "palette": [
+      "#1e3a8a",
+      "#475569",
+      "#7f1d1d"
+    ],
+    "poster": "/posters/thor.webp",
+    "prev": [
+      "iron-man"
+    ],
+    "next": [
+      "avengers"
+    ],
+    "synopsis": "Desterrado de Asgard por su arrogancia, el Dios del Trueno cae en Nuevo México sin poderes y debe demostrar ser digno de empuñar el Mjolnir.",
+    "note": "El agente Coulson abandona a Tony Stark en Iron Man 2 para investigar la llegada del martillo de Thor en Nuevo México.",
+    "mcuImpact": "Abre la puerta al lado mitológico del UCM y presenta a Loki, Ojo de Halcón y Asgard.",
+    "keyCharacters": [
+      "Thor",
+      "Loki",
+      "Jane Foster",
+      "Odín",
+      "Clint Barton"
+    ],
+    "mediaSource": {
+      "imdbQuery": "Thor 2011",
+      "imdbId": "tt0800369",
+      "wikiSlug": "Thor_(film)"
+    }
+  },
+  {
+    "id": "avengers",
+    "order": 10,
+    "title": "Los Vengadores",
+    "original": "The Avengers",
+    "type": "movie",
+    "importance": "imprescindible",
+    "episodes": null,
+    "runtimeMin": 143,
+    "chronoYear": "2012",
+    "releaseYear": 2012,
+    "phase": "Fase 1",
+    "saga": "Saga del Infinito",
+    "universe": "Tierra-616",
+    "branch": "sacred",
+    "col": 5,
+    "row": 0,
+    "palette": [
+      "#1e3a8a",
+      "#0ea5e9",
+      "#0f172a"
+    ],
+    "poster": "/posters/avengers.webp",
+    "prev": [
+      "iron-man-2",
+      "incredible-hulk",
+      "thor"
+    ],
+    "next": [
+      "thor-dark-world",
+      "iron-man-3"
+    ],
+    "synopsis": "Nick Fury reúne a Iron Man, Capitán América, Thor, Hulk, Viuda Negra y Ojo de Halcón para frenar la invasión Chitauri liderada por Loki.",
+    "note": "La Batalla de Nueva York marca el punto de inflexión que divide el mundo del UCM en un antes y un después.",
+    "mcuImpact": "Forma el equipo original de los Vengadores, muestra a Thanos por primera vez y origina el desvío temporal de Loki.",
+    "keyCharacters": [
+      "Iron Man",
+      "Capitán América",
+      "Thor",
+      "Hulk",
+      "Loki"
+    ],
+    "mediaSource": {
+      "imdbQuery": "The Avengers 2012",
+      "imdbId": "tt0848228",
+      "wikiSlug": "The_Avengers_(2012_film)"
+    }
+  }
+]

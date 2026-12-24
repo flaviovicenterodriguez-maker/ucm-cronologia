@@ -1,0 +1,266 @@
+[
+  {
+    "id": "eyes-of-wakanda",
+    "order": 1,
+    "title": "Ojos de Wakanda",
+    "original": "Eyes of Wakanda",
+    "type": "series",
+    "importance": "opcional",
+    "episodes": 4,
+    "runtimeMin": 120,
+    "chronoYear": "Antigüedad (1260 a.C.–1896)",
+    "releaseYear": 2025,
+    "phase": "Fase 6",
+    "saga": "Saga del Multiverso",
+    "universe": "Tierra-616",
+    "branch": "sacred",
+    "col": 0,
+    "row": 0,
+    "palette": [
+      "#1e1b4b",
+      "#d97706",
+      "#090d16"
+    ],
+    "poster": "/posters/eyes-of-wakanda.webp",
+    "prev": [],
+    "next": [
+      "cap-first-avenger"
+    ],
+    "synopsis": "Antología animada que sigue a valientes guerreros wakandianos de distintas épocas mientras recuperan artefactos de vibranium perdidos por todo el mundo.",
+    "note": "Aunque se estrenó en la Fase 6, es el relato más antiguo de la cronología oficial del UCM.",
+    "mcuImpact": "Expande el lore milenario de Wakanda y el vibranium mucho antes de la Segunda Guerra Mundial.",
+    "keyCharacters": [
+      "Noni",
+      "B'Kai",
+      "Memnon",
+      "Kuda"
+    ],
+    "mediaSource": {
+      "tvmazeQuery": "Eyes of Wakanda",
+      "imdbQuery": "Eyes of Wakanda 2025",
+      "wikiSlug": "Eyes_of_Wakanda"
+    }
+  },
+  {
+    "id": "fantastic-four-first-steps",
+    "order": 4,
+    "title": "Los Cuatro Fantásticos: Primeros pasos",
+    "original": "The Fantastic Four: First Steps",
+    "type": "movie",
+    "importance": "imprescindible",
+    "episodes": null,
+    "runtimeMin": 115,
+    "chronoYear": "1964 (Tierra-828)",
+    "releaseYear": 2025,
+    "phase": "Fase 6",
+    "saga": "Saga del Multiverso",
+    "universe": "Tierra-828",
+    "branch": "e828",
+    "col": 2,
+    "row": -2,
+    "palette": [
+      "#0284c7",
+      "#0369a1",
+      "#0c4a6e"
+    ],
+    "poster": "/posters/fantastic-four-first-steps.webp",
+    "prev": [],
+    "next": [
+      "avengers-doomsday"
+    ],
+    "synopsis": "En un mundo retrofuturista de los años 60, Reed Richards, Sue Storm, Johnny Storm y Ben Grimm defienden su Tierra de Galactus y Silver Surfer.",
+    "note": "Ocurre en un universo paralelo ambientado en 1964 antes de enlazar con la Tierra-616 en la convergencia multiversal.",
+    "mcuImpact": "Introduce a la Primera Familia de Marvel y a Galactus, piezas esenciales para Avengers: Doomsday.",
+    "keyCharacters": [
+      "Reed Richards",
+      "Sue Storm",
+      "Johnny Storm",
+      "Ben Grimm",
+      "Galactus"
+    ],
+    "mediaSource": {
+      "imdbQuery": "The Fantastic Four First Steps 2025",
+      "imdbId": "tt10676052",
+      "wikiSlug": "The_Fantastic_Four:_First_Steps"
+    }
+  },
+  {
+    "id": "vision-quest",
+    "order": 57,
+    "title": "VisionQuest",
+    "original": "VisionQuest",
+    "type": "series",
+    "importance": "imprescindible",
+    "episodes": 8,
+    "runtimeMin": 360,
+    "chronoYear": "2027",
+    "releaseYear": 2026,
+    "phase": "Fase 6",
+    "saga": "Saga del Multiverso",
+    "universe": "Tierra-616",
+    "branch": "sacred",
+    "col": 26,
+    "row": -1,
+    "palette": [
+      "#475569",
+      "#0284c7",
+      "#0f172a"
+    ],
+    "poster": "/posters/vision-quest.webp",
+    "prev": [
+      "wandavision",
+      "agatha-all-along"
+    ],
+    "next": [
+      "avengers-doomsday"
+    ],
+    "synopsis": "Tras recuperar sus recuerdos en Westview, Visión Blanco emprende un viaje para comprender su identidad, su propósito y su vínculo con la familia Maximoff.",
+    "note": "Culmina la trilogía televisiva iniciada en Bruja Escarlata y Visión y continuada en Agatha, ¿quién si no?.",
+    "mcuImpact": "Define el destino de Visión Blanco y recupera las inteligencias artificiales y amenazas robóticas rumbo a Doomsday.",
+    "keyCharacters": [
+      "Visión Blanco",
+      "Ultrón",
+      "Jocasta",
+      "Billy Maximoff"
+    ],
+    "mediaSource": {
+      "tvmazeQuery": "VisionQuest",
+      "imdbQuery": "VisionQuest 2026",
+      "wikiSlug": "VisionQuest"
+    }
+  },
+  {
+    "id": "spider-man-brand-new-day",
+    "order": 58,
+    "title": "Spider-Man: Brand New Day",
+    "original": "Spider-Man: Brand New Day",
+    "type": "movie",
+    "importance": "imprescindible",
+    "episodes": null,
+    "runtimeMin": 140,
+    "chronoYear": "2027–2028",
+    "releaseYear": 2026,
+    "phase": "Fase 6",
+    "saga": "Saga del Multiverso",
+    "universe": "Tierra-616",
+    "branch": "street",
+    "col": 26,
+    "row": 1,
+    "palette": [
+      "#b91c1c",
+      "#1d4ed8",
+      "#18181b"
+    ],
+    "poster": "/posters/spider-man-brand-new-day.webp",
+    "prev": [
+      "spider-man-no-way-home",
+      "daredevil-born-again"
+    ],
+    "next": [
+      "avengers-doomsday"
+    ],
+    "synopsis": "Completamente solo tras el hechizo de olvido, Peter Parker inicia una nueva etapa callejera en Nueva York justo antes de la gran crisis multiversal.",
+    "note": "Es el primer capítulo de Peter Parker sin la red de apoyo de los Vengadores tras No Way Home.",
+    "mcuImpact": "Sitúa a Spider-Man como héroe maduro y callejero listo para afrontar el colapso de las realidades en Doomsday.",
+    "keyCharacters": [
+      "Peter Parker",
+      "MJ",
+      "Ned Leeds",
+      "Frank Castle"
+    ],
+    "mediaSource": {
+      "imdbQuery": "Spider-Man Brand New Day 2026",
+      "imdbId": "tt22084616",
+      "wikiSlug": "Spider-Man:_Brand_New_Day"
+    }
+  },
+  {
+    "id": "wonder-man",
+    "order": 59,
+    "title": "Wonder Man",
+    "original": "Wonder Man",
+    "type": "series",
+    "importance": "recomendada",
+    "episodes": 8,
+    "runtimeMin": 320,
+    "chronoYear": "2026–2027",
+    "releaseYear": 2026,
+    "phase": "Fase 6",
+    "saga": "Saga del Multiverso",
+    "universe": "Tierra-616",
+    "branch": "sacred",
+    "col": 25,
+    "row": 1,
+    "palette": [
+      "#b91c1c",
+      "#f59e0b",
+      "#1e293b"
+    ],
+    "poster": "/posters/wonder-man.webp",
+    "prev": [
+      "shang-chi"
+    ],
+    "next": [],
+    "synopsis": "Simon Williams, un actor que aspira a protagonizar una película de superhéroes, descubre sus propios poderes extraordinarios en el sátirico corazón de Hollywood.",
+    "note": "Bajo el sello Marvel Spotlight, ofrece una mirada distinta y autocontenida al mundo de los héroes famosos.",
+    "mcuImpact": "Recupera al entrañable Trevor Slattery y presenta a Simon Williams como nueva figura con poderes iónicos.",
+    "keyCharacters": [
+      "Simon Williams",
+      "Trevor Slattery",
+      "Eric Williams"
+    ],
+    "mediaSource": {
+      "tvmazeQuery": "Wonder Man",
+      "imdbQuery": "Wonder Man 2026",
+      "wikiSlug": "Wonder_Man_(miniseries)"
+    }
+  },
+  {
+    "id": "avengers-doomsday",
+    "order": 60,
+    "title": "Avengers: Doomsday",
+    "original": "Avengers: Doomsday",
+    "type": "movie",
+    "importance": "imprescindible",
+    "episodes": null,
+    "runtimeMin": 165,
+    "chronoYear": "2028 (Convergencia)",
+    "releaseYear": 2026,
+    "phase": "Fase 6",
+    "saga": "Saga del Multiverso",
+    "universe": "Convergencia Multiversal",
+    "branch": "convergence",
+    "col": 28,
+    "row": 0,
+    "palette": [
+      "#065f46",
+      "#10b981",
+      "#0f172a"
+    ],
+    "poster": "/posters/avengers-doomsday.webp",
+    "prev": [
+      "fantastic-four-first-steps",
+      "the-marvels",
+      "deadpool-and-wolverine",
+      "thunderbolts",
+      "vision-quest",
+      "spider-man-brand-new-day"
+    ],
+    "next": [],
+    "synopsis": "Las realidades del Multiverso chocan cuando el Doctor Doom emerge como la mayor amenaza existencial, forzando la unión de héroes de múltiples Tierras.",
+    "note": "Es el gran evento culminante donde convergen Tierra-616, Tierra-828, Tierra-10005 y el destino de la AVT.",
+    "mcuImpact": "Reúne a Vengadores, Thunderbolts*, Cuatro Fantásticos y héroes multiversales frente al Doctor Doom.",
+    "keyCharacters": [
+      "Doctor Doom",
+      "Sam Wilson",
+      "Reed Richards",
+      "Yelena Belova",
+      "Thor"
+    ],
+    "mediaSource": {
+      "imdbQuery": "Avengers Doomsday 2026",
+      "imdbId": "tt21357150",
+      "wikiSlug": "Avengers:_Doomsday"
+    }
+  }
+]

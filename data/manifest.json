@@ -1,0 +1,19 @@
+{
+  "title": "UCM · Cronología Completa",
+  "version": "2.0.0",
+  "updatedAt": "2026-12-24",
+  "totalEntries": 60,
+  "counts": {
+    "movies": 39,
+    "series": 19,
+    "specials": 2
+  },
+  "files": [
+    "/data/saga-infinito/fase-1.json",
+    "/data/saga-infinito/fase-2.json",
+    "/data/saga-infinito/fase-3.json",
+    "/data/saga-multiverso/fase-4.json",
+    "/data/saga-multiverso/fase-5.json",
+    "/data/saga-multiverso/fase-6.json"
+  ]
+}
