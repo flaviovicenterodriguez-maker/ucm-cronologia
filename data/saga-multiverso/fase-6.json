@@ -47,6 +47,11 @@
       "availability": "streaming",
       "note": "Serie original disponible al completo en suscripción Disney+",
       "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
+    },
+    "ratings": {
+      "imdb": 7.4,
+      "rt": 86,
+      "metacritic": 72
     }
   },
   {
@@ -98,6 +103,11 @@
       "availability": "streaming",
       "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
       "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
+    },
+    "ratings": {
+      "imdb": 7.2,
+      "rt": 87,
+      "metacritic": 65
     }
   },
   {
@@ -151,6 +161,11 @@
       "availability": "streaming",
       "note": "Serie original disponible al completo en suscripción Disney+",
       "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
+    },
+    "ratings": {
+      "imdb": null,
+      "rt": null,
+      "metacritic": null
     }
   },
   {
@@ -204,6 +219,11 @@
       "availability": "cinema",
       "note": "Estreno en cines en 2026 (Sony Pictures) y posterior llegada a plataformas digitales",
       "searchUrl": "https://www.justwatch.com/es/buscar?q=Spider-Man%3A%20Brand%20New%20Day"
+    },
+    "ratings": {
+      "imdb": null,
+      "rt": null,
+      "metacritic": null
     }
   },
   {
@@ -253,6 +273,11 @@
       "availability": "streaming",
       "note": "Serie original disponible al completo en suscripción Disney+",
       "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
+    },
+    "ratings": {
+      "imdb": 7.3,
+      "rt": 84,
+      "metacritic": 68
     }
   },
   {
@@ -309,6 +334,11 @@
       "availability": "cinema",
       "note": "Gran estreno mundial en cines en diciembre de 2026 y después en exclusiva en Disney+",
       "searchUrl": "https://www.justwatch.com/es/buscar?q=Avengers%3A%20Doomsday"
+    },
+    "ratings": {
+      "imdb": null,
+      "rt": null,
+      "metacritic": null
     }
   }
 ]

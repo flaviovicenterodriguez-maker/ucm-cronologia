@@ -1,0 +1,50 @@
+[
+  {
+    "id": "hawkeye-s1e1",
+    "season": 1,
+    "number": 1,
+    "name": "Never Meet Your Heroes",
+    "runtime": 47,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/377/944173.jpg"
+  },
+  {
+    "id": "hawkeye-s1e2",
+    "season": 1,
+    "number": 2,
+    "name": "Hide and Seek",
+    "runtime": 49,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/377/944174.jpg"
+  },
+  {
+    "id": "hawkeye-s1e3",
+    "season": 1,
+    "number": 3,
+    "name": "Echoes",
+    "runtime": 44,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/379/948995.jpg"
+  },
+  {
+    "id": "hawkeye-s1e4",
+    "season": 1,
+    "number": 4,
+    "name": "Partners, Am I Right?",
+    "runtime": 41,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/381/953616.jpg"
+  },
+  {
+    "id": "hawkeye-s1e5",
+    "season": 1,
+    "number": 5,
+    "name": "Ronin",
+    "runtime": 45,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/383/959028.jpg"
+  },
+  {
+    "id": "hawkeye-s1e6",
+    "season": 1,
+    "number": 6,
+    "name": "So This Is Christmas?",
+    "runtime": 62,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/385/963178.jpg"
+  }
+]

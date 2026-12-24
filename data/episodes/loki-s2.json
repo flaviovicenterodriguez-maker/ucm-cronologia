@@ -1,0 +1,50 @@
+[
+  {
+    "id": "loki-s2-s2e1",
+    "season": 2,
+    "number": 1,
+    "name": "Ouroboros",
+    "runtime": 48,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/480/1202210.jpg"
+  },
+  {
+    "id": "loki-s2-s2e2",
+    "season": 2,
+    "number": 2,
+    "name": "Breaking Brad",
+    "runtime": 52,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/480/1202264.jpg"
+  },
+  {
+    "id": "loki-s2-s2e3",
+    "season": 2,
+    "number": 3,
+    "name": "1893",
+    "runtime": 54,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/482/1205174.jpg"
+  },
+  {
+    "id": "loki-s2-s2e4",
+    "season": 2,
+    "number": 4,
+    "name": "Heart of the TVA",
+    "runtime": 51,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/483/1208748.jpg"
+  },
+  {
+    "id": "loki-s2-s2e5",
+    "season": 2,
+    "number": 5,
+    "name": "Science/Fiction",
+    "runtime": 45,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/484/1212376.jpg"
+  },
+  {
+    "id": "loki-s2-s2e6",
+    "season": 2,
+    "number": 6,
+    "name": "Glorious Purpose",
+    "runtime": 59,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/485/1214953.jpg"
+  }
+]

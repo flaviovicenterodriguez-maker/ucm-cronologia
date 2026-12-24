@@ -1,0 +1,50 @@
+[
+  {
+    "id": "loki-s1-s1e1",
+    "season": 1,
+    "number": 1,
+    "name": "Glorious Purpose",
+    "runtime": 50,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/327/817543.jpg"
+  },
+  {
+    "id": "loki-s1-s1e2",
+    "season": 1,
+    "number": 2,
+    "name": "The Variant",
+    "runtime": 53,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/329/823863.jpg"
+  },
+  {
+    "id": "loki-s1-s1e3",
+    "season": 1,
+    "number": 3,
+    "name": "Lamentis",
+    "runtime": 41,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/332/831232.jpg"
+  },
+  {
+    "id": "loki-s1-s1e4",
+    "season": 1,
+    "number": 4,
+    "name": "The Nexus Event",
+    "runtime": 48,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/334/836858.jpg"
+  },
+  {
+    "id": "loki-s1-s1e5",
+    "season": 1,
+    "number": 5,
+    "name": "Journey Into Mystery",
+    "runtime": 48,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/337/843491.jpg"
+  },
+  {
+    "id": "loki-s1-s1e6",
+    "season": 1,
+    "number": 6,
+    "name": "For All Time. Always.",
+    "runtime": 45,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/339/849919.jpg"
+  }
+]

@@ -1,0 +1,314 @@
+[
+  {
+    "id": "daredevil-classic-s1e1",
+    "season": 1,
+    "number": 1,
+    "name": "Into the Ring",
+    "runtime": 60,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/10/25293.jpg"
+  },
+  {
+    "id": "daredevil-classic-s1e2",
+    "season": 1,
+    "number": 2,
+    "name": "Cut Man",
+    "runtime": 60,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/10/25294.jpg"
+  },
+  {
+    "id": "daredevil-classic-s1e3",
+    "season": 1,
+    "number": 3,
+    "name": "Rabbit in a Snowstorm",
+    "runtime": 60,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/10/25295.jpg"
+  },
+  {
+    "id": "daredevil-classic-s1e4",
+    "season": 1,
+    "number": 4,
+    "name": "In the Blood",
+    "runtime": 60,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/10/25296.jpg"
+  },
+  {
+    "id": "daredevil-classic-s1e5",
+    "season": 1,
+    "number": 5,
+    "name": "World on Fire",
+    "runtime": 60,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/10/25297.jpg"
+  },
+  {
+    "id": "daredevil-classic-s1e6",
+    "season": 1,
+    "number": 6,
+    "name": "Condemned",
+    "runtime": 60,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/10/25298.jpg"
+  },
+  {
+    "id": "daredevil-classic-s1e7",
+    "season": 1,
+    "number": 7,
+    "name": "Stick",
+    "runtime": 60,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/10/25306.jpg"
+  },
+  {
+    "id": "daredevil-classic-s1e8",
+    "season": 1,
+    "number": 8,
+    "name": "Shadows in the Glass",
+    "runtime": 60,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/10/25308.jpg"
+  },
+  {
+    "id": "daredevil-classic-s1e9",
+    "season": 1,
+    "number": 9,
+    "name": "Speak of the Devil",
+    "runtime": 60,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/10/25332.jpg"
+  },
+  {
+    "id": "daredevil-classic-s1e10",
+    "season": 1,
+    "number": 10,
+    "name": "Nelson v. Murdock",
+    "runtime": 60,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/10/25333.jpg"
+  },
+  {
+    "id": "daredevil-classic-s1e11",
+    "season": 1,
+    "number": 11,
+    "name": "The Path of the Righteous",
+    "runtime": 60,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/10/25334.jpg"
+  },
+  {
+    "id": "daredevil-classic-s1e12",
+    "season": 1,
+    "number": 12,
+    "name": "The Ones We Leave Behind",
+    "runtime": 60,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/10/25335.jpg"
+  },
+  {
+    "id": "daredevil-classic-s1e13",
+    "season": 1,
+    "number": 13,
+    "name": "Daredevil",
+    "runtime": 60,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/10/25299.jpg"
+  },
+  {
+    "id": "daredevil-classic-s2e1",
+    "season": 2,
+    "number": 1,
+    "name": "Bang",
+    "runtime": 48,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/49/122847.jpg"
+  },
+  {
+    "id": "daredevil-classic-s2e2",
+    "season": 2,
+    "number": 2,
+    "name": "Dogs to a Gunfight",
+    "runtime": 50,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/49/122848.jpg"
+  },
+  {
+    "id": "daredevil-classic-s2e3",
+    "season": 2,
+    "number": 3,
+    "name": "New York's Finest",
+    "runtime": 48,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/49/122849.jpg"
+  },
+  {
+    "id": "daredevil-classic-s2e4",
+    "season": 2,
+    "number": 4,
+    "name": "Penny and Dime",
+    "runtime": 60,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/49/122850.jpg"
+  },
+  {
+    "id": "daredevil-classic-s2e5",
+    "season": 2,
+    "number": 5,
+    "name": "Kinbaku",
+    "runtime": 56,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/49/122851.jpg"
+  },
+  {
+    "id": "daredevil-classic-s2e6",
+    "season": 2,
+    "number": 6,
+    "name": "Regrets Only",
+    "runtime": 56,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/49/122852.jpg"
+  },
+  {
+    "id": "daredevil-classic-s2e7",
+    "season": 2,
+    "number": 7,
+    "name": "Semper Fidelis",
+    "runtime": 56,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/49/122853.jpg"
+  },
+  {
+    "id": "daredevil-classic-s2e8",
+    "season": 2,
+    "number": 8,
+    "name": "Guilty as Sin",
+    "runtime": 54,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/49/122854.jpg"
+  },
+  {
+    "id": "daredevil-classic-s2e9",
+    "season": 2,
+    "number": 9,
+    "name": "Seven Minutes in Heaven",
+    "runtime": 59,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/49/122855.jpg"
+  },
+  {
+    "id": "daredevil-classic-s2e10",
+    "season": 2,
+    "number": 10,
+    "name": "The Man in the Box",
+    "runtime": 60,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/49/122856.jpg"
+  },
+  {
+    "id": "daredevil-classic-s2e11",
+    "season": 2,
+    "number": 11,
+    "name": ".380",
+    "runtime": 55,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/49/122857.jpg"
+  },
+  {
+    "id": "daredevil-classic-s2e12",
+    "season": 2,
+    "number": 12,
+    "name": "The Dark at the End of the Tunnel",
+    "runtime": 52,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/49/122858.jpg"
+  },
+  {
+    "id": "daredevil-classic-s2e13",
+    "season": 2,
+    "number": 13,
+    "name": "A Cold Day in Hell's Kitchen",
+    "runtime": 57,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/49/122859.jpg"
+  },
+  {
+    "id": "daredevil-classic-s3e1",
+    "season": 3,
+    "number": 1,
+    "name": "Resurrection",
+    "runtime": 53,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/171/429937.jpg"
+  },
+  {
+    "id": "daredevil-classic-s3e2",
+    "season": 3,
+    "number": 2,
+    "name": "Please",
+    "runtime": 50,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/172/430685.jpg"
+  },
+  {
+    "id": "daredevil-classic-s3e3",
+    "season": 3,
+    "number": 3,
+    "name": "No Good Deed",
+    "runtime": 50,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/171/429939.jpg"
+  },
+  {
+    "id": "daredevil-classic-s3e4",
+    "season": 3,
+    "number": 4,
+    "name": "Blindsided",
+    "runtime": 54,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/171/429941.jpg"
+  },
+  {
+    "id": "daredevil-classic-s3e5",
+    "season": 3,
+    "number": 5,
+    "name": "The Perfect Game",
+    "runtime": 49,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/171/429944.jpg"
+  },
+  {
+    "id": "daredevil-classic-s3e6",
+    "season": 3,
+    "number": 6,
+    "name": "The Devil You Know",
+    "runtime": 54,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/172/430141.jpg"
+  },
+  {
+    "id": "daredevil-classic-s3e7",
+    "season": 3,
+    "number": 7,
+    "name": "Aftermath",
+    "runtime": 50,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/171/429947.jpg"
+  },
+  {
+    "id": "daredevil-classic-s3e8",
+    "season": 3,
+    "number": 8,
+    "name": "Upstairs/Downstairs",
+    "runtime": 50,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/172/431848.jpg"
+  },
+  {
+    "id": "daredevil-classic-s3e9",
+    "season": 3,
+    "number": 9,
+    "name": "Revelations",
+    "runtime": 54,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/171/429949.jpg"
+  },
+  {
+    "id": "daredevil-classic-s3e10",
+    "season": 3,
+    "number": 10,
+    "name": "Karen",
+    "runtime": 46,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/171/429951.jpg"
+  },
+  {
+    "id": "daredevil-classic-s3e11",
+    "season": 3,
+    "number": 11,
+    "name": "Reunion",
+    "runtime": 50,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/171/429955.jpg"
+  },
+  {
+    "id": "daredevil-classic-s3e12",
+    "season": 3,
+    "number": 12,
+    "name": "One Last Shot",
+    "runtime": 55,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/171/429957.jpg"
+  },
+  {
+    "id": "daredevil-classic-s3e13",
+    "season": 3,
+    "number": 13,
+    "name": "A New Napkin",
+    "runtime": 54,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/171/429959.jpg"
+  }
+]

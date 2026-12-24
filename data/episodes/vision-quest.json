@@ -1,0 +1,66 @@
+[
+  {
+    "id": "vision-quest-s1e1",
+    "season": 1,
+    "number": 1,
+    "name": "No Strings",
+    "runtime": 53,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/646/1615067.jpg"
+  },
+  {
+    "id": "vision-quest-s1e2",
+    "season": 1,
+    "number": 2,
+    "name": "Theseus",
+    "runtime": 45,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/646/1615068.jpg"
+  },
+  {
+    "id": "vision-quest-s1e3",
+    "season": 1,
+    "number": 3,
+    "name": "Reboot",
+    "runtime": 52,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/646/1617395.jpg"
+  },
+  {
+    "id": "vision-quest-s1e4",
+    "season": 1,
+    "number": 4,
+    "name": "Malware",
+    "runtime": 48,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/646/1617400.jpg"
+  },
+  {
+    "id": "vision-quest-s1e5",
+    "season": 1,
+    "number": 5,
+    "name": "Firewall",
+    "runtime": 46,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/648/1620878.jpg"
+  },
+  {
+    "id": "vision-quest-s1e6",
+    "season": 1,
+    "number": 6,
+    "name": "Deadlock",
+    "runtime": 54,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/648/1620880.jpg"
+  },
+  {
+    "id": "vision-quest-s1e7",
+    "season": 1,
+    "number": 7,
+    "name": "Immolation",
+    "runtime": 62,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/649/1624357.jpg"
+  },
+  {
+    "id": "vision-quest-s1e8",
+    "season": 1,
+    "number": 8,
+    "name": "Forever",
+    "runtime": 69,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/650/1627252.jpg"
+  }
+]

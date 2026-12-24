@@ -1,0 +1,50 @@
+[
+  {
+    "id": "moon-knight-s1e1",
+    "season": 1,
+    "number": 1,
+    "name": "The Goldfish Problem",
+    "runtime": 47,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/402/1005561.jpg"
+  },
+  {
+    "id": "moon-knight-s1e2",
+    "season": 1,
+    "number": 2,
+    "name": "Summon the Suit",
+    "runtime": 52,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/403/1007842.jpg"
+  },
+  {
+    "id": "moon-knight-s1e3",
+    "season": 1,
+    "number": 3,
+    "name": "The Friendly Type",
+    "runtime": 53,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/404/1010277.jpg"
+  },
+  {
+    "id": "moon-knight-s1e4",
+    "season": 1,
+    "number": 4,
+    "name": "The Tomb",
+    "runtime": 53,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/405/1013962.jpg"
+  },
+  {
+    "id": "moon-knight-s1e5",
+    "season": 1,
+    "number": 5,
+    "name": "Asylum",
+    "runtime": 50,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/406/1016679.jpg"
+  },
+  {
+    "id": "moon-knight-s1e6",
+    "season": 1,
+    "number": 6,
+    "name": "Gods and Monsters",
+    "runtime": 43,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/407/1018915.jpg"
+  }
+]

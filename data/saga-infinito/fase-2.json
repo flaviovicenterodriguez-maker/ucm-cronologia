@@ -49,6 +49,11 @@
       "availability": "streaming",
       "note": "Serie original disponible al completo en suscripción Disney+",
       "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
+    },
+    "ratings": {
+      "imdb": 7.8,
+      "rt": 86,
+      "metacritic": 72
     }
   },
   {
@@ -102,6 +107,11 @@
       "availability": "streaming",
       "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
       "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
+    },
+    "ratings": {
+      "imdb": 6.7,
+      "rt": 67,
+      "metacritic": 54
     }
   },
   {
@@ -155,6 +165,11 @@
       "availability": "streaming",
       "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
       "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
+    },
+    "ratings": {
+      "imdb": 7.1,
+      "rt": 79,
+      "metacritic": 62
     }
   },
   {
@@ -211,6 +226,11 @@
       "availability": "streaming",
       "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
       "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
+    },
+    "ratings": {
+      "imdb": 7.7,
+      "rt": 90,
+      "metacritic": 70
     }
   },
   {
@@ -265,6 +285,11 @@
       "availability": "streaming",
       "note": "Serie original disponible al completo en suscripción Disney+",
       "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
+    },
+    "ratings": {
+      "imdb": 8.6,
+      "rt": 92,
+      "metacritic": 75
     }
   },
   {
@@ -318,6 +343,11 @@
       "availability": "streaming",
       "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
       "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
+    },
+    "ratings": {
+      "imdb": 8,
+      "rt": 92,
+      "metacritic": 76
     }
   },
   {
@@ -372,6 +402,11 @@
       "availability": "streaming",
       "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
       "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
+    },
+    "ratings": {
+      "imdb": 7.3,
+      "rt": 76,
+      "metacritic": 66
     }
   },
   {
@@ -424,6 +459,11 @@
       "availability": "streaming",
       "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
       "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
+    },
+    "ratings": {
+      "imdb": 7.2,
+      "rt": 83,
+      "metacritic": 64
     }
   }
 ]

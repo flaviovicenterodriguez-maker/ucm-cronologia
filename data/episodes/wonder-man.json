@@ -1,0 +1,66 @@
+[
+  {
+    "id": "wonder-man-s1e1",
+    "season": 1,
+    "number": 1,
+    "name": "Matinee",
+    "runtime": 35,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/610/1527106.jpg"
+  },
+  {
+    "id": "wonder-man-s1e2",
+    "season": 1,
+    "number": 2,
+    "name": "Self-Tape",
+    "runtime": 34,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/610/1527107.jpg"
+  },
+  {
+    "id": "wonder-man-s1e3",
+    "season": 1,
+    "number": 3,
+    "name": "Pacoima",
+    "runtime": 34,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/610/1527108.jpg"
+  },
+  {
+    "id": "wonder-man-s1e4",
+    "season": 1,
+    "number": 4,
+    "name": "Doorman",
+    "runtime": 32,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/610/1527109.jpg"
+  },
+  {
+    "id": "wonder-man-s1e5",
+    "season": 1,
+    "number": 5,
+    "name": "Found Footage",
+    "runtime": 25,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/610/1527110.jpg"
+  },
+  {
+    "id": "wonder-man-s1e6",
+    "season": 1,
+    "number": 6,
+    "name": "Callback",
+    "runtime": 36,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/610/1527111.jpg"
+  },
+  {
+    "id": "wonder-man-s1e7",
+    "season": 1,
+    "number": 7,
+    "name": "Kathy Friedman",
+    "runtime": 35,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/610/1527112.jpg"
+  },
+  {
+    "id": "wonder-man-s1e8",
+    "season": 1,
+    "number": 8,
+    "name": "Yucca Valley",
+    "runtime": 34,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/610/1527113.jpg"
+  }
+]

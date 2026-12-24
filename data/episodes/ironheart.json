@@ -1,0 +1,50 @@
+[
+  {
+    "id": "ironheart-s1e1",
+    "season": 1,
+    "number": 1,
+    "name": "Take Me Home",
+    "runtime": 41,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/575/1439466.jpg"
+  },
+  {
+    "id": "ironheart-s1e2",
+    "season": 1,
+    "number": 2,
+    "name": "Will the Real Natalie Please Stand Up?",
+    "runtime": 50,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/575/1439467.jpg"
+  },
+  {
+    "id": "ironheart-s1e3",
+    "season": 1,
+    "number": 3,
+    "name": "We in Danger, Girl",
+    "runtime": 56,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/575/1439468.jpg"
+  },
+  {
+    "id": "ironheart-s1e4",
+    "season": 1,
+    "number": 4,
+    "name": "Bad Magic",
+    "runtime": 53,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/576/1441970.jpg"
+  },
+  {
+    "id": "ironheart-s1e5",
+    "season": 1,
+    "number": 5,
+    "name": "Karma's a Glitch",
+    "runtime": 60,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/576/1441971.jpg"
+  },
+  {
+    "id": "ironheart-s1e6",
+    "season": 1,
+    "number": 6,
+    "name": "The Past Is the Past",
+    "runtime": 42,
+    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/576/1441972.jpg"
+  }
+]
