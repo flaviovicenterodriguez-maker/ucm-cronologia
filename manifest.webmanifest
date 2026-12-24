@@ -1,7 +1,7 @@
 {
-  "name": "Ruta a Doomsday · Guía de Cronología",
-  "short_name": "Doomsday",
-  "description": "Árbol cronológico interactivo de películas, series y especiales rumbo a Doomsday",
+  "name": "WatchOrder · Guía de Cronología",
+  "short_name": "WatchOrder",
+  "description": "Árbol cronológico interactivo de películas, series y especiales",
   "start_url": "./",
   "display": "standalone",
   "theme_color": "#e11d2a",

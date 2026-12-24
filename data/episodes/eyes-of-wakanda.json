@@ -5,7 +5,7 @@
     "number": 1,
     "name": "Into the Lion's Den",
     "runtime": 31,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/580/1451854.jpg",
+    "stillUrl": "episodes/eyes-of-wakanda/eyes-of-wakanda-s1e1.webp",
     "avgRating": 6.9
   },
   {
@@ -14,7 +14,7 @@
     "number": 2,
     "name": "Legends and Lies",
     "runtime": 31,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/580/1451855.jpg",
+    "stillUrl": "episodes/eyes-of-wakanda/eyes-of-wakanda-s1e2.webp",
     "avgRating": 6.5
   },
   {
@@ -23,7 +23,7 @@
     "number": 3,
     "name": "Lost and Found",
     "runtime": 30,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/580/1451856.jpg",
+    "stillUrl": "episodes/eyes-of-wakanda/eyes-of-wakanda-s1e3.webp",
     "avgRating": 6.7
   },
   {
@@ -32,7 +32,7 @@
     "number": 4,
     "name": "The Last Panther",
     "runtime": 29,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/580/1451835.jpg",
+    "stillUrl": "episodes/eyes-of-wakanda/eyes-of-wakanda-s1e4.webp",
     "avgRating": 6.8
   }
 ]

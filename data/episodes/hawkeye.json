@@ -5,7 +5,7 @@
     "number": 1,
     "name": "Never Meet Your Heroes",
     "runtime": 47,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/377/944173.jpg",
+    "stillUrl": "episodes/hawkeye/hawkeye-s1e1.webp",
     "avgRating": 7.9
   },
   {
@@ -14,7 +14,7 @@
     "number": 2,
     "name": "Hide and Seek",
     "runtime": 49,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/377/944174.jpg",
+    "stillUrl": "episodes/hawkeye/hawkeye-s1e2.webp",
     "avgRating": 7.9
   },
   {
@@ -23,7 +23,7 @@
     "number": 3,
     "name": "Echoes",
     "runtime": 44,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/379/948995.jpg",
+    "stillUrl": "episodes/hawkeye/hawkeye-s1e3.webp",
     "avgRating": 8
   },
   {
@@ -32,7 +32,7 @@
     "number": 4,
     "name": "Partners, Am I Right?",
     "runtime": 41,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/381/953616.jpg",
+    "stillUrl": "episodes/hawkeye/hawkeye-s1e4.webp",
     "avgRating": 8.1
   },
   {
@@ -41,7 +41,7 @@
     "number": 5,
     "name": "Ronin",
     "runtime": 45,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/383/959028.jpg",
+    "stillUrl": "episodes/hawkeye/hawkeye-s1e5.webp",
     "avgRating": 8.3
   },
   {
@@ -50,7 +50,7 @@
     "number": 6,
     "name": "So This Is Christmas?",
     "runtime": 62,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/385/963178.jpg",
+    "stillUrl": "episodes/hawkeye/hawkeye-s1e6.webp",
     "avgRating": 8.3
   }
 ]

@@ -5,7 +5,7 @@
     "number": 1,
     "name": "Chafa",
     "runtime": 49,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/499/1248198.jpg",
+    "stillUrl": "episodes/echo/echo-s1e1.webp",
     "avgRating": 7.6
   },
   {
@@ -14,7 +14,7 @@
     "number": 2,
     "name": "Lowak",
     "runtime": 39,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/499/1248199.jpg",
+    "stillUrl": "episodes/echo/echo-s1e2.webp",
     "avgRating": 7.8
   },
   {
@@ -23,7 +23,7 @@
     "number": 3,
     "name": "Tuklo",
     "runtime": 42,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/499/1248200.jpg",
+    "stillUrl": "episodes/echo/echo-s1e3.webp",
     "avgRating": 7.8
   },
   {
@@ -32,7 +32,7 @@
     "number": 4,
     "name": "Taloa",
     "runtime": 38,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/499/1248201.jpg",
+    "stillUrl": "episodes/echo/echo-s1e4.webp",
     "avgRating": 7.7
   },
   {
@@ -41,7 +41,7 @@
     "number": 5,
     "name": "Maya",
     "runtime": 35,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/499/1248202.jpg",
+    "stillUrl": "episodes/echo/echo-s1e5.webp",
     "avgRating": 7.4
   }
 ]

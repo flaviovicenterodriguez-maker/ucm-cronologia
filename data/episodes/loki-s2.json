@@ -5,7 +5,7 @@
     "number": 1,
     "name": "Ouroboros",
     "runtime": 48,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/480/1202210.jpg",
+    "stillUrl": "episodes/loki-s2/loki-s2-s2e1.webp",
     "avgRating": 8.1
   },
   {
@@ -14,7 +14,7 @@
     "number": 2,
     "name": "Breaking Brad",
     "runtime": 52,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/480/1202264.jpg",
+    "stillUrl": "episodes/loki-s2/loki-s2-s2e2.webp",
     "avgRating": 7.6
   },
   {
@@ -23,7 +23,7 @@
     "number": 3,
     "name": "1893",
     "runtime": 54,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/482/1205174.jpg",
+    "stillUrl": "episodes/loki-s2/loki-s2-s2e3.webp",
     "avgRating": 7.7
   },
   {
@@ -32,7 +32,7 @@
     "number": 4,
     "name": "Heart of the TVA",
     "runtime": 51,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/483/1208748.jpg",
+    "stillUrl": "episodes/loki-s2/loki-s2-s2e4.webp",
     "avgRating": 8
   },
   {
@@ -41,7 +41,7 @@
     "number": 5,
     "name": "Science/Fiction",
     "runtime": 45,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/484/1212376.jpg",
+    "stillUrl": "episodes/loki-s2/loki-s2-s2e5.webp",
     "avgRating": 8.3
   },
   {
@@ -50,7 +50,7 @@
     "number": 6,
     "name": "Glorious Purpose",
     "runtime": 59,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/485/1214953.jpg",
+    "stillUrl": "episodes/loki-s2/loki-s2-s2e6.webp",
     "avgRating": 8.7
   }
 ]

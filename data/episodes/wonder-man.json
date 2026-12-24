@@ -5,7 +5,7 @@
     "number": 1,
     "name": "Matinee",
     "runtime": 35,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/610/1527106.jpg",
+    "stillUrl": "episodes/wonder-man/wonder-man-s1e1.webp",
     "avgRating": 6.8
   },
   {
@@ -14,7 +14,7 @@
     "number": 2,
     "name": "Self-Tape",
     "runtime": 34,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/610/1527107.jpg",
+    "stillUrl": "episodes/wonder-man/wonder-man-s1e2.webp",
     "avgRating": 6.9
   },
   {
@@ -23,7 +23,7 @@
     "number": 3,
     "name": "Pacoima",
     "runtime": 34,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/610/1527108.jpg",
+    "stillUrl": "episodes/wonder-man/wonder-man-s1e3.webp",
     "avgRating": 6.7
   },
   {
@@ -32,7 +32,7 @@
     "number": 4,
     "name": "Doorman",
     "runtime": 32,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/610/1527109.jpg",
+    "stillUrl": "episodes/wonder-man/wonder-man-s1e4.webp",
     "avgRating": 7.6
   },
   {
@@ -41,7 +41,7 @@
     "number": 5,
     "name": "Found Footage",
     "runtime": 25,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/610/1527110.jpg",
+    "stillUrl": "episodes/wonder-man/wonder-man-s1e5.webp",
     "avgRating": 7.3
   },
   {
@@ -50,7 +50,7 @@
     "number": 6,
     "name": "Callback",
     "runtime": 36,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/610/1527111.jpg",
+    "stillUrl": "episodes/wonder-man/wonder-man-s1e6.webp",
     "avgRating": 7.2
   },
   {
@@ -59,7 +59,7 @@
     "number": 7,
     "name": "Kathy Friedman",
     "runtime": 35,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/610/1527112.jpg",
+    "stillUrl": "episodes/wonder-man/wonder-man-s1e7.webp",
     "avgRating": 7.3
   },
   {
@@ -68,7 +68,7 @@
     "number": 8,
     "name": "Yucca Valley",
     "runtime": 34,
-    "stillUrl": "https://static.tvmaze.com/uploads/images/medium_landscape/610/1527113.jpg",
+    "stillUrl": "episodes/wonder-man/wonder-man-s1e8.webp",
     "avgRating": 7.4
   }
 ]
