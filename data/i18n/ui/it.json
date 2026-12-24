@@ -26,7 +26,8 @@
     "detectedTitle": "Lingua rilevata: {lang}",
     "keepBtn": "Mantieni",
     "switchBtn": "Cambia",
-    "dismissAria": "Chiudi avviso lingua"
+    "dismissAria": "Chiudi avviso lingua",
+    "unsupportedTitle": "Lingua di sistema non disponibile · Uso inglese"
   },
   "tree": {
     "swapToLinear": "Passa in linea retta",
@@ -328,7 +329,13 @@
     "errorUsername": "Utente non valido (3–24 caratteri).",
     "errorNetwork": "Errore di rete. Riprova.",
     "successLogin": "Accesso effettuato! Progressi ripristinati.",
-    "successRegister": "Account creato e sincronizzato!"
+    "successRegister": "Account creato e sincronizzato!",
+    "gateSubtitle": "Crea il tuo account gratuito per salvare film visti, episodi, voti e amici su tutti i tuoi dispositivi.",
+    "registerCta": "Crea account e inizia",
+    "loginCta": "Apri la cronologia",
+    "showPassAria": "Mostra password",
+    "hidePassAria": "Nascondi password",
+    "working": "Caricamento..."
   },
   "universes": {
     "Tierra-616": "Terra-616",

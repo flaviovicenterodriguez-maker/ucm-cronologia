@@ -26,7 +26,8 @@
     "detectedTitle": "Langue du système : {lang}",
     "keepBtn": "Garder",
     "switchBtn": "Changer",
-    "dismissAria": "Fermer le bandeau de langue"
+    "dismissAria": "Fermer le bandeau de langue",
+    "unsupportedTitle": "Langue système indisponible · Anglais activé"
   },
   "tree": {
     "swapToLinear": "Passer en ligne droite",
@@ -328,7 +329,13 @@
     "errorUsername": "Identifiant invalide (3–24 lettres, chiffres, point ou tiret).",
     "errorNetwork": "Erreur réseau. Réessayez.",
     "successLogin": "Connecté ! Progression restaurée.",
-    "successRegister": "Compte créé et synchronisé !"
+    "successRegister": "Compte créé et synchronisé !",
+    "gateSubtitle": "Créez votre compte gratuit pour enregistrer vos films vus, épisodes, notes et amis sur tous vos appareils.",
+    "registerCta": "Créer un compte et commencer",
+    "loginCta": "Ouvrir la chronologie",
+    "showPassAria": "Afficher le mot de passe",
+    "hidePassAria": "Masquer le mot de passe",
+    "working": "Chargement..."
   },
   "universes": {
     "Tierra-616": "Terre-616",

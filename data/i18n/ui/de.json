@@ -26,7 +26,8 @@
     "detectedTitle": "Systemsprache: {lang}",
     "keepBtn": "Behalten",
     "switchBtn": "Ändern",
-    "dismissAria": "Sprachhinweis schließen"
+    "dismissAria": "Sprachhinweis schließen",
+    "unsupportedTitle": "Systemsprache nicht verfügbar · Englisch aktiv"
   },
   "tree": {
     "swapToLinear": "Als Linie anzeigen",
@@ -328,7 +329,13 @@
     "errorUsername": "Ungültiger Name (3–24 Zeichen).",
     "errorNetwork": "Verbindungsfehler. Bitte erneut versuchen.",
     "successLogin": "Angemeldet! Fortschritt geladen.",
-    "successRegister": "Konto erstellt und synchronisiert!"
+    "successRegister": "Konto erstellt und synchronisiert!",
+    "gateSubtitle": "Erstelle dein kostenloses Konto, um gesehene Filme, Folgen, Wertungen und Freunde auf allen Geräten zu speichern.",
+    "registerCta": "Konto erstellen & starten",
+    "loginCta": "Zur Zeitlinie",
+    "showPassAria": "Passwort anzeigen",
+    "hidePassAria": "Passwort verbergen",
+    "working": "Lädt..."
   },
   "universes": {
     "Tierra-616": "Erde-616",

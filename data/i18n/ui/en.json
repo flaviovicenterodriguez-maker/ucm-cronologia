@@ -26,7 +26,8 @@
     "detectedTitle": "System language: {lang}",
     "keepBtn": "Use this",
     "switchBtn": "Change",
-    "dismissAria": "Dismiss language banner"
+    "dismissAria": "Dismiss language banner",
+    "unsupportedTitle": "System language unavailable · Using English"
   },
   "tree": {
     "swapToLinear": "Animate to straight line",
@@ -328,7 +329,13 @@
     "errorUsername": "Invalid username (3–24 letters, numbers, dot or dash).",
     "errorNetwork": "Connection error. Please try again.",
     "successLogin": "Signed in! Progress restored.",
-    "successRegister": "Account created and synced!"
+    "successRegister": "Account created and synced!",
+    "gateSubtitle": "Create your free account to save watched movies, episodes, ratings, and friends across all your devices.",
+    "registerCta": "Create account & start",
+    "loginCta": "Enter timeline",
+    "showPassAria": "Show password",
+    "hidePassAria": "Hide password",
+    "working": "Loading..."
   },
   "universes": {
     "Tierra-616": "Earth-616",

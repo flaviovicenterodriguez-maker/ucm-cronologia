@@ -26,7 +26,8 @@
     "detectedTitle": "端末の言語: {lang}",
     "keepBtn": "このまま",
     "switchBtn": "変更",
-    "dismissAria": "言語通知を閉じる"
+    "dismissAria": "言語通知を閉じる",
+    "unsupportedTitle": "お使いの言語は未対応のため英語で表示中"
   },
   "tree": {
     "swapToLinear": "直線表示に切替",
@@ -328,7 +329,13 @@
     "errorUsername": "英数字・記号で3〜24文字にしてください。",
     "errorNetwork": "通信エラーが発生しました。",
     "successLogin": "ログイン完了。データを復元しました。",
-    "successRegister": "アカウントを作成し同期しました。"
+    "successRegister": "アカウントを作成し同期しました。",
+    "gateSubtitle": "無料アカウントを作成すると、視聴済み作品・エピソード・評価・フレンドをすべての端末に保存できます。",
+    "registerCta": "アカウント作成して開始",
+    "loginCta": "ツリーを開く",
+    "showPassAria": "パスワードを表示",
+    "hidePassAria": "パスワードを隠す",
+    "working": "読み込み中..."
   },
   "universes": {
     "Tierra-616": "アース616",

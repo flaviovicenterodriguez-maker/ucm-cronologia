@@ -26,7 +26,8 @@
     "detectedTitle": "Idioma del sistema: {lang}",
     "keepBtn": "Usar este",
     "switchBtn": "Cambiar",
-    "dismissAria": "Cerrar aviso de idioma"
+    "dismissAria": "Cerrar aviso de idioma",
+    "unsupportedTitle": "Tu idioma no está disponible · Usando inglés"
   },
   "tree": {
     "swapToLinear": "Animar a línea recta",
@@ -328,7 +329,13 @@
     "errorUsername": "Usuario inválido (3–24 caracteres: letras, números, punto o guion).",
     "errorNetwork": "Error de conexión. Inténtalo de nuevo.",
     "successLogin": "¡Sesión iniciada! Progreso recuperado.",
-    "successRegister": "¡Cuenta creada y sincronizada!"
+    "successRegister": "¡Cuenta creada y sincronizada!",
+    "gateSubtitle": "Crea tu cuenta gratuita para guardar tus películas vistas, episodios, puntuaciones y amigos en todos tus dispositivos.",
+    "registerCta": "Crear cuenta y empezar",
+    "loginCta": "Entrar al árbol",
+    "showPassAria": "Mostrar contraseña",
+    "hidePassAria": "Ocultar contraseña",
+    "working": "Cargando..."
   },
   "universes": {
     "Tierra-616": "Tierra-616",
