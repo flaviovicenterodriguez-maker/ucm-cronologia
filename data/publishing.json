@@ -25,11 +25,16 @@
   "webMonetization": {
     "activeProvider": "adsterra",
     "website": "app.watchorder.workers.dev",
+    "websiteId": "6310336",
     "category": "Movies",
     "formats": ["banner_320x50_mobile", "banner_728x90_desktop"],
+    "units": {
+      "mobile320x50": { "id": "33071242", "status": "active", "key": "a6bfd2cc28e1efb355f399edebcb89d8" },
+      "desktop728x90": { "id": "33071243", "status": "active", "key": "2b9ddde61816f96ceea9040677d6a90c" }
+    },
     "popupsAllowed": false,
     "adultAdsAllowed": false,
-    "adsterraStatus": "activation_in_progress",
+    "adsterraStatus": "active",
     "upgradePath": "Switch provider to adsense in src/core/adsConfig.js once custom domain is added"
   },
   "cloudflare": {
@@ -37,6 +42,7 @@
     "workerScript": "app",
     "liveUrl": "https://app.watchorder.workers.dev/",
     "friendsApiUrl": "https://app.watchorder.workers.dev/api/friends",
+    "authApiUrl": "https://app.watchorder.workers.dev/api/auth",
     "kvNamespaceTitle": "watchorder-friends",
     "kvNamespaceId": "b1d0f36e2f60462d92d9a021e0dd4624"
   },

@@ -301,5 +301,64 @@
     "progressFooterSub": "Bannière horizontale fixe en bas du profil",
     "drawerFooterTitle": "Sponsor intégré",
     "drawerFooterSub": "Encart discret en bas de la fiche"
+  },
+  "auth": {
+    "title": "Compte cloud",
+    "descGuest": "Sauvegardez vos films vus, notes, amis et réglages sur tous vos appareils.",
+    "descSignedIn": "Votre progression et vos réglages se synchronisent automatiquement.",
+    "tabLogin": "Connexion",
+    "tabRegister": "Créer un compte",
+    "usernamePlaceholder": "identifiant (3–24 car.)",
+    "passwordPlaceholder": "Mot de passe (min. 6)",
+    "loginBtn": "Entrer",
+    "registerBtn": "Créer",
+    "logoutBtn": "Déconnexion",
+    "syncedBadge": "Synchronisé · @{user}",
+    "errorTaken": "Cet identifiant existe déjà.",
+    "errorInvalid": "Identifiant ou mot de passe incorrect.",
+    "errorShortPass": "Minimum 6 caractères pour le mot de passe.",
+    "errorUsername": "Identifiant invalide (3–24 lettres, chiffres, point ou tiret).",
+    "errorNetwork": "Erreur réseau. Réessayez.",
+    "successLogin": "Connecté ! Progression restaurée.",
+    "successRegister": "Compte créé et synchronisé !"
+  },
+  "universes": {
+    "Tierra-616": "Terre-616",
+    "AVT / Multiverso": "TVA / Multivers",
+    "Tierra-10005": "Terre-10005",
+    "Tierra-828": "Terre-828",
+    "Convergencia Multiversal": "Convergence Multiverselle"
+  },
+  "watchNotes": {
+    "Disponible en streaming en el catálogo de Marvel en Disney+": "Disponible en streaming sur Disney+",
+    "Serie original disponible al completo en suscripción Disney+": "Série originale complète sur Disney+",
+    "Rotación de derechos Sony Pictures: disponible en Disney+, Prime Video, Netflix o alquiler digital según país": "Droits Sony Pictures : Disney+, Prime Video, Netflix ou location selon pays",
+    "Estreno en cines en 2026 (Sony Pictures) y posterior llegada a plataformas digitales": "Sortie cinéma 2026 puis numérique",
+    "Gran estreno mundial en cines en diciembre de 2026 y después en exclusiva en Disney+": "Au cinéma en déc. 2026 puis en exclusivité sur Disney+",
+    "Disponible en streaming dentro de la colección X-Men en Disney+": "Disponible dans la collection X-Men sur Disney+"
+  },
+  "rentNotes": {
+    "Precios orientativos de alquiler y compra digital en España (HD/4K)": "Prix indicatifs de location/achat numérique (HD/4K)",
+    "Temporadas disponibles para compra digital además de suscripción en Disney+": "Saisons à l'achat numérique et sur Disney+",
+    "Exclusiva de suscripción Disney+ (sin alquiler individual en España)": "Exclusivité abonnement Disney+",
+    "Alquiler digital disponible tras su estreno en cines": "Location numérique après la sortie cinéma"
+  },
+  "chronoTerms": {
+    "Primavera": "Printemps",
+    "Verano": "Été",
+    "Otoño": "Automne",
+    "Invierno": "Hiver",
+    "Diciembre": "Déc.",
+    "Noviembre": "Nov.",
+    "Mayo": "Mai",
+    "Fuera del Tiempo": "Hors du Temps",
+    "Multiverso (Infinito)": "Multivers (Infini)",
+    "Antigüedad": "Antiquité",
+    "Futuro": "Futur",
+    "Convergencia": "Convergence",
+    "Tierra-10005": "Terre-10005",
+    "Tierra-828": "Terre-828",
+    "AVT": "TVA",
+    "a.C.": "av. J.-C."
   }
 }

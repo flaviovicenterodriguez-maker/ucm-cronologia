@@ -1,0 +1,372 @@
+{
+  "characters": {
+    "Steve Rogers": "スティーブ・ロジャース",
+    "Peggy Carter": "ペギー・カーター",
+    "Bucky Barnes": "バッキー・バーンズ",
+    "Cráneo Rojo": "レッド・スカル",
+    "Howard Stark": "ハワード・スターク",
+    "Tony Stark": "トニー・スターク",
+    "Pepper Potts": "ペッパー・ポッツ",
+    "James Rhodes": "ジェームズ・ローズ",
+    "Obadiah Stane": "オバディア・ステイン",
+    "Nick Fury": "ニック・フューリー",
+    "Natasha Romanoff": "ナターシャ・ロマノフ",
+    "Ivan Vanko": "イワン・ヴァンコ",
+    "Bruce Banner": "ブルース・バナー",
+    "Betty Ross": "ベティ・ロス",
+    "Thaddeus Ross": "サディアス・ロス",
+    "Emil Blonsky": "エミル・ブロンスキー",
+    "Thor": "ソー",
+    "Loki": "ロキ",
+    "Jane Foster": "ジェーン・フォスター",
+    "Odín": "オーディン",
+    "Clint Barton": "クリント・バートン",
+    "Iron Man": "アイアンマン",
+    "Capitán América": "キャプテン・アメリカ",
+    "Hulk": "ハルク",
+    "Edwin Jarvis": "エドウィン・ジャーヴィス",
+    "Daniel Sousa": "ダニエル・スーザ",
+    "Frigga": "フリッガ",
+    "Malekith": "マレキス",
+    "Trevor Slattery": "トレヴァー・スラッタリー",
+    "Aldrich Killian": "アルドリッチ・キリアン",
+    "Sam Wilson": "サム・ウィルソン",
+    "Matt Murdock": "マット・マードック",
+    "Wilson Fisk": "ウィルソン・フィスク",
+    "Karen Page": "カレン・ペイジ",
+    "Foggy Nelson": "フォギー・ネルソン",
+    "Frank Castle": "フランク・キャッスル",
+    "Peter Quill": "ピーター・クイル",
+    "Gamora": "ガモーラ",
+    "Rocket": "ロケット",
+    "Drax": "ドラックス",
+    "Groot": "グルート",
+    "Wanda Maximoff": "ワンダ・マキシモフ",
+    "Visión": "ヴィジョン",
+    "Ultrón": "ウルトロン",
+    "Scott Lang": "スコット・ラング",
+    "Hope van Dyne": "ホープ・ヴァン・ダイン",
+    "Hank Pym": "ハンク・ピム",
+    "Darren Cross": "ダレン・クロス",
+    "Carol Danvers": "キャロル・ダンヴァース",
+    "Talos": "タロス",
+    "Maria Rambeau": "マリア・ランボー",
+    "Monica Rambeau": "モニカ・ランボー",
+    "Yondu": "ヨンドゥ",
+    "Mantis": "マンティス",
+    "Nebula": "ネビュラ",
+    "T'Challa": "ティ・チャラ",
+    "Peter Parker": "ピーター・パーカー",
+    "Shuri": "シュリ",
+    "Erik Killmonger": "エリック・キルモンガー",
+    "Okoye": "オコエ",
+    "Nakia": "ナキア",
+    "Adrian Toomes": "エイドリアン・トゥームス",
+    "Ned Leeds": "ネッド・リーズ",
+    "MJ": "MJ（ミシェル）",
+    "Stephen Strange": "スティーヴン・ストレンジ",
+    "Wong": "ウォン",
+    "Ancestral": "エンシェント・ワン",
+    "Karl Mordo": "カール・モルド",
+    "Dormammu": "ドルマムゥ",
+    "Valquiria": "ヴァルキリー",
+    "Hela": "ヘラ",
+    "Janet van Dyne": "ジャネット・ヴァン・ダイン",
+    "Ava Starr": "エイヴァ・スター",
+    "Thanos": "サノス",
+    "Doctor Strange": "ドクター・ストレンジ",
+    "Spider-Man": "スパイダーマン",
+    "Viuda Negra": "ブラック・ウィドウ",
+    "Mysterio": "ミステリオ",
+    "Happy Hogan": "ハッピー・ホーガン",
+    "Yelena Belova": "エレーナ・ベロワ",
+    "Alexei Shostakov": "アレクセイ・ショスタコフ",
+    "Melina Vostokoff": "メリーナ・ヴォストコフ",
+    "Mobius": "メビウス",
+    "Sylvie": "シルヴィ",
+    "Ravonna Renslayer": "ラヴォーナ・レンスレイヤー",
+    "Aquel Que Permanece": "在り続ける者",
+    "El Vigilante": "ウォッチャー",
+    "Capitana Carter": "キャプテン・カーター",
+    "Doctor Strange Supremo": "ドクター・ストレンジ・スプリーム",
+    "Kahhori": "カホリ",
+    "Agatha Harkness": "アガサ・ハークネス",
+    "John Walker": "ジョン・ウォーカー",
+    "Barón Zemo": "バロン・ジモ",
+    "Valentina Allegra": "ヴァレンティーナ・アレグラ",
+    "Shang-Chi": "シャン・チー",
+    "Wenwu": "ウェンウー",
+    "Katy": "ケイティ",
+    "Xialing": "シャーリン",
+    "Sersi": "セルシ",
+    "Ikaris": "イカリス",
+    "Thena": "セナ",
+    "Phastos": "ファストス",
+    "Ajak": "エイジャック",
+    "Duende Verde": "グリーン・ゴブリン",
+    "América Chávez": "アメリカ・チャベス",
+    "Clea": "クレア",
+    "Kate Bishop": "ケイト・ビショップ",
+    "Maya Lopez": "マヤ・ロペス",
+    "Marc Spector": "マーク・スペクター",
+    "Steven Grant": "スティーヴン・グラント",
+    "Layla El-Faouly": "レイラ・エル＝フーリー",
+    "Arthur Harrow": "アーサー・ハロウ",
+    "Khonshu": "コンス",
+    "Namor": "ネイモア",
+    "Riri Williams": "リリ・ウィリアムズ",
+    "Ramonda": "ラモンダ",
+    "Jennifer Walters": "ジェニファー・ウォルターズ",
+    "Kamala Khan": "カマラ・カーン",
+    "Bruno Carrelli": "ブルーノ・カレッリ",
+    "Nakia Bahadir": "ナキア・バハディール",
+    "Muneeba Khan": "ムニーバ・カーン",
+    "Gorr": "ゴア",
+    "Korg": "コーグ",
+    "Jack Russell": "ジャック・ラッセル",
+    "Elsa Bloodstone": "エルサ・ブラッドストーン",
+    "Man-Thing": "マンシング",
+    "Verussa Bloodstone": "ヴェルーサ・ブラッドストーン",
+    "Kevin Bacon": "ケヴィン・ベーコン",
+    "Cosmo": "コスモ",
+    "Chula": "チュラ",
+    "Biscuits": "ビスケッツ",
+    "Cassie Lang": "キャシー・ラング",
+    "Kang": "カーン",
+    "Adam Warlock": "アダム・ウォーロック",
+    "Alto Evolucionador": "ハイ・エボリューショナリー",
+    "Ouroboros": "ウロボロス",
+    "Victor Timely": "ヴィクター・タイムリー",
+    "Gravik": "グラヴィク",
+    "G'iah": "ガイア",
+    "Sonya Falsworth": "ソーニャ・ファルスワース",
+    "Dar-Benn": "ダー・ベン",
+    "Parker Robbins": "パーカー・ロビンズ",
+    "Natalie Washington": "ナタリー・ワシントン",
+    "Zeke Stane": "ジーク・ステイン",
+    "Billy Maximoff": "ビリー・マキシモフ",
+    "Rio Vidal": "リオ・ヴィダル",
+    "Jennifer Kale": "ジェニファー・ケイル",
+    "Lilia Calderu": "リリア・カルデル",
+    "Bullseye": "ブルズアイ",
+    "Wade Wilson": "ウェイド・ウィルソン",
+    "Logan": "ローガン",
+    "Cassandra Nova": "カサンドラ・ノヴァ",
+    "Paradox": "パラドックス",
+    "X-23": "X-23（ローラ）",
+    "Joaquín Torres": "ホアキン・トレス",
+    "Samuel Sterns": "サミュエル・スターンズ",
+    "Isaiah Bradley": "イザイア・ブラッドリー",
+    "Red Guardian": "レッド・ガーディアン",
+    "Sentry": "セントリー",
+    "Noni": "ノニ",
+    "B'Kai": "ブカイ",
+    "Memnon": "メムノン",
+    "Kuda": "クダ",
+    "Reed Richards": "リード・リチャーズ",
+    "Sue Storm": "スー・ストーム",
+    "Johnny Storm": "ジョニー・ストーム",
+    "Ben Grimm": "ベン・グリム",
+    "Galactus": "ギャラクタス",
+    "Visión Blanco": "ホワイト・ヴィジョン",
+    "Jocasta": "ジョカスタ",
+    "Simon Williams": "サイモン・ウィリアムズ",
+    "Eric Williams": "エリック・ウィリアムズ",
+    "Doctor Doom": "ドクター・ドゥーム",
+    "Charles Xavier": "チャールズ・エグゼビア",
+    "Magneto": "マグニートー",
+    "Mística": "ミスティーク",
+    "Bestia": "ビースト",
+    "Cíclope": "サイクロップス",
+    "Tormenta": "ストーム",
+    "Rondador Nocturno": "ナイトクローラー",
+    "Jean Grey": "ジーン・グレイ",
+    "Vanessa": "ヴァネッサ",
+    "Coloso": "コロッサス",
+    "Negasonic": "ネガソニック",
+    "Cable": "ケーブル",
+    "Domino": "ドミノ",
+    "Laura / X-23": "ローラ／X-23"
+  },
+  "heroGroups": {
+    "Iron Man": "アイアンマン",
+    "Spider-Man": "スパイダーマン",
+    "Capitán América": "キャプテン・アメリカ",
+    "Loki": "ロキ",
+    "Wanda y Magia": "ワンダ＆魔術",
+    "Thor": "ソー",
+    "Lobezno y Deadpool": "ウルヴァリン＆デッドプール",
+    "X-Men Clásicos": "クラシックX-MEN",
+    "4 Fantásticos y Doom": "ファンタスティック・フォー＆ドゥーム"
+  },
+  "avatars": {
+    "iron-man-mark3": {
+      "name": "アイアンマン",
+      "variant": "クラシックアーマー"
+    },
+    "iron-man-cine": {
+      "name": "アイアンマン",
+      "variant": "マーク3（映画版）"
+    },
+    "iron-man-mark42": {
+      "name": "アイアンマン",
+      "variant": "マーク42"
+    },
+    "tony-stark": {
+      "name": "トニー・スターク",
+      "variant": "スーツなし"
+    },
+    "spider-man-classic": {
+      "name": "スパイダーマン",
+      "variant": "クラシック・コミック"
+    },
+    "spider-man-homecoming": {
+      "name": "スパイダーマン",
+      "variant": "ホームカミング"
+    },
+    "spider-man-nwh": {
+      "name": "スパイダーマン",
+      "variant": "ノー・ウェイ・ホーム"
+    },
+    "peter-parker": {
+      "name": "ピーター・パーカー",
+      "variant": "素顔"
+    },
+    "cap-classic": {
+      "name": "キャプテン・アメリカ",
+      "variant": "コミック"
+    },
+    "cap-winter": {
+      "name": "キャプテン・アメリカ",
+      "variant": "ウィンター・ソルジャー"
+    },
+    "cap-steve": {
+      "name": "スティーブ・ロジャース",
+      "variant": "ヘルメットなし"
+    },
+    "cap-sam": {
+      "name": "サム・ウィルソン",
+      "variant": "ブレイブ・ニュー・ワールド"
+    },
+    "loki-asgard": {
+      "name": "ロキ",
+      "variant": "アスガルド"
+    },
+    "loki-tva": {
+      "name": "ロキ",
+      "variant": "TVAエージェント"
+    },
+    "loki-god": {
+      "name": "ロキ",
+      "variant": "物語の神"
+    },
+    "wanda-scarlet": {
+      "name": "スカーレット・ウィッチ",
+      "variant": "コミック"
+    },
+    "wanda-westview": {
+      "name": "ワンダ",
+      "variant": "ティアラなし"
+    },
+    "doctor-strange": {
+      "name": "ドクター・ストレンジ",
+      "variant": "コミック"
+    },
+    "doctor-strange-cine": {
+      "name": "ドクター・ストレンジ",
+      "variant": "映画版"
+    },
+    "thor-classic": {
+      "name": "ソー",
+      "variant": "アスガルド（コミック）"
+    },
+    "thor-ragnarok": {
+      "name": "ソー",
+      "variant": "バトルロイヤル闘技場"
+    },
+    "thor-love": {
+      "name": "ソー",
+      "variant": "ラブ＆サンダー"
+    },
+    "wolverine-yellow": {
+      "name": "ウルヴァリン",
+      "variant": "イエロースーツ"
+    },
+    "wolverine-logan": {
+      "name": "ローガン",
+      "variant": "素顔"
+    },
+    "wolverine-2029": {
+      "name": "オールドマン・ローガン",
+      "variant": "2029年版"
+    },
+    "deadpool-classic": {
+      "name": "デッドプール",
+      "variant": "コミック"
+    },
+    "deadpool-cine": {
+      "name": "デッドプール",
+      "variant": "映画版"
+    },
+    "professor-x": {
+      "name": "プロフェッサーX",
+      "variant": "チャールズ・エグゼビア"
+    },
+    "magneto": {
+      "name": "マグニートー",
+      "variant": "ミュータントヘルメット"
+    },
+    "cyclops": {
+      "name": "サイクロップス",
+      "variant": "スコット・サマーズ"
+    },
+    "nightcrawler": {
+      "name": "ナイトクローラー",
+      "variant": "カート・ワグナー"
+    },
+    "mystique": {
+      "name": "ミスティーク",
+      "variant": "レイヴン・ダークホルム"
+    },
+    "beast": {
+      "name": "ビースト",
+      "variant": "ハンク・マッコイ"
+    },
+    "doctor-doom": {
+      "name": "ドクター・ドゥーム",
+      "variant": "ドゥームズデイ 2026"
+    },
+    "reed-richards": {
+      "name": "リード・リチャーズ",
+      "variant": "アース828"
+    },
+    "sue-storm": {
+      "name": "スー・ストーム",
+      "variant": "インビジブル・ウーマン"
+    },
+    "johnny-storm": {
+      "name": "ジョニー・ストーム",
+      "variant": "ヒューマン・トーチ"
+    },
+    "ben-grimm": {
+      "name": "ベン・グリム",
+      "variant": "ザ・シング"
+    },
+    "black-panther": {
+      "name": "ブラックパンサー",
+      "variant": "ワカンダ"
+    },
+    "daredevil": {
+      "name": "デアデビル",
+      "variant": "ボーン・アゲイン"
+    },
+    "hulk": {
+      "name": "ハルク",
+      "variant": "ブルース・バナー"
+    },
+    "thanos": {
+      "name": "サノス",
+      "variant": "狂気のタイタン"
+    }
+  }
+}

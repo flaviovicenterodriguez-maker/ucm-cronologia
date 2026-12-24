@@ -301,5 +301,64 @@
     "progressFooterSub": "進捗画面下部の固定バナー",
     "drawerFooterTitle": "スポンサー",
     "drawerFooterSub": "作品詳細下部の小さな広告枠"
+  },
+  "auth": {
+    "title": "クラウドアカウント",
+    "descGuest": "視聴履歴・評価・フレンド・設定をすべての端末で同期できます。",
+    "descSignedIn": "視聴履歴と設定はクラウドに自動同期されています。",
+    "tabLogin": "ログイン",
+    "tabRegister": "新規登録",
+    "usernamePlaceholder": "ユーザー名 (3〜24文字)",
+    "passwordPlaceholder": "パスワード (6文字以上)",
+    "loginBtn": "ログイン",
+    "registerBtn": "登録する",
+    "logoutBtn": "ログアウト",
+    "syncedBadge": "同期済み · @{user}",
+    "errorTaken": "このユーザー名は既に使われています。",
+    "errorInvalid": "ユーザー名またはパスワードが違います。",
+    "errorShortPass": "パスワードは6文字以上にしてください。",
+    "errorUsername": "英数字・記号で3〜24文字にしてください。",
+    "errorNetwork": "通信エラーが発生しました。",
+    "successLogin": "ログイン完了。データを復元しました。",
+    "successRegister": "アカウントを作成し同期しました。"
+  },
+  "universes": {
+    "Tierra-616": "アース616",
+    "AVT / Multiverso": "TVA / マルチバース",
+    "Tierra-10005": "アース10005",
+    "Tierra-828": "アース828",
+    "Convergencia Multiversal": "マルチバース収束"
+  },
+  "watchNotes": {
+    "Disponible en streaming en el catálogo de Marvel en Disney+": "Disney+で見放題配信中",
+    "Serie original disponible al completo en suscripción Disney+": "Disney+オリジナル全話配信中",
+    "Rotación de derechos Sony Pictures: disponible en Disney+, Prime Video, Netflix o alquiler digital según país": "Sony作品のため国によりDisney+ / Prime Video / Netflix / レンタルで配信",
+    "Estreno en cines en 2026 (Sony Pictures) y posterior llegada a plataformas digitales": "2026年劇場公開後、デジタル配信予定",
+    "Gran estreno mundial en cines en diciembre de 2026 y después en exclusiva en Disney+": "2026年12月世界劇場公開後、Disney+独占配信予定",
+    "Disponible en streaming dentro de la colección X-Men en Disney+": "Disney+のX-MENコレクションで配信中"
+  },
+  "rentNotes": {
+    "Precios orientativos de alquiler y compra digital en España (HD/4K)": "デジタルレンタル・購入の参考価格（スペインHD/4K）",
+    "Temporadas disponibles para compra digital además de suscripción en Disney+": "Disney+見放題のほかデジタル購入可能",
+    "Exclusiva de suscripción Disney+ (sin alquiler individual en España)": "Disney+独占配信（個別レンタルなし）",
+    "Alquiler digital disponible tras su estreno en cines": "劇場公開後にデジタルレンタル配信予定"
+  },
+  "chronoTerms": {
+    "Primavera": "春",
+    "Verano": "夏",
+    "Otoño": "秋",
+    "Invierno": "冬",
+    "Diciembre": "12月",
+    "Noviembre": "11月",
+    "Mayo": "5月",
+    "Fuera del Tiempo": "時間軸の外",
+    "Multiverso (Infinito)": "マルチバース（無限）",
+    "Antigüedad": "古代",
+    "Futuro": "未来",
+    "Convergencia": "収束",
+    "Tierra-10005": "アース10005",
+    "Tierra-828": "アース828",
+    "AVT": "TVA",
+    "a.C.": "紀元前"
   }
 }
