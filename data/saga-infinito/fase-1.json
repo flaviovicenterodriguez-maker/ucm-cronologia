@@ -43,6 +43,14 @@
       "imdbQuery": "Captain America The First Avenger 2011",
       "imdbId": "tt0458339",
       "wikiSlug": "Captain_America:_The_First_Avenger"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -90,6 +98,14 @@
       "imdbQuery": "Iron Man 2008",
       "imdbId": "tt0371746",
       "wikiSlug": "Iron_Man_(2008_film)"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -135,6 +151,14 @@
       "imdbQuery": "Iron Man 2 2010",
       "imdbId": "tt1228705",
       "wikiSlug": "Iron_Man_2"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -179,6 +203,14 @@
       "imdbQuery": "The Incredible Hulk 2008",
       "imdbId": "tt0800080",
       "wikiSlug": "The_Incredible_Hulk_(film)"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -224,6 +256,14 @@
       "imdbQuery": "Thor 2011",
       "imdbId": "tt0800369",
       "wikiSlug": "Thor_(film)"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -272,6 +312,14 @@
       "imdbQuery": "The Avengers 2012",
       "imdbId": "tt0848228",
       "wikiSlug": "The_Avengers_(2012_film)"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   }
 ]

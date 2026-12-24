@@ -42,6 +42,14 @@
       "tvmazeQuery": "Echo",
       "imdbQuery": "Echo 2024 Marvel",
       "wikiSlug": "Echo_(miniseries)"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Serie original disponible al completo en suscripción Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -90,6 +98,14 @@
       "imdbQuery": "Ant-Man and the Wasp Quantumania 2023",
       "imdbId": "tt10954600",
       "wikiSlug": "Ant-Man_and_the_Wasp:_Quantumania"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -135,6 +151,14 @@
       "imdbQuery": "Guardians of the Galaxy Vol 3 2023",
       "imdbId": "tt6791350",
       "wikiSlug": "Guardians_of_the_Galaxy_Vol._3"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -182,6 +206,14 @@
       "tvmazeSeason": 2,
       "imdbQuery": "Loki 2023",
       "wikiSlug": "Loki_season_2"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Serie original disponible al completo en suscripción Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -228,6 +260,14 @@
       "tvmazeQuery": "Secret Invasion",
       "imdbQuery": "Secret Invasion 2023",
       "wikiSlug": "Secret_Invasion_(miniseries)"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Serie original disponible al completo en suscripción Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -276,6 +316,14 @@
       "imdbQuery": "The Marvels 2023",
       "imdbId": "tt10676048",
       "wikiSlug": "The_Marvels"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -320,6 +368,14 @@
       "tvmazeQuery": "Ironheart",
       "imdbQuery": "Ironheart 2025",
       "wikiSlug": "Ironheart_(miniseries)"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Serie original disponible al completo en suscripción Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -365,6 +421,14 @@
       "tvmazeQuery": "Agatha All Along",
       "imdbQuery": "Agatha All Along 2024",
       "wikiSlug": "Agatha_All_Along_(miniseries)"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Serie original disponible al completo en suscripción Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -411,6 +475,14 @@
       "tvmazeQuery": "Daredevil: Born Again",
       "imdbQuery": "Daredevil Born Again 2025",
       "wikiSlug": "Daredevil:_Born_Again"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Serie original disponible al completo en suscripción Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -456,6 +528,14 @@
       "imdbQuery": "Deadpool Wolverine 2024",
       "imdbId": "tt6263850",
       "wikiSlug": "Deadpool_%26_Wolverine"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -505,6 +585,14 @@
       "imdbQuery": "Captain America Brave New World 2025",
       "imdbId": "tt14513804",
       "wikiSlug": "Captain_America:_Brave_New_World"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -552,6 +640,14 @@
       "imdbQuery": "Thunderbolts 2025",
       "imdbId": "tt20969586",
       "wikiSlug": "Thunderbolts*"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   }
 ]

@@ -41,6 +41,14 @@
       "tvmazeQuery": "Marvel's Agent Carter",
       "imdbQuery": "Agent Carter 2015",
       "wikiSlug": "Agent_Carter_(TV_series)"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Serie original disponible al completo en suscripción Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -86,6 +94,14 @@
       "imdbQuery": "Thor The Dark World 2013",
       "imdbId": "tt1981115",
       "wikiSlug": "Thor:_The_Dark_World"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -131,6 +147,14 @@
       "imdbQuery": "Iron Man 3 2013",
       "imdbId": "tt1300854",
       "wikiSlug": "Iron_Man_3"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -179,6 +203,14 @@
       "imdbQuery": "Captain America The Winter Soldier 2014",
       "imdbId": "tt1843866",
       "wikiSlug": "Captain_America:_The_Winter_Soldier"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -225,6 +257,14 @@
       "tvmazeQuery": "Marvel's Daredevil",
       "imdbQuery": "Daredevil 2015",
       "wikiSlug": "Daredevil_(TV_series)"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Serie original disponible al completo en suscripción Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -270,6 +310,14 @@
       "imdbQuery": "Guardians of the Galaxy 2014",
       "imdbId": "tt2015381",
       "wikiSlug": "Guardians_of_the_Galaxy_(film)"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -316,6 +364,14 @@
       "imdbQuery": "Avengers Age of Ultron 2015",
       "imdbId": "tt2395427",
       "wikiSlug": "Avengers:_Age_of_Ultron"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -360,6 +416,14 @@
       "imdbQuery": "Ant-Man 2015",
       "imdbId": "tt0478970",
       "wikiSlug": "Ant-Man_(film)"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   }
 ]

@@ -39,6 +39,14 @@
       "tvmazeQuery": "Eyes of Wakanda",
       "imdbQuery": "Eyes of Wakanda 2025",
       "wikiSlug": "Eyes_of_Wakanda"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Serie original disponible al completo en suscripción Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -82,6 +90,14 @@
       "imdbQuery": "The Fantastic Four First Steps 2025",
       "imdbId": "tt10676052",
       "wikiSlug": "The_Fantastic_Four:_First_Steps"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -127,6 +143,14 @@
       "tvmazeQuery": "VisionQuest",
       "imdbQuery": "VisionQuest 2026",
       "wikiSlug": "VisionQuest"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Serie original disponible al completo en suscripción Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -172,6 +196,14 @@
       "imdbQuery": "Spider-Man Brand New Day 2026",
       "imdbId": "tt22084616",
       "wikiSlug": "Spider-Man:_Brand_New_Day"
+    },
+    "watchOn": {
+      "platform": "Cines (2026) · Sony",
+      "badge": "Cines 2026",
+      "color": "#e11d2a",
+      "availability": "cinema",
+      "note": "Estreno en cines en 2026 (Sony Pictures) y posterior llegada a plataformas digitales",
+      "searchUrl": "https://www.justwatch.com/es/buscar?q=Spider-Man%3A%20Brand%20New%20Day"
     }
   },
   {
@@ -213,6 +245,14 @@
       "tvmazeQuery": "Wonder Man",
       "imdbQuery": "Wonder Man 2026",
       "wikiSlug": "Wonder_Man_(miniseries)"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Serie original disponible al completo en suscripción Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -261,6 +301,14 @@
       "imdbQuery": "Avengers Doomsday 2026",
       "imdbId": "tt21357150",
       "wikiSlug": "Avengers:_Doomsday"
+    },
+    "watchOn": {
+      "platform": "En Cines (Dic 2026)",
+      "badge": "Cines Dic 2026",
+      "color": "#059669",
+      "availability": "cinema",
+      "note": "Gran estreno mundial en cines en diciembre de 2026 y después en exclusiva en Disney+",
+      "searchUrl": "https://www.justwatch.com/es/buscar?q=Avengers%3A%20Doomsday"
     }
   }
 ]

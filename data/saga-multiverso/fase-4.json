@@ -42,6 +42,14 @@
       "imdbQuery": "Black Widow 2021",
       "imdbId": "tt3480822",
       "wikiSlug": "Black_Widow_(2021_film)"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -89,6 +97,14 @@
       "tvmazeSeason": 1,
       "imdbQuery": "Loki 2021",
       "wikiSlug": "Loki_(TV_series)"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Serie original disponible al completo en suscripción Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -131,6 +147,14 @@
       "tvmazeQuery": "What If...?",
       "imdbQuery": "What If 2021",
       "wikiSlug": "What_If...%3F_(TV_series)"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Serie original disponible al completo en suscripción Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -178,6 +202,14 @@
       "tvmazeQuery": "WandaVision",
       "imdbQuery": "WandaVision 2021",
       "wikiSlug": "WandaVision"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Serie original disponible al completo en suscripción Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -226,6 +258,14 @@
       "tvmazeQuery": "The Falcon and the Winter Soldier",
       "imdbQuery": "The Falcon and the Winter Soldier 2021",
       "wikiSlug": "The_Falcon_and_the_Winter_Soldier"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Serie original disponible al completo en suscripción Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -273,6 +313,14 @@
       "imdbQuery": "Shang-Chi 2021",
       "imdbId": "tt9376612",
       "wikiSlug": "Shang-Chi_and_the_Legend_of_the_Ten_Rings"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -318,6 +366,14 @@
       "imdbQuery": "Eternals 2021",
       "imdbId": "tt9032400",
       "wikiSlug": "Eternals_(film)"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -365,6 +421,14 @@
       "imdbQuery": "Spider-Man No Way Home 2021",
       "imdbId": "tt10872600",
       "wikiSlug": "Spider-Man:_No_Way_Home"
+    },
+    "watchOn": {
+      "platform": "Disney+ / Prime / Sony",
+      "badge": "Sony · Varias",
+      "color": "#0ea5e9",
+      "availability": "mixed",
+      "note": "Rotación de derechos Sony Pictures: disponible en Disney+, Prime Video, Netflix o alquiler digital según país",
+      "searchUrl": "https://www.justwatch.com/es/buscar?q=Spider-Man%3A%20No%20Way%20Home"
     }
   },
   {
@@ -412,6 +476,14 @@
       "imdbQuery": "Doctor Strange in the Multiverse of Madness 2022",
       "imdbId": "tt9419884",
       "wikiSlug": "Doctor_Strange_in_the_Multiverse_of_Madness"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -460,6 +532,14 @@
       "tvmazeQuery": "Hawkeye",
       "imdbQuery": "Hawkeye 2021",
       "wikiSlug": "Hawkeye_(miniseries)"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Serie original disponible al completo en suscripción Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -505,6 +585,14 @@
       "tvmazeQuery": "Moon Knight",
       "imdbQuery": "Moon Knight 2022",
       "wikiSlug": "Moon_Knight_(miniseries)"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Serie original disponible al completo en suscripción Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -553,6 +641,14 @@
       "imdbQuery": "Black Panther Wakanda Forever 2022",
       "imdbId": "tt9114286",
       "wikiSlug": "Black_Panther:_Wakanda_Forever"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -600,6 +696,14 @@
       "tvmazeQuery": "She-Hulk: Attorney at Law",
       "imdbQuery": "She-Hulk Attorney at Law 2022",
       "wikiSlug": "She-Hulk:_Attorney_at_Law"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Serie original disponible al completo en suscripción Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -644,6 +748,14 @@
       "tvmazeQuery": "Ms. Marvel",
       "imdbQuery": "Ms Marvel 2022",
       "wikiSlug": "Ms._Marvel_(miniseries)"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Serie original disponible al completo en suscripción Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -689,6 +801,14 @@
       "imdbQuery": "Thor Love and Thunder 2022",
       "imdbId": "tt10648342",
       "wikiSlug": "Thor:_Love_and_Thunder"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -731,6 +851,14 @@
       "imdbQuery": "Werewolf by Night 2022",
       "imdbId": "tt15318872",
       "wikiSlug": "Werewolf_by_Night_(TV_special)"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -776,6 +904,14 @@
       "imdbQuery": "Guardians of the Galaxy Holiday Special 2022",
       "imdbId": "tt13623136",
       "wikiSlug": "The_Guardians_of_the_Galaxy_Holiday_Special"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   }
 ]

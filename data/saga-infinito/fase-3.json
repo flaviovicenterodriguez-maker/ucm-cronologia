@@ -43,6 +43,14 @@
       "imdbQuery": "Captain Marvel 2019",
       "imdbId": "tt4154664",
       "wikiSlug": "Captain_Marvel_(film)"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -88,6 +96,14 @@
       "imdbQuery": "Guardians of the Galaxy Vol 2 2017",
       "imdbId": "tt3896198",
       "wikiSlug": "Guardians_of_the_Galaxy_Vol._2"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -137,6 +153,14 @@
       "imdbQuery": "Captain America Civil War 2016",
       "imdbId": "tt3498820",
       "wikiSlug": "Captain_America:_Civil_War"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -183,6 +207,14 @@
       "imdbQuery": "Black Panther 2018",
       "imdbId": "tt1825683",
       "wikiSlug": "Black_Panther_(film)"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -228,6 +260,14 @@
       "imdbQuery": "Spider-Man Homecoming 2017",
       "imdbId": "tt2250912",
       "wikiSlug": "Spider-Man:_Homecoming"
+    },
+    "watchOn": {
+      "platform": "Disney+ / Prime / Sony",
+      "badge": "Sony · Varias",
+      "color": "#0ea5e9",
+      "availability": "mixed",
+      "note": "Rotación de derechos Sony Pictures: disponible en Disney+, Prime Video, Netflix o alquiler digital según país",
+      "searchUrl": "https://www.justwatch.com/es/buscar?q=Spider-Man%3A%20Homecoming"
     }
   },
   {
@@ -274,6 +314,14 @@
       "imdbQuery": "Doctor Strange 2016",
       "imdbId": "tt1211837",
       "wikiSlug": "Doctor_Strange_(2016_film)"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -319,6 +367,14 @@
       "imdbQuery": "Thor Ragnarok 2017",
       "imdbId": "tt3501632",
       "wikiSlug": "Thor:_Ragnarok"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -364,6 +420,14 @@
       "imdbQuery": "Ant-Man and the Wasp 2018",
       "imdbId": "tt5095030",
       "wikiSlug": "Ant-Man_and_the_Wasp"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -414,6 +478,14 @@
       "imdbQuery": "Avengers Infinity War 2018",
       "imdbId": "tt4154756",
       "wikiSlug": "Avengers:_Infinity_War"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -462,6 +534,14 @@
       "imdbQuery": "Avengers Endgame 2019",
       "imdbId": "tt4154796",
       "wikiSlug": "Avengers:_Endgame"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     }
   },
   {
@@ -507,6 +587,14 @@
       "imdbQuery": "Spider-Man Far From Home 2019",
       "imdbId": "tt6320628",
       "wikiSlug": "Spider-Man:_Far_From_Home"
+    },
+    "watchOn": {
+      "platform": "Disney+ / Prime / Sony",
+      "badge": "Sony · Varias",
+      "color": "#0ea5e9",
+      "availability": "mixed",
+      "note": "Rotación de derechos Sony Pictures: disponible en Disney+, Prime Video, Netflix o alquiler digital según país",
+      "searchUrl": "https://www.justwatch.com/es/buscar?q=Spider-Man%3A%20Lejos%20de%20casa"
     }
   }
 ]
