@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-24",
+  "appName": "WatchOrder",
+  "androidPackage": "com.flavio.watchorder",
+  "playConsole": {
+    "developerAccountId": "4775221042914082252",
+    "identityStatus": "pending_google_review",
+    "nextStepAfterApproval": "Verify phone number, create app WatchOrder, run 12-tester 14-day closed test with TEST_MODE true"
+  },
+  "admob": {
+    "publisherId": "pub-8172912544202092",
+    "appId": "ca-app-pub-8172912544202092~9152248357",
+    "bannerUnitId": "ca-app-pub-8172912544202092/9518070703",
+    "testMode": true,
+    "umpGdprWired": true
+  },
+  "adsense": {
+    "publisherId": "pub-8172912544202092",
+    "clientId": "ca-pub-8172912544202092",
+    "accountStatus": "inactive_needs_reactivation",
+    "webAutoAdsWired": true,
+    "note": "Requires clicking Reactivar cuenta in AdSense and adding a top-level custom domain (e.g. watchorder.app) for web approval"
+  },
+  "urls": {
+    "currentWebUrl": "https://flaviovicenterodriguez-maker.github.io/ucm-cronologia/",
+    "rootDomainUrl": "https://flaviovicenterodriguez-maker.github.io/",
+    "privacyPolicy": "https://flaviovicenterodriguez-maker.github.io/ucm-cronologia/privacy-policy.html",
+    "appAdsTxt": "https://flaviovicenterodriguez-maker.github.io/app-ads.txt",
+    "adsTxt": "https://flaviovicenterodriguez-maker.github.io/ads.txt",
+    "recommendedCleanUrl": "https://watchorder.pages.dev (Cloudflare Pages) / custom domain (watchorder.app)"
+  },
+  "i18n": {
+    "locales": ["es", "en", "pt", "fr", "de", "it", "ja"],
+    "defaultLocale": "es",
+    "fallbackGlobalLocale": "en",
+    "autoDetect": true,
+    "auditReportPath": "/data/i18n/audit-report.json"
+  },
+  "assets": {
+    "allInAppRasterWebP": true,
+    "postersWebp": 68,
+    "avatarsWebp": 42,
+    "portraitsWebp": 101,
+    "episodeStillsWebp": 200,
+    "galaxyVariants": ["galaxy-4k.webp", "galaxy-mobile.webp"],
+    "splashWebp": "icon-splash.webp"
+  }
+}

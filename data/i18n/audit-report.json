@@ -1,0 +1,65 @@
+{
+  "auditedAt": "2026-12-24T14:23:24.275Z",
+  "coreMobileQA": {
+    "title": "WatchOrder · Guía de Cronología",
+    "tabSwitchMs": {
+      "tTreeToCatCold": 128.5,
+      "tCatToProgCold": 171.7,
+      "tProgToTree": 97.8,
+      "tTreeToCatWarm": 41.3
+    },
+    "imgAudit": {
+      "totalVisible": 128,
+      "nonWebp": [],
+      "broken": []
+    },
+    "swipeDismiss": {
+      "drawerBefore": true,
+      "drawerAfter": false,
+      "ok": true
+    },
+    "profileAudit": {
+      "count": 5,
+      "wDiff": 0,
+      "hDiff": 0,
+      "sampleRect": {
+        "w": 96,
+        "h": 144
+      },
+      "tagText": "Tu código: LOKI-8789"
+    }
+  },
+  "locales": {
+    "es": {
+      "mobile": [],
+      "desktop": []
+    },
+    "en": {
+      "mobile": [],
+      "desktop": []
+    },
+    "pt": {
+      "mobile": [],
+      "desktop": []
+    },
+    "fr": {
+      "mobile": [],
+      "desktop": []
+    },
+    "de": {
+      "mobile": [],
+      "desktop": []
+    },
+    "it": {
+      "mobile": [],
+      "desktop": []
+    },
+    "ja": {
+      "mobile": [],
+      "desktop": []
+    }
+  },
+  "totalIssues": 0,
+  "consoleErrors": [],
+  "localFailedRequests": []
+}

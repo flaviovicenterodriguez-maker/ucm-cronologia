@@ -1,0 +1,18 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-12-24",
+  "defaultLocale": "es",
+  "fallbackGlobalLocale": "en",
+  "uiPathTemplate": "/data/i18n/ui/{lang}.json",
+  "catalogPathTemplate": "/data/i18n/catalog/{lang}.json",
+  "auditReportPath": "/data/i18n/audit-report.json",
+  "locales": [
+    { "code": "es", "nativeName": "Español", "shortLabel": "ES", "region": "España / LatAm" },
+    { "code": "en", "nativeName": "English", "shortLabel": "EN", "region": "US / UK / Global" },
+    { "code": "pt", "nativeName": "Português", "shortLabel": "PT", "region": "Brasil / Portugal" },
+    { "code": "fr", "nativeName": "Français", "shortLabel": "FR", "region": "France / Canada" },
+    { "code": "de", "nativeName": "Deutsch", "shortLabel": "DE", "region": "DACH" },
+    { "code": "it", "nativeName": "Italiano", "shortLabel": "IT", "region": "Italia" },
+    { "code": "ja", "nativeName": "日本語", "shortLabel": "JA", "region": "日本" }
+  ]
+}

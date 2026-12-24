@@ -1,8 +1,10 @@
 {
-  "title": "UCM · Cronología Completa",
-  "version": "3.0.0",
+  "title": "WatchOrder · Cronología Interactiva",
+  "version": "4.0.0",
   "updatedAt": "2026-12-24",
   "totalEntries": 68,
+  "i18nManifest": "/data/i18n/manifest.json",
+  "publishingRegistry": "/data/publishing.json",
   "counts": {
     "movies": 47,
     "series": 19,
