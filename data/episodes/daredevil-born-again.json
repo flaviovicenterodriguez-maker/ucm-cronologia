@@ -1,0 +1,155 @@
+[
+  {
+    "id": "daredevil-born-again-s1e1",
+    "season": 1,
+    "number": 1,
+    "name": "Heaven’s Half Hour",
+    "runtime": 58,
+    "stillUrl": "episodes/daredevil-born-again/daredevil-born-again-s1e1.webp",
+    "avgRating": 8
+  },
+  {
+    "id": "daredevil-born-again-s1e2",
+    "season": 1,
+    "number": 2,
+    "name": "Optics",
+    "runtime": 47,
+    "stillUrl": "episodes/daredevil-born-again/daredevil-born-again-s1e2.webp",
+    "avgRating": 7.9
+  },
+  {
+    "id": "daredevil-born-again-s1e3",
+    "season": 1,
+    "number": 3,
+    "name": "The Hollow of His Hand",
+    "runtime": 44,
+    "stillUrl": "episodes/daredevil-born-again/daredevil-born-again-s1e3.webp",
+    "avgRating": 7.7
+  },
+  {
+    "id": "daredevil-born-again-s1e4",
+    "season": 1,
+    "number": 4,
+    "name": "Sic Semper Systema",
+    "runtime": 52,
+    "stillUrl": "episodes/daredevil-born-again/daredevil-born-again-s1e4.webp",
+    "avgRating": 7.7
+  },
+  {
+    "id": "daredevil-born-again-s1e5",
+    "season": 1,
+    "number": 5,
+    "name": "With Interest",
+    "runtime": 40,
+    "stillUrl": "episodes/daredevil-born-again/daredevil-born-again-s1e5.webp",
+    "avgRating": 7.9
+  },
+  {
+    "id": "daredevil-born-again-s1e6",
+    "season": 1,
+    "number": 6,
+    "name": "Excessive Force",
+    "runtime": 42,
+    "stillUrl": "episodes/daredevil-born-again/daredevil-born-again-s1e6.webp",
+    "avgRating": 7.8
+  },
+  {
+    "id": "daredevil-born-again-s1e7",
+    "season": 1,
+    "number": 7,
+    "name": "Art for Art’s Sake",
+    "runtime": 40,
+    "stillUrl": "episodes/daredevil-born-again/daredevil-born-again-s1e7.webp",
+    "avgRating": 7.6
+  },
+  {
+    "id": "daredevil-born-again-s1e8",
+    "season": 1,
+    "number": 8,
+    "name": "Isle of Joy",
+    "runtime": 49,
+    "stillUrl": "episodes/daredevil-born-again/daredevil-born-again-s1e8.webp",
+    "avgRating": 7.6
+  },
+  {
+    "id": "daredevil-born-again-s1e9",
+    "season": 1,
+    "number": 9,
+    "name": "Straight to Hell",
+    "runtime": 57,
+    "stillUrl": "episodes/daredevil-born-again/daredevil-born-again-s1e9.webp",
+    "avgRating": 8
+  },
+  {
+    "id": "daredevil-born-again-s2e1",
+    "season": 2,
+    "number": 1,
+    "name": "The Northern Star",
+    "runtime": 51,
+    "stillUrl": "episodes/daredevil-born-again/daredevil-born-again-s2e1.webp",
+    "avgRating": 8.4
+  },
+  {
+    "id": "daredevil-born-again-s2e2",
+    "season": 2,
+    "number": 2,
+    "name": "Shoot the Moon",
+    "runtime": 46,
+    "stillUrl": "episodes/daredevil-born-again/daredevil-born-again-s2e2.webp",
+    "avgRating": 7.8
+  },
+  {
+    "id": "daredevil-born-again-s2e3",
+    "season": 2,
+    "number": 3,
+    "name": "The Scales & the Sword",
+    "runtime": 47,
+    "stillUrl": "episodes/daredevil-born-again/daredevil-born-again-s2e3.webp",
+    "avgRating": 8.3
+  },
+  {
+    "id": "daredevil-born-again-s2e4",
+    "season": 2,
+    "number": 4,
+    "name": "Gloves Off",
+    "runtime": 51,
+    "stillUrl": "episodes/daredevil-born-again/daredevil-born-again-s2e4.webp",
+    "avgRating": 8.4
+  },
+  {
+    "id": "daredevil-born-again-s2e5",
+    "season": 2,
+    "number": 5,
+    "name": "The Grand Design",
+    "runtime": 50,
+    "stillUrl": "episodes/daredevil-born-again/daredevil-born-again-s2e5.webp",
+    "avgRating": 7.7
+  },
+  {
+    "id": "daredevil-born-again-s2e6",
+    "season": 2,
+    "number": 6,
+    "name": "Requiem",
+    "runtime": 49,
+    "stillUrl": "episodes/daredevil-born-again/daredevil-born-again-s2e6.webp",
+    "avgRating": 8.5
+  },
+  {
+    "id": "daredevil-born-again-s2e7",
+    "season": 2,
+    "number": 7,
+    "name": "The Hateful Darkness",
+    "runtime": 44,
+    "stillUrl": "episodes/daredevil-born-again/daredevil-born-again-s2e7.webp",
+    "avgRating": 8.3
+  },
+  {
+    "id": "daredevil-born-again-s2e8",
+    "season": 2,
+    "number": 8,
+    "name": "The Southern Cross",
+    "runtime": 51,
+    "stillUrl": "episodes/daredevil-born-again/daredevil-born-again-s2e8.webp",
+    "avgRating": 8.9
+  }
+]

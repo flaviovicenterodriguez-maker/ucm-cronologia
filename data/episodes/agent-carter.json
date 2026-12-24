@@ -1,0 +1,164 @@
+[
+  {
+    "id": "agent-carter-s1e1",
+    "season": 1,
+    "number": 1,
+    "name": "Now Is Not the End",
+    "runtime": 60,
+    "stillUrl": "episodes/agent-carter/agent-carter-s1e1.webp",
+    "avgRating": 7
+  },
+  {
+    "id": "agent-carter-s1e2",
+    "season": 1,
+    "number": 2,
+    "name": "Bridge and Tunnel",
+    "runtime": 60,
+    "stillUrl": "episodes/agent-carter/agent-carter-s1e2.webp",
+    "avgRating": 6.9
+  },
+  {
+    "id": "agent-carter-s1e3",
+    "season": 1,
+    "number": 3,
+    "name": "Time and Tide",
+    "runtime": 60,
+    "stillUrl": "episodes/agent-carter/agent-carter-s1e3.webp",
+    "avgRating": 6.8
+  },
+  {
+    "id": "agent-carter-s1e4",
+    "season": 1,
+    "number": 4,
+    "name": "The Blitzkrieg Button",
+    "runtime": 60,
+    "stillUrl": "episodes/agent-carter/agent-carter-s1e4.webp",
+    "avgRating": 6.7
+  },
+  {
+    "id": "agent-carter-s1e5",
+    "season": 1,
+    "number": 5,
+    "name": "The Iron Ceiling",
+    "runtime": 60,
+    "stillUrl": "episodes/agent-carter/agent-carter-s1e5.webp",
+    "avgRating": 7
+  },
+  {
+    "id": "agent-carter-s1e6",
+    "season": 1,
+    "number": 6,
+    "name": "A Sin to Err",
+    "runtime": 60,
+    "stillUrl": "episodes/agent-carter/agent-carter-s1e6.webp",
+    "avgRating": 7.1
+  },
+  {
+    "id": "agent-carter-s1e7",
+    "season": 1,
+    "number": 7,
+    "name": "Snafu",
+    "runtime": 60,
+    "stillUrl": "episodes/agent-carter/agent-carter-s1e7.webp",
+    "avgRating": 7.4
+  },
+  {
+    "id": "agent-carter-s1e8",
+    "season": 1,
+    "number": 8,
+    "name": "Valediction",
+    "runtime": 60,
+    "stillUrl": "episodes/agent-carter/agent-carter-s1e8.webp",
+    "avgRating": 7.1
+  },
+  {
+    "id": "agent-carter-s2e1",
+    "season": 2,
+    "number": 1,
+    "name": "The Lady in the Lake",
+    "runtime": 60,
+    "stillUrl": "episodes/agent-carter/agent-carter-s2e1.webp",
+    "avgRating": 7.3
+  },
+  {
+    "id": "agent-carter-s2e2",
+    "season": 2,
+    "number": 2,
+    "name": "A View in the Dark",
+    "runtime": 60,
+    "stillUrl": "episodes/agent-carter/agent-carter-s2e2.webp",
+    "avgRating": 7.3
+  },
+  {
+    "id": "agent-carter-s2e3",
+    "season": 2,
+    "number": 3,
+    "name": "Better Angels",
+    "runtime": 60,
+    "stillUrl": "episodes/agent-carter/agent-carter-s2e3.webp",
+    "avgRating": 7.1
+  },
+  {
+    "id": "agent-carter-s2e4",
+    "season": 2,
+    "number": 4,
+    "name": "Smoke & Mirrors",
+    "runtime": 60,
+    "stillUrl": "episodes/agent-carter/agent-carter-s2e4.webp",
+    "avgRating": 7
+  },
+  {
+    "id": "agent-carter-s2e5",
+    "season": 2,
+    "number": 5,
+    "name": "The Atomic Job",
+    "runtime": 60,
+    "stillUrl": "episodes/agent-carter/agent-carter-s2e5.webp",
+    "avgRating": 7.2
+  },
+  {
+    "id": "agent-carter-s2e6",
+    "season": 2,
+    "number": 6,
+    "name": "Life of the Party",
+    "runtime": 60,
+    "stillUrl": "episodes/agent-carter/agent-carter-s2e6.webp",
+    "avgRating": 7.3
+  },
+  {
+    "id": "agent-carter-s2e7",
+    "season": 2,
+    "number": 7,
+    "name": "Monsters",
+    "runtime": 60,
+    "stillUrl": "episodes/agent-carter/agent-carter-s2e7.webp",
+    "avgRating": 7.1
+  },
+  {
+    "id": "agent-carter-s2e8",
+    "season": 2,
+    "number": 8,
+    "name": "The Edge of Mystery",
+    "runtime": 60,
+    "stillUrl": "episodes/agent-carter/agent-carter-s2e8.webp",
+    "avgRating": 7.1
+  },
+  {
+    "id": "agent-carter-s2e9",
+    "season": 2,
+    "number": 9,
+    "name": "A Little Song and Dance",
+    "runtime": 60,
+    "stillUrl": "episodes/agent-carter/agent-carter-s2e9.webp",
+    "avgRating": 7.2
+  },
+  {
+    "id": "agent-carter-s2e10",
+    "season": 2,
+    "number": 10,
+    "name": "Hollywood Ending",
+    "runtime": 60,
+    "stillUrl": "episodes/agent-carter/agent-carter-s2e10.webp",
+    "avgRating": 7.1
+  }
+]

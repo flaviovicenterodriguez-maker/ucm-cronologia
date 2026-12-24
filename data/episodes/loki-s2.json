@@ -1,0 +1,56 @@
+[
+  {
+    "id": "loki-s2-s2e1",
+    "season": 2,
+    "number": 1,
+    "name": "Ouroboros",
+    "runtime": 48,
+    "stillUrl": "episodes/loki-s2/loki-s2-s2e1.webp",
+    "avgRating": 8.1
+  },
+  {
+    "id": "loki-s2-s2e2",
+    "season": 2,
+    "number": 2,
+    "name": "Breaking Brad",
+    "runtime": 52,
+    "stillUrl": "episodes/loki-s2/loki-s2-s2e2.webp",
+    "avgRating": 7.6
+  },
+  {
+    "id": "loki-s2-s2e3",
+    "season": 2,
+    "number": 3,
+    "name": "1893",
+    "runtime": 54,
+    "stillUrl": "episodes/loki-s2/loki-s2-s2e3.webp",
+    "avgRating": 7.7
+  },
+  {
+    "id": "loki-s2-s2e4",
+    "season": 2,
+    "number": 4,
+    "name": "Heart of the TVA",
+    "runtime": 51,
+    "stillUrl": "episodes/loki-s2/loki-s2-s2e4.webp",
+    "avgRating": 8
+  },
+  {
+    "id": "loki-s2-s2e5",
+    "season": 2,
+    "number": 5,
+    "name": "Science/Fiction",
+    "runtime": 45,
+    "stillUrl": "episodes/loki-s2/loki-s2-s2e5.webp",
+    "avgRating": 8.3
+  },
+  {
+    "id": "loki-s2-s2e6",
+    "season": 2,
+    "number": 6,
+    "name": "Glorious Purpose",
+    "runtime": 59,
+    "stillUrl": "episodes/loki-s2/loki-s2-s2e6.webp",
+    "avgRating": 8.7
+  }
+]

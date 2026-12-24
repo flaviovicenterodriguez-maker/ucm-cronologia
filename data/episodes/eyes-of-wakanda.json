@@ -1,0 +1,38 @@
+[
+  {
+    "id": "eyes-of-wakanda-s1e1",
+    "season": 1,
+    "number": 1,
+    "name": "Into the Lion's Den",
+    "runtime": 31,
+    "stillUrl": "episodes/eyes-of-wakanda/eyes-of-wakanda-s1e1.webp",
+    "avgRating": 6.9
+  },
+  {
+    "id": "eyes-of-wakanda-s1e2",
+    "season": 1,
+    "number": 2,
+    "name": "Legends and Lies",
+    "runtime": 31,
+    "stillUrl": "episodes/eyes-of-wakanda/eyes-of-wakanda-s1e2.webp",
+    "avgRating": 6.5
+  },
+  {
+    "id": "eyes-of-wakanda-s1e3",
+    "season": 1,
+    "number": 3,
+    "name": "Lost and Found",
+    "runtime": 30,
+    "stillUrl": "episodes/eyes-of-wakanda/eyes-of-wakanda-s1e3.webp",
+    "avgRating": 6.7
+  },
+  {
+    "id": "eyes-of-wakanda-s1e4",
+    "season": 1,
+    "number": 4,
+    "name": "The Last Panther",
+    "runtime": 29,
+    "stillUrl": "episodes/eyes-of-wakanda/eyes-of-wakanda-s1e4.webp",
+    "avgRating": 6.8
+  }
+]

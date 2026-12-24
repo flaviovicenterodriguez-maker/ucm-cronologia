@@ -1,0 +1,56 @@
+[
+  {
+    "id": "falcon-winter-soldier-s1e1",
+    "season": 1,
+    "number": 1,
+    "name": "New World Order",
+    "runtime": 47,
+    "stillUrl": "episodes/falcon-winter-soldier/falcon-winter-soldier-s1e1.webp",
+    "avgRating": 7.5
+  },
+  {
+    "id": "falcon-winter-soldier-s1e2",
+    "season": 1,
+    "number": 2,
+    "name": "The Star Spangled Man",
+    "runtime": 47,
+    "stillUrl": "episodes/falcon-winter-soldier/falcon-winter-soldier-s1e2.webp",
+    "avgRating": 7.4
+  },
+  {
+    "id": "falcon-winter-soldier-s1e3",
+    "season": 1,
+    "number": 3,
+    "name": "Power Broker",
+    "runtime": 51,
+    "stillUrl": "episodes/falcon-winter-soldier/falcon-winter-soldier-s1e3.webp",
+    "avgRating": 7.7
+  },
+  {
+    "id": "falcon-winter-soldier-s1e4",
+    "season": 1,
+    "number": 4,
+    "name": "The Whole World Is Watching",
+    "runtime": 51,
+    "stillUrl": "episodes/falcon-winter-soldier/falcon-winter-soldier-s1e4.webp",
+    "avgRating": 7.7
+  },
+  {
+    "id": "falcon-winter-soldier-s1e5",
+    "season": 1,
+    "number": 5,
+    "name": "Truth",
+    "runtime": 57,
+    "stillUrl": "episodes/falcon-winter-soldier/falcon-winter-soldier-s1e5.webp",
+    "avgRating": 7.4
+  },
+  {
+    "id": "falcon-winter-soldier-s1e6",
+    "season": 1,
+    "number": 6,
+    "name": "One World, One People",
+    "runtime": 49,
+    "stillUrl": "episodes/falcon-winter-soldier/falcon-winter-soldier-s1e6.webp",
+    "avgRating": 7.3
+  }
+]

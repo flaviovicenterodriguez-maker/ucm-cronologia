@@ -1,0 +1,74 @@
+[
+  {
+    "id": "vision-quest-s1e1",
+    "season": 1,
+    "number": 1,
+    "name": "No Strings",
+    "runtime": 53,
+    "stillUrl": "episodes/vision-quest/vision-quest-s1e1.webp",
+    "avgRating": 8.2
+  },
+  {
+    "id": "vision-quest-s1e2",
+    "season": 1,
+    "number": 2,
+    "name": "Theseus",
+    "runtime": 45,
+    "stillUrl": "episodes/vision-quest/vision-quest-s1e2.webp",
+    "avgRating": 8.1
+  },
+  {
+    "id": "vision-quest-s1e3",
+    "season": 1,
+    "number": 3,
+    "name": "Reboot",
+    "runtime": 52,
+    "stillUrl": "episodes/vision-quest/vision-quest-s1e3.webp",
+    "avgRating": 8.1
+  },
+  {
+    "id": "vision-quest-s1e4",
+    "season": 1,
+    "number": 4,
+    "name": "Malware",
+    "runtime": 48,
+    "stillUrl": "episodes/vision-quest/vision-quest-s1e4.webp",
+    "avgRating": 8.4
+  },
+  {
+    "id": "vision-quest-s1e5",
+    "season": 1,
+    "number": 5,
+    "name": "Firewall",
+    "runtime": 46,
+    "stillUrl": "episodes/vision-quest/vision-quest-s1e5.webp",
+    "avgRating": 8.3
+  },
+  {
+    "id": "vision-quest-s1e6",
+    "season": 1,
+    "number": 6,
+    "name": "Deadlock",
+    "runtime": 54,
+    "stillUrl": "episodes/vision-quest/vision-quest-s1e6.webp",
+    "avgRating": 8.6
+  },
+  {
+    "id": "vision-quest-s1e7",
+    "season": 1,
+    "number": 7,
+    "name": "Immolation",
+    "runtime": 62,
+    "stillUrl": "episodes/vision-quest/vision-quest-s1e7.webp",
+    "avgRating": 8.3
+  },
+  {
+    "id": "vision-quest-s1e8",
+    "season": 1,
+    "number": 8,
+    "name": "Forever",
+    "runtime": 69,
+    "stillUrl": "episodes/vision-quest/vision-quest-s1e8.webp",
+    "avgRating": 8.5
+  }
+]

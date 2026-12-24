@@ -1,0 +1,56 @@
+[
+  {
+    "id": "hawkeye-s1e1",
+    "season": 1,
+    "number": 1,
+    "name": "Never Meet Your Heroes",
+    "runtime": 47,
+    "stillUrl": "episodes/hawkeye/hawkeye-s1e1.webp",
+    "avgRating": 7.9
+  },
+  {
+    "id": "hawkeye-s1e2",
+    "season": 1,
+    "number": 2,
+    "name": "Hide and Seek",
+    "runtime": 49,
+    "stillUrl": "episodes/hawkeye/hawkeye-s1e2.webp",
+    "avgRating": 7.9
+  },
+  {
+    "id": "hawkeye-s1e3",
+    "season": 1,
+    "number": 3,
+    "name": "Echoes",
+    "runtime": 44,
+    "stillUrl": "episodes/hawkeye/hawkeye-s1e3.webp",
+    "avgRating": 8
+  },
+  {
+    "id": "hawkeye-s1e4",
+    "season": 1,
+    "number": 4,
+    "name": "Partners, Am I Right?",
+    "runtime": 41,
+    "stillUrl": "episodes/hawkeye/hawkeye-s1e4.webp",
+    "avgRating": 8.1
+  },
+  {
+    "id": "hawkeye-s1e5",
+    "season": 1,
+    "number": 5,
+    "name": "Ronin",
+    "runtime": 45,
+    "stillUrl": "episodes/hawkeye/hawkeye-s1e5.webp",
+    "avgRating": 8.3
+  },
+  {
+    "id": "hawkeye-s1e6",
+    "season": 1,
+    "number": 6,
+    "name": "So This Is Christmas?",
+    "runtime": 62,
+    "stillUrl": "episodes/hawkeye/hawkeye-s1e6.webp",
+    "avgRating": 8.3
+  }
+]

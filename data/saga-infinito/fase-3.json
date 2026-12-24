@@ -1,0 +1,1018 @@
+[
+  {
+    "id": "captain-marvel",
+    "order": 6,
+    "title": "Capitana Marvel",
+    "original": "Captain Marvel",
+    "type": "movie",
+    "importance": "imprescindible",
+    "episodes": null,
+    "runtimeMin": 123,
+    "chronoYear": "1995",
+    "releaseYear": 2019,
+    "phase": "Fase 3",
+    "saga": "Saga del Infinito",
+    "universe": "Tierra-616",
+    "branch": "sacred",
+    "col": 2,
+    "row": 0,
+    "palette": [
+      "#b91c1c",
+      "#1d4ed8",
+      "#d97706"
+    ],
+    "poster": "/posters/captain-marvel.webp",
+    "prev": [
+      "cap-first-avenger",
+      "agent-carter"
+    ],
+    "next": [
+      "iron-man"
+    ],
+    "synopsis": "Carol Danvers descubre su pasado en la Tierra de 1995 mientras queda atrapada en la guerra galáctica entre los Kree y los Skrulls.",
+    "note": "Ambientada en los años 90, inspira el nombre de la Iniciativa Vengadores y presenta al joven Nick Fury.",
+    "mcuImpact": "Presenta a Carol Danvers, Monica Rambeau y a los Skrulls, pilares de Invasión Secreta y The Marvels.",
+    "keyCharacters": [
+      "Carol Danvers",
+      "Nick Fury",
+      "Talos",
+      "Maria Rambeau",
+      "Monica Rambeau"
+    ],
+    "mediaSource": {
+      "imdbQuery": "Captain Marvel 2019",
+      "imdbId": "tt4154664",
+      "wikiSlug": "Captain_Marvel_(film)"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
+    },
+    "ratings": {
+      "imdb": 6.8,
+      "rt": 79,
+      "metacritic": 64
+    },
+    "rentOn": {
+      "note": "Precios orientativos de alquiler y compra digital en España (HD/4K)",
+      "offers": [
+        {
+          "store": "Apple TV",
+          "color": "#111827",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://tv.apple.com/es/search?term=Capitana%20Marvel"
+        },
+        {
+          "store": "Prime Video",
+          "color": "#0078b8",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.primevideo.com/search?phrase=Capitana%20Marvel"
+        },
+        {
+          "store": "Google TV",
+          "color": "#0f766e",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://play.google.com/store/search?q=Capitana%20Marvel&c=movies"
+        },
+        {
+          "store": "Rakuten TV",
+          "color": "#b45309",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.rakuten.tv/es/search?q=Capitana%20Marvel"
+        }
+      ]
+    }
+  },
+  {
+    "id": "gotg-2",
+    "order": 21,
+    "title": "Guardianes de la Galaxia Vol. 2",
+    "original": "Guardians of the Galaxy Vol. 2",
+    "type": "movie",
+    "importance": "imprescindible",
+    "episodes": null,
+    "runtimeMin": 136,
+    "chronoYear": "Otoño 2014",
+    "releaseYear": 2017,
+    "phase": "Fase 3",
+    "saga": "Saga del Infinito",
+    "universe": "Tierra-616",
+    "branch": "cosmic",
+    "col": 9,
+    "row": 2,
+    "palette": [
+      "#7e22ce",
+      "#ea580c",
+      "#1e1b4b"
+    ],
+    "poster": "/posters/gotg-2.webp",
+    "prev": [
+      "gotg-1"
+    ],
+    "next": [
+      "avengers-infinity-war"
+    ],
+    "synopsis": "Mientras recorren el cosmos, los Guardianes descubren el verdadero linaje celestial del padre de Peter Quill, Ego.",
+    "note": "Aunque se estrenó en 2017, transcurre solo unos meses después de la primera entrega de los Guardianes.",
+    "mcuImpact": "Reconcilia a Gamora con Nebula e introduce a Mantis y el germen de Adam Warlock.",
+    "keyCharacters": [
+      "Peter Quill",
+      "Gamora",
+      "Yondu",
+      "Mantis",
+      "Nebula"
+    ],
+    "mediaSource": {
+      "imdbQuery": "Guardians of the Galaxy Vol 2 2017",
+      "imdbId": "tt3896198",
+      "wikiSlug": "Guardians_of_the_Galaxy_Vol._2"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
+    },
+    "ratings": {
+      "imdb": 7.6,
+      "rt": 85,
+      "metacritic": 67
+    },
+    "rentOn": {
+      "note": "Precios orientativos de alquiler y compra digital en España (HD/4K)",
+      "offers": [
+        {
+          "store": "Apple TV",
+          "color": "#111827",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://tv.apple.com/es/search?term=Guardianes%20de%20la%20Galaxia%20Vol.%202"
+        },
+        {
+          "store": "Prime Video",
+          "color": "#0078b8",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.primevideo.com/search?phrase=Guardianes%20de%20la%20Galaxia%20Vol.%202"
+        },
+        {
+          "store": "Google TV",
+          "color": "#0f766e",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://play.google.com/store/search?q=Guardianes%20de%20la%20Galaxia%20Vol.%202&c=movies"
+        },
+        {
+          "store": "Rakuten TV",
+          "color": "#b45309",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.rakuten.tv/es/search?q=Guardianes%20de%20la%20Galaxia%20Vol.%202"
+        }
+      ]
+    }
+  },
+  {
+    "id": "cap-civil-war",
+    "order": 24,
+    "title": "Capitán América: Civil War",
+    "original": "Captain America: Civil War",
+    "type": "movie",
+    "importance": "imprescindible",
+    "episodes": null,
+    "runtimeMin": 147,
+    "chronoYear": "Primavera 2016",
+    "releaseYear": 2016,
+    "phase": "Fase 3",
+    "saga": "Saga del Infinito",
+    "universe": "Tierra-616",
+    "branch": "sacred",
+    "col": 10,
+    "row": 0,
+    "palette": [
+      "#1e3a8a",
+      "#991b1b",
+      "#1e293b"
+    ],
+    "poster": "/posters/cap-civil-war.webp",
+    "prev": [
+      "avengers-age-of-ultron",
+      "ant-man"
+    ],
+    "next": [
+      "black-widow",
+      "black-panther",
+      "spider-man-homecoming",
+      "ant-man-and-the-wasp"
+    ],
+    "synopsis": "La presión política para supervisar a los Vengadores divide al equipo en dos bandos liderados por Steve Rogers y Tony Stark.",
+    "note": "La fractura del equipo en 2016 abre cuatro caminos paralelos antes del choque contra Thanos.",
+    "mcuImpact": "Presenta a Black Panther, Spider-Man y al Barón Zemo, dejando a los Vengadores separados para Infinity War.",
+    "keyCharacters": [
+      "Steve Rogers",
+      "Tony Stark",
+      "T'Challa",
+      "Peter Parker",
+      "Bucky Barnes"
+    ],
+    "mediaSource": {
+      "imdbQuery": "Captain America Civil War 2016",
+      "imdbId": "tt3498820",
+      "wikiSlug": "Captain_America:_Civil_War"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
+    },
+    "ratings": {
+      "imdb": 7.8,
+      "rt": 90,
+      "metacritic": 75
+    },
+    "rentOn": {
+      "note": "Precios orientativos de alquiler y compra digital en España (HD/4K)",
+      "offers": [
+        {
+          "store": "Apple TV",
+          "color": "#111827",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://tv.apple.com/es/search?term=Capit%C3%A1n%20Am%C3%A9rica%3A%20Civil%20War"
+        },
+        {
+          "store": "Prime Video",
+          "color": "#0078b8",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.primevideo.com/search?phrase=Capit%C3%A1n%20Am%C3%A9rica%3A%20Civil%20War"
+        },
+        {
+          "store": "Google TV",
+          "color": "#0f766e",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://play.google.com/store/search?q=Capit%C3%A1n%20Am%C3%A9rica%3A%20Civil%20War&c=movies"
+        },
+        {
+          "store": "Rakuten TV",
+          "color": "#b45309",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.rakuten.tv/es/search?q=Capit%C3%A1n%20Am%C3%A9rica%3A%20Civil%20War"
+        }
+      ]
+    }
+  },
+  {
+    "id": "black-panther",
+    "order": 27,
+    "title": "Black Panther",
+    "original": "Black Panther",
+    "type": "movie",
+    "importance": "imprescindible",
+    "episodes": null,
+    "runtimeMin": 134,
+    "chronoYear": "Verano 2016",
+    "releaseYear": 2018,
+    "phase": "Fase 3",
+    "saga": "Saga del Infinito",
+    "universe": "Tierra-616",
+    "branch": "sacred",
+    "col": 11,
+    "row": 0,
+    "palette": [
+      "#4c1d95",
+      "#1e1b4b",
+      "#090d16"
+    ],
+    "poster": "/posters/black-panther.webp",
+    "prev": [
+      "cap-civil-war"
+    ],
+    "next": [
+      "doctor-strange",
+      "avengers-infinity-war"
+    ],
+    "synopsis": "T'Challa regresa a la avanzada nación africana de Wakanda para asumir el trono, pero su liderazgo es desafiado por Erik Killmonger.",
+    "note": "Ocurre apenas una semana después de la muerte del rey T'Chaka durante los sucesos de Civil War.",
+    "mcuImpact": "Abre Wakanda al mundo y presenta a Shuri, Okoye y las Dora Milaje como fuerza clave del UCM.",
+    "keyCharacters": [
+      "T'Challa",
+      "Shuri",
+      "Erik Killmonger",
+      "Okoye",
+      "Nakia"
+    ],
+    "mediaSource": {
+      "imdbQuery": "Black Panther 2018",
+      "imdbId": "tt1825683",
+      "wikiSlug": "Black_Panther_(film)"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
+    },
+    "ratings": {
+      "imdb": 7.3,
+      "rt": 96,
+      "metacritic": 88
+    },
+    "rentOn": {
+      "note": "Precios orientativos de alquiler y compra digital en España (HD/4K)",
+      "offers": [
+        {
+          "store": "Apple TV",
+          "color": "#111827",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://tv.apple.com/es/search?term=Black%20Panther"
+        },
+        {
+          "store": "Prime Video",
+          "color": "#0078b8",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.primevideo.com/search?phrase=Black%20Panther"
+        },
+        {
+          "store": "Google TV",
+          "color": "#0f766e",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://play.google.com/store/search?q=Black%20Panther&c=movies"
+        },
+        {
+          "store": "Rakuten TV",
+          "color": "#b45309",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.rakuten.tv/es/search?q=Black%20Panther"
+        }
+      ]
+    }
+  },
+  {
+    "id": "spider-man-homecoming",
+    "order": 28,
+    "title": "Spider-Man: Homecoming",
+    "original": "Spider-Man: Homecoming",
+    "type": "movie",
+    "importance": "imprescindible",
+    "episodes": null,
+    "runtimeMin": 133,
+    "chronoYear": "Otoño 2016",
+    "releaseYear": 2017,
+    "phase": "Fase 3",
+    "saga": "Saga del Infinito",
+    "universe": "Tierra-616",
+    "branch": "sacred",
+    "col": 11,
+    "row": 1,
+    "palette": [
+      "#dc2626",
+      "#1d4ed8",
+      "#0f172a"
+    ],
+    "poster": "/posters/spider-man-homecoming.webp",
+    "prev": [
+      "cap-civil-war"
+    ],
+    "next": [
+      "avengers-infinity-war"
+    ],
+    "synopsis": "Entusiasmado tras su debut junto a los Vengadores, Peter Parker equilibra el instituto con su lucha contra el Buitre en Queens.",
+    "note": "Retoma la vida escolar de Peter Parker un par de meses después de la batalla del aeropuerto en Civil War.",
+    "mcuImpact": "Consolida la relación mentor-aprendiz entre Tony Stark y Peter Parker antes de Infinity War.",
+    "keyCharacters": [
+      "Peter Parker",
+      "Tony Stark",
+      "Adrian Toomes",
+      "Ned Leeds",
+      "MJ"
+    ],
+    "mediaSource": {
+      "imdbQuery": "Spider-Man Homecoming 2017",
+      "imdbId": "tt2250912",
+      "wikiSlug": "Spider-Man:_Homecoming"
+    },
+    "watchOn": {
+      "platform": "Disney+ / Prime / Sony",
+      "badge": "Sony · Varias",
+      "color": "#0ea5e9",
+      "availability": "mixed",
+      "note": "Rotación de derechos Sony Pictures: disponible en Disney+, Prime Video, Netflix o alquiler digital según país",
+      "searchUrl": "https://www.justwatch.com/es/buscar?q=Spider-Man%3A%20Homecoming"
+    },
+    "ratings": {
+      "imdb": 7.4,
+      "rt": 92,
+      "metacritic": 73
+    },
+    "rentOn": {
+      "note": "Precios orientativos de alquiler y compra digital en España (HD/4K)",
+      "offers": [
+        {
+          "store": "Apple TV",
+          "color": "#111827",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://tv.apple.com/es/search?term=Spider-Man%3A%20Homecoming"
+        },
+        {
+          "store": "Prime Video",
+          "color": "#0078b8",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.primevideo.com/search?phrase=Spider-Man%3A%20Homecoming"
+        },
+        {
+          "store": "Google TV",
+          "color": "#0f766e",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://play.google.com/store/search?q=Spider-Man%3A%20Homecoming&c=movies"
+        },
+        {
+          "store": "Rakuten TV",
+          "color": "#b45309",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.rakuten.tv/es/search?q=Spider-Man%3A%20Homecoming"
+        }
+      ]
+    }
+  },
+  {
+    "id": "doctor-strange",
+    "order": 29,
+    "title": "Doctor Strange",
+    "original": "Doctor Strange",
+    "type": "movie",
+    "importance": "imprescindible",
+    "episodes": null,
+    "runtimeMin": 115,
+    "chronoYear": "2016–2017",
+    "releaseYear": 2016,
+    "phase": "Fase 3",
+    "saga": "Saga del Infinito",
+    "universe": "Tierra-616",
+    "branch": "sacred",
+    "col": 12,
+    "row": -1,
+    "palette": [
+      "#0f766e",
+      "#b45309",
+      "#0f172a"
+    ],
+    "poster": "/posters/doctor-strange.webp",
+    "prev": [
+      "black-panther"
+    ],
+    "next": [
+      "thor-ragnarok",
+      "avengers-infinity-war"
+    ],
+    "synopsis": "Tras perder el uso de sus manos en un accidente, el neurocirujano Stephen Strange descubre las artes místicas en Kamar-Taj.",
+    "note": "El accidente y entrenamiento místico de Strange se extiende desde finales de 2016 hasta principios de 2017.",
+    "mcuImpact": "Introduce las artes místicas, el concepto de Multiverso y la Gema del Tiempo (el Ojo de Agamotto).",
+    "keyCharacters": [
+      "Stephen Strange",
+      "Wong",
+      "Ancestral",
+      "Karl Mordo",
+      "Dormammu"
+    ],
+    "mediaSource": {
+      "imdbQuery": "Doctor Strange 2016",
+      "imdbId": "tt1211837",
+      "wikiSlug": "Doctor_Strange_(2016_film)"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
+    },
+    "ratings": {
+      "imdb": 7.5,
+      "rt": 89,
+      "metacritic": 72
+    },
+    "rentOn": {
+      "note": "Precios orientativos de alquiler y compra digital en España (HD/4K)",
+      "offers": [
+        {
+          "store": "Apple TV",
+          "color": "#111827",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://tv.apple.com/es/search?term=Doctor%20Strange"
+        },
+        {
+          "store": "Prime Video",
+          "color": "#0078b8",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.primevideo.com/search?phrase=Doctor%20Strange"
+        },
+        {
+          "store": "Google TV",
+          "color": "#0f766e",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://play.google.com/store/search?q=Doctor%20Strange&c=movies"
+        },
+        {
+          "store": "Rakuten TV",
+          "color": "#b45309",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.rakuten.tv/es/search?q=Doctor%20Strange"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thor-ragnarok",
+    "order": 30,
+    "title": "Thor: Ragnarok",
+    "original": "Thor: Ragnarok",
+    "type": "movie",
+    "importance": "imprescindible",
+    "episodes": null,
+    "runtimeMin": 130,
+    "chronoYear": "Otoño 2017",
+    "releaseYear": 2017,
+    "phase": "Fase 3",
+    "saga": "Saga del Infinito",
+    "universe": "Tierra-616",
+    "branch": "sacred",
+    "col": 12,
+    "row": 1,
+    "palette": [
+      "#ea580c",
+      "#0284c7",
+      "#4c1d95"
+    ],
+    "poster": "/posters/thor-ragnarok.webp",
+    "prev": [
+      "doctor-strange"
+    ],
+    "next": [
+      "avengers-infinity-war"
+    ],
+    "synopsis": "Prisionero en Sakaar sin su martillo, Thor debe sobrevivir a un duelo contra Hulk y regresar a tiempo para frenar a Hela y el Ragnarok.",
+    "note": "Su escena poscréditos conecta en el acto con el inicio de Vengadores: Infinity War.",
+    "mcuImpact": "Destruye Asgard, presenta a Valquiria y reúne a Thor, Hulk y Loki frente a la nave de Thanos.",
+    "keyCharacters": [
+      "Thor",
+      "Hulk",
+      "Loki",
+      "Valquiria",
+      "Hela"
+    ],
+    "mediaSource": {
+      "imdbQuery": "Thor Ragnarok 2017",
+      "imdbId": "tt3501632",
+      "wikiSlug": "Thor:_Ragnarok"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
+    },
+    "ratings": {
+      "imdb": 7.9,
+      "rt": 93,
+      "metacritic": 74
+    },
+    "rentOn": {
+      "note": "Precios orientativos de alquiler y compra digital en España (HD/4K)",
+      "offers": [
+        {
+          "store": "Apple TV",
+          "color": "#111827",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://tv.apple.com/es/search?term=Thor%3A%20Ragnarok"
+        },
+        {
+          "store": "Prime Video",
+          "color": "#0078b8",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.primevideo.com/search?phrase=Thor%3A%20Ragnarok"
+        },
+        {
+          "store": "Google TV",
+          "color": "#0f766e",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://play.google.com/store/search?q=Thor%3A%20Ragnarok&c=movies"
+        },
+        {
+          "store": "Rakuten TV",
+          "color": "#b45309",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.rakuten.tv/es/search?q=Thor%3A%20Ragnarok"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ant-man-and-the-wasp",
+    "order": 31,
+    "title": "Ant-Man y la Avispa",
+    "original": "Ant-Man and the Wasp",
+    "type": "movie",
+    "importance": "imprescindible",
+    "episodes": null,
+    "runtimeMin": 118,
+    "chronoYear": "Primavera 2018",
+    "releaseYear": 2018,
+    "phase": "Fase 3",
+    "saga": "Saga del Infinito",
+    "universe": "Tierra-616",
+    "branch": "sacred",
+    "col": 13,
+    "row": -1,
+    "palette": [
+      "#991b1b",
+      "#eab308",
+      "#1e293b"
+    ],
+    "poster": "/posters/ant-man-and-the-wasp.webp",
+    "prev": [
+      "cap-civil-war"
+    ],
+    "next": [
+      "avengers-endgame"
+    ],
+    "synopsis": "Scott Lang y Hope van Dyne colaboran para rescatar a Janet van Dyne del Reino Cuántico mientras esquivan a la misteriosa Fantasma.",
+    "note": "Ocurre en paralelo al final de Infinity War y su poscréditos coincide con el instante exacto del chasquido.",
+    "mcuImpact": "Deja a Scott Lang atrapado en el Reino Cuántico, pieza clave para el plan de Endgame, y presenta a Fantasma.",
+    "keyCharacters": [
+      "Scott Lang",
+      "Hope van Dyne",
+      "Janet van Dyne",
+      "Hank Pym",
+      "Ava Starr"
+    ],
+    "mediaSource": {
+      "imdbQuery": "Ant-Man and the Wasp 2018",
+      "imdbId": "tt5095030",
+      "wikiSlug": "Ant-Man_and_the_Wasp"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
+    },
+    "ratings": {
+      "imdb": 7,
+      "rt": 87,
+      "metacritic": 70
+    },
+    "rentOn": {
+      "note": "Precios orientativos de alquiler y compra digital en España (HD/4K)",
+      "offers": [
+        {
+          "store": "Apple TV",
+          "color": "#111827",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://tv.apple.com/es/search?term=Ant-Man%20y%20la%20Avispa"
+        },
+        {
+          "store": "Prime Video",
+          "color": "#0078b8",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.primevideo.com/search?phrase=Ant-Man%20y%20la%20Avispa"
+        },
+        {
+          "store": "Google TV",
+          "color": "#0f766e",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://play.google.com/store/search?q=Ant-Man%20y%20la%20Avispa&c=movies"
+        },
+        {
+          "store": "Rakuten TV",
+          "color": "#b45309",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.rakuten.tv/es/search?q=Ant-Man%20y%20la%20Avispa"
+        }
+      ]
+    }
+  },
+  {
+    "id": "avengers-infinity-war",
+    "order": 33,
+    "title": "Vengadores: Infinity War",
+    "original": "Avengers: Infinity War",
+    "type": "movie",
+    "importance": "imprescindible",
+    "episodes": null,
+    "runtimeMin": 149,
+    "chronoYear": "Primavera 2018",
+    "releaseYear": 2018,
+    "phase": "Fase 3",
+    "saga": "Saga del Infinito",
+    "universe": "Tierra-616",
+    "branch": "sacred",
+    "col": 13,
+    "row": 0,
+    "palette": [
+      "#6b21a8",
+      "#ca8a04",
+      "#0f172a"
+    ],
+    "poster": "/posters/avengers-infinity-war.webp",
+    "prev": [
+      "gotg-2",
+      "black-widow",
+      "black-panther",
+      "spider-man-homecoming",
+      "doctor-strange",
+      "thor-ragnarok"
+    ],
+    "next": [
+      "avengers-endgame"
+    ],
+    "synopsis": "Los Vengadores y sus aliados galácticos arriesgan todo para impedir que Thanos reúna las seis Gemas del Infinito.",
+    "note": "Culmina diez años de tramas cruzadas con el chasquido que elimina a la mitad de la vida en el universo.",
+    "mcuImpact": "Desencadena el Lapso de cinco años que define las emociones y conflictos de la Saga del Multiverso.",
+    "keyCharacters": [
+      "Thanos",
+      "Iron Man",
+      "Thor",
+      "Doctor Strange",
+      "Spider-Man"
+    ],
+    "mediaSource": {
+      "imdbQuery": "Avengers Infinity War 2018",
+      "imdbId": "tt4154756",
+      "wikiSlug": "Avengers:_Infinity_War"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
+    },
+    "ratings": {
+      "imdb": 8.4,
+      "rt": 85,
+      "metacritic": 68
+    },
+    "rentOn": {
+      "note": "Precios orientativos de alquiler y compra digital en España (HD/4K)",
+      "offers": [
+        {
+          "store": "Apple TV",
+          "color": "#111827",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://tv.apple.com/es/search?term=Vengadores%3A%20Infinity%20War"
+        },
+        {
+          "store": "Prime Video",
+          "color": "#0078b8",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.primevideo.com/search?phrase=Vengadores%3A%20Infinity%20War"
+        },
+        {
+          "store": "Google TV",
+          "color": "#0f766e",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://play.google.com/store/search?q=Vengadores%3A%20Infinity%20War&c=movies"
+        },
+        {
+          "store": "Rakuten TV",
+          "color": "#b45309",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.rakuten.tv/es/search?q=Vengadores%3A%20Infinity%20War"
+        }
+      ]
+    }
+  },
+  {
+    "id": "avengers-endgame",
+    "order": 34,
+    "title": "Vengadores: Endgame",
+    "original": "Avengers: Endgame",
+    "type": "movie",
+    "importance": "imprescindible",
+    "episodes": null,
+    "runtimeMin": 181,
+    "chronoYear": "2018 / Otoño 2023",
+    "releaseYear": 2019,
+    "phase": "Fase 3",
+    "saga": "Saga del Infinito",
+    "universe": "Tierra-616",
+    "branch": "sacred",
+    "col": 14,
+    "row": 0,
+    "palette": [
+      "#4c1d95",
+      "#991b1b",
+      "#090d16"
+    ],
+    "poster": "/posters/avengers-endgame.webp",
+    "prev": [
+      "ant-man-and-the-wasp",
+      "avengers-infinity-war"
+    ],
+    "next": [
+      "loki-s1",
+      "wandavision",
+      "falcon-winter-soldier"
+    ],
+    "synopsis": "Los héroes supervivientes ejecutan un arriesgado viaje a través del Reino Cuántico para recuperar las Gemas y revertir el chasquido.",
+    "note": "Tras un salto de cinco años hasta 2023, cierra la Saga del Infinito y abre el Multiverso con el Atraco en el Tiempo.",
+    "mcuImpact": "La fuga de Loki en 2012, el duelo de Wanda y el legado del escudo a Sam Wilson disparan toda la Fase 4.",
+    "keyCharacters": [
+      "Iron Man",
+      "Capitán América",
+      "Thor",
+      "Viuda Negra",
+      "Thanos"
+    ],
+    "mediaSource": {
+      "imdbQuery": "Avengers Endgame 2019",
+      "imdbId": "tt4154796",
+      "wikiSlug": "Avengers:_Endgame"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
+    },
+    "ratings": {
+      "imdb": 8.4,
+      "rt": 94,
+      "metacritic": 78
+    },
+    "rentOn": {
+      "note": "Precios orientativos de alquiler y compra digital en España (HD/4K)",
+      "offers": [
+        {
+          "store": "Apple TV",
+          "color": "#111827",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://tv.apple.com/es/search?term=Vengadores%3A%20Endgame"
+        },
+        {
+          "store": "Prime Video",
+          "color": "#0078b8",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.primevideo.com/search?phrase=Vengadores%3A%20Endgame"
+        },
+        {
+          "store": "Google TV",
+          "color": "#0f766e",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://play.google.com/store/search?q=Vengadores%3A%20Endgame&c=movies"
+        },
+        {
+          "store": "Rakuten TV",
+          "color": "#b45309",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.rakuten.tv/es/search?q=Vengadores%3A%20Endgame"
+        }
+      ]
+    }
+  },
+  {
+    "id": "spider-man-far-from-home",
+    "order": 40,
+    "title": "Spider-Man: Lejos de casa",
+    "original": "Spider-Man: Far From Home",
+    "type": "movie",
+    "importance": "imprescindible",
+    "episodes": null,
+    "runtimeMin": 129,
+    "chronoYear": "Verano 2024",
+    "releaseYear": 2019,
+    "phase": "Fase 3",
+    "saga": "Saga del Infinito",
+    "universe": "Tierra-616",
+    "branch": "sacred",
+    "col": 16,
+    "row": 1,
+    "palette": [
+      "#dc2626",
+      "#0284c7",
+      "#0f172a"
+    ],
+    "poster": "/posters/spider-man-far-from-home.webp",
+    "prev": [
+      "falcon-winter-soldier"
+    ],
+    "next": [
+      "spider-man-no-way-home"
+    ],
+    "synopsis": "Durante unas vacaciones escolares por Europa, Peter Parker es reclutado para combatir a los Elementales junto al enigmático Mysterio.",
+    "note": "Ocho meses después de Endgame, durante el verano de 2024, Mysterio revela públicamente la identidad de Peter.",
+    "mcuImpact": "Su final conecta minuto a minuto con Spider-Man: No Way Home y muestra a Nick Fury fuera de la Tierra.",
+    "keyCharacters": [
+      "Peter Parker",
+      "Mysterio",
+      "MJ",
+      "Nick Fury",
+      "Happy Hogan"
+    ],
+    "mediaSource": {
+      "imdbQuery": "Spider-Man Far From Home 2019",
+      "imdbId": "tt6320628",
+      "wikiSlug": "Spider-Man:_Far_From_Home"
+    },
+    "watchOn": {
+      "platform": "Disney+ / Prime / Sony",
+      "badge": "Sony · Varias",
+      "color": "#0ea5e9",
+      "availability": "mixed",
+      "note": "Rotación de derechos Sony Pictures: disponible en Disney+, Prime Video, Netflix o alquiler digital según país",
+      "searchUrl": "https://www.justwatch.com/es/buscar?q=Spider-Man%3A%20Lejos%20de%20casa"
+    },
+    "ratings": {
+      "imdb": 7.4,
+      "rt": 91,
+      "metacritic": 69
+    },
+    "rentOn": {
+      "note": "Precios orientativos de alquiler y compra digital en España (HD/4K)",
+      "offers": [
+        {
+          "store": "Apple TV",
+          "color": "#111827",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://tv.apple.com/es/search?term=Spider-Man%3A%20Lejos%20de%20casa"
+        },
+        {
+          "store": "Prime Video",
+          "color": "#0078b8",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.primevideo.com/search?phrase=Spider-Man%3A%20Lejos%20de%20casa"
+        },
+        {
+          "store": "Google TV",
+          "color": "#0f766e",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://play.google.com/store/search?q=Spider-Man%3A%20Lejos%20de%20casa&c=movies"
+        },
+        {
+          "store": "Rakuten TV",
+          "color": "#b45309",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.rakuten.tv/es/search?q=Spider-Man%3A%20Lejos%20de%20casa"
+        }
+      ]
+    }
+  }
+]

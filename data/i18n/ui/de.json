@@ -1,0 +1,374 @@
+{
+  "meta": {
+    "pageTitle": "WatchOrder · Zeitstrahl-Guide",
+    "splashSubtitle": "Interaktiver Zeitstrahl-Guide",
+    "loading": "WatchOrder wird geladen",
+    "errorTitle": "Ladefehler",
+    "pageDescription": "Finde heraus, welche Filme und Serien du in chronologischer oder Veröffentlichungsreihenfolge vor Avengers: Doomsday und Secret Wars sehen solltest. Interaktiver Baum, Wertungen und Freunde."
+  },
+  "tabs": {
+    "tree": "Baum",
+    "catalog": "Katalog",
+    "progress": "Profil",
+    "settings": "Optionen",
+    "search": "Suche"
+  },
+  "topbar": {
+    "essential": "Wichtigste",
+    "filters": "Filter",
+    "searchAria": "Suchen",
+    "profileAria": "Profil und Optionen",
+    "filtersAria": "Filter öffnen",
+    "topNavAria": "Schwebende Navigation",
+    "mainNavAria": "Hauptnavigation"
+  },
+  "langBanner": {
+    "detectedTitle": "Systemsprache: {lang}",
+    "keepBtn": "Behalten",
+    "switchBtn": "Ändern",
+    "dismissAria": "Sprachhinweis schließen"
+  },
+  "tree": {
+    "swapToLinear": "Als Linie anzeigen",
+    "swapToTree": "Als Baum anzeigen",
+    "swapAria": "Ansicht wechseln",
+    "lanes": {
+      "e828": "Erde-828 · Fantastic Four (1964)",
+      "mystic": "Mystik, Magie, Ant-Man & SHIELD",
+      "sacred": "Heiliger Zeitstrahl · Avengers",
+      "street": "Straße · Spider-Man & Daredevil",
+      "cosmic": "Kosmos · Guardians & The Marvels",
+      "e10005": "Erde-10005 & TVA · X-Men, Loki & Deadpool",
+      "xmen": "Mutanten · Zukunft & Konvergenz"
+    },
+    "milestones": {
+      "start": "Start des Zeitstrahls",
+      "expansion": "MCU-Erweiterung",
+      "multiverse": "Endgame & Multiversum",
+      "doomsday": "Weg zu Doomsday"
+    }
+  },
+  "catalog": {
+    "nextUp": "Als Nächstes",
+    "markWatched": "Gesehen",
+    "watched": "Gesehen",
+    "fullDetails": "Details",
+    "locateInTree": "Im Baum",
+    "visualGuide": "Übersicht",
+    "entriesCount": "{count} Titel",
+    "sortChrono": "Chrono (1 → {total})",
+    "sortRelease": "Release",
+    "noMatches": "Keine Titel passen zu den Filtern.",
+    "seenOf": "{done} / {total} gesehen",
+    "markPhase": "Phase abhaken",
+    "unmarkPhase": "Phase aufheben",
+    "releaseOrderHeading": "Erscheinungsdatum"
+  },
+  "filters": {
+    "title": "Filter",
+    "showing": "{match} von {total} Titeln",
+    "closeAria": "Filter schließen",
+    "route": "Route",
+    "onlyEssential": "Nur Wichtigste",
+    "allMcu": "Alle Titel",
+    "format": "Format",
+    "all": "Alle",
+    "movies": "Filme",
+    "seriesSpecials": "Serien & Specials",
+    "status": "Status",
+    "allFem": "Alle",
+    "pending": "Offen",
+    "watched": "Gesehen",
+    "platform": "Plattform",
+    "disneyPlus": "Disney+",
+    "sonyMixed": "Sony / Mix",
+    "cinema2026": "Im Kino",
+    "allSagas": "Alle Sagas",
+    "allPhases": "Alle Phasen",
+    "reset": "Zurücksetzen",
+    "showCount": "{count} Titel zeigen"
+  },
+  "phases": {
+    "Fase 1": "Phase 1",
+    "Fase 2": "Phase 2",
+    "Fase 3": "Phase 3",
+    "Fase 4": "Phase 4",
+    "Fase 5": "Phase 5",
+    "Fase 6": "Phase 6",
+    "Línea X-Men (Tierra-10005)": "X-Men-Linie (Erde-10005)"
+  },
+  "sagas": {
+    "Saga del Infinito": "Infinity-Saga",
+    "Saga del Multiverso": "Multiversum-Saga",
+    "Multiverso Mutante (Tierra-10005)": "Mutanten-Multiversum (Erde-10005)"
+  },
+  "types": {
+    "movie": "Film",
+    "series": "Serie",
+    "special": "Special"
+  },
+  "importance": {
+    "imprescindible": "Wichtig",
+    "recomendada": "Empfohlen",
+    "opcional": "Optional"
+  },
+  "search": {
+    "ariaLabel": "In WatchOrder suchen",
+    "placeholder": "Film, Serie, Held oder Jahr...",
+    "clear": "Leeren",
+    "close": "Schließen",
+    "noResults": "Keine Treffer für „{query}“"
+  },
+  "drawer": {
+    "ofTotal": "#{num} von {total}",
+    "closeAria": "Details schließen",
+    "episodesShort": "{count} Ep.",
+    "markWatched": "Als gesehen markieren",
+    "watchedCheck": "Gesehen ✓",
+    "showInTree": "Im Baum zeigen",
+    "globalAverage": "Gesamtschnitt",
+    "yourRating": "Deine Wertung",
+    "unrated": "Ohne Wertung",
+    "favoriteAdd": "Zu Favoriten",
+    "favoriteRemove": "Aus Favoriten",
+    "notePlaceholder": "Deine Kritik, Lieblingsszene oder Theorie...",
+    "whereToWatch": "Wo streamen?",
+    "open": "Öffnen",
+    "rentOrBuy": "Leihen oder kaufen",
+    "rentShort": "Leih.",
+    "buyShort": "Kauf",
+    "episodes": "Episoden",
+    "markAll": "Alle",
+    "unmarkAll": "Keine",
+    "loadingEpisodes": "Episoden werden geladen...",
+    "season": "Staffel {num}",
+    "whyHere": "Warum hier?",
+    "mcuImpact": "Multiversum-Effekt",
+    "spoilers": "Spoiler",
+    "synopsis": "Inhalt",
+    "keyCharacters": "Wichtige Figuren",
+    "precededBy": "Davor",
+    "connectsTo": "Verbindet mit",
+    "rateEpisodeAria": "Episode bewerten",
+    "starsAria": "{val} Sterne",
+    "upcomingRatings": "Demnächst im Kino · Bewertungen nach dem Start verfügbar",
+    "chronoYearLabel": "Jahr",
+    "releaseYearLabel": "Startjahr"
+  },
+  "chart": {
+    "heading": "Episoden-Bewertungen",
+    "yourRatings": "Deine Noten",
+    "publicRatings": "Publikum",
+    "yAxis": "NOTE",
+    "xAxis": "PRO EPISODE",
+    "avgPrefix": "Ø",
+    "noScore": "Ohne Note",
+    "emptyUser": "Bewerte eine Episode oben für diese Staffel",
+    "emptyPublic": "Noch keine öffentlichen Wertungen",
+    "seasonOf": "Staffel {cur} von {total}",
+    "prevSeason": "Vorherige Staffel",
+    "nextSeason": "Nächste Staffel"
+  },
+  "profile": {
+    "back": "Zurück",
+    "settingsAria": "Profiloptionen",
+    "removeFriendAria": "{name} entfernen",
+    "level": "Stufe {level}",
+    "yourCode": "Dein Code: {tag}",
+    "copied": "Kopiert!",
+    "copyLink": "Link kopieren",
+    "linkCopied": "Link kopiert!",
+    "copyCode": "Code kopieren",
+    "codeCopied": "Code kopiert!",
+    "series": "Serien",
+    "movies": "Filme",
+    "totalTime": "Gesamtzeit",
+    "friends": "Freunde",
+    "favorites": "Favoriten",
+    "rated": "Bewertet",
+    "inCommon": "Gemeinsam",
+    "missingForYou": "Offen",
+    "totalWatched": "Gesehen",
+    "filterAll": "Alle ({count})",
+    "filterCommon": "Gemeinsam ({count})",
+    "filterMissing": "Offen ({count})",
+    "shelfFavorites": "Favoriten",
+    "shelfMyMovies": "Gesehene Filme",
+    "shelfFriendMovies": "Filme von {name}",
+    "shelfMySeries": "Meine Serien & Specials",
+    "shelfFriendSeries": "Serien von {name}",
+    "seeAll": "Alle ({count})",
+    "seeLess": "Weniger",
+    "emptySelf": "Markiere Filme oder Serien als gesehen für dein Regal.",
+    "emptyFriend": "Keine Titel in diesem Filter.",
+    "ranks": [
+      "S.H.I.E.L.D.-Rekrut",
+      "Avenger-Agent",
+      "Multiversum-Wächter",
+      "Oberster Zauberer",
+      "Gott der Geschichten"
+    ]
+  },
+  "progress": {
+    "friendsTitle": "Freunde ({count})",
+    "friendsDesc": "Füge Freunde per Code oder Link hinzu und tippe auf ihre Karte für ihr volles Profil.",
+    "friendPlaceholder": "Code oder Link einfügen...",
+    "addFriend": "Hinzufügen",
+    "friendInvalidShort": "Kurzcode nicht gefunden. Prüfe ihn (z. B. LOKI-4829) oder nutze den Direktlink.",
+    "friendInvalid": "Ungültiger Code. Nutze Link oder Code (z. B. LOKI-4829, WO1: oder UCM2:).",
+    "friendAdded": "{name} hinzugefügt! Tippe auf die Karte für das Profil.",
+    "noFriends": "Noch keine Freunde. Teile oben deinen Link.",
+    "viewProfile": "Profil",
+    "seenShort": "{done} / {total} gesehen ({pct}%)",
+    "inCommonShort": "{count} gemeinsam",
+    "total": "Gesamt",
+    "moviesSeriesSpecials": "Filme, Serien & Specials",
+    "movies": "Filme",
+    "seriesAndSpecials": "Serien & Specials",
+    "watchedTimeSuffix": "gesehen",
+    "essentialRoute": "Pflicht-Route",
+    "roadToDoomsday": "Direkt zu Doomsday",
+    "progressByPhase": "Fortschritt nach Phase",
+    "marathonTime": "Marathon-Gesamtzeit",
+    "timeWatched": "Gesehen",
+    "timeRemaining": "Verbleibend",
+    "achievements": "Erfolge",
+    "badges": {
+      "iniciativa": {
+        "title": "Avengers-Initiative",
+        "desc": "Erste 5 Titel abgeschlossen"
+      },
+      "fase-1": {
+        "title": "Original-Avenger",
+        "desc": "Phase 1 komplett"
+      },
+      "gemas": {
+        "title": "Infinity-Wächter",
+        "desc": "Infinity-Saga komplett"
+      },
+      "series-fan": {
+        "title": "Serien-Fan",
+        "desc": "Mindestens 8 Serien oder Specials"
+      },
+      "avt": {
+        "title": "TVA-Agent",
+        "desc": "Loki S1 & S2 komplett"
+      },
+      "doomsday": {
+        "title": "Bereit für Doomsday",
+        "desc": "Pflicht-Route komplett"
+      }
+    },
+    "exportJson": "JSON export.",
+    "importJson": "JSON import.",
+    "reset": "Reset",
+    "resetConfirm": "Gesamten Fortschritt in diesem Browser löschen?"
+  },
+  "settings": {
+    "title": "Optionen",
+    "subtitle": "Profil, Sprache, Design und Backup anpassen",
+    "yourProfile": "Dein Profil auf diesem Gerät",
+    "namePlaceholder": "Dein Name",
+    "handlePlaceholder": "@name",
+    "codePlaceholder": "LOKI-4829",
+    "regenCodeTitle": "Neuen merkbaren Code erzeugen",
+    "saveProfile": "Speichern",
+    "saved": "Gespeichert",
+    "chooseHero": "Held & Anzug wählen ({count} Optionen)",
+    "allGroup": "Alle",
+    "languageSection": "Sprache",
+    "languageDesc": "Deine Gerätesprache wird automatisch erkannt und ist jederzeit änderbar.",
+    "systemDetected": "Erkannt",
+    "appearance": "Darstellung",
+    "themes": {
+      "galaxy": {
+        "label": "8K-Galaxie",
+        "desc": "Lebendiger Nebel mit Cinemagraph-Bewegung und Sternen"
+      },
+      "light": {
+        "label": "Hell",
+        "desc": "Klares Editorial-Design"
+      },
+      "dark": {
+        "label": "Dunkel",
+        "desc": "Schlichtes Nacht-Design"
+      }
+    },
+    "dataBackup": "Daten & Backup",
+    "disclaimer": "Inoffizieller Fan-Guide. Alle Daten werden lokal auf deinem Gerät gespeichert.",
+    "suggestionsTitle": "Vorschlagsbox",
+    "suggestionsDesc": "Fehlt dir eine Funktion, Sprache oder Korrektur? Schreib mir direkt per E-Mail.",
+    "suggestionsGmailBtn": "Per Gmail senden",
+    "suggestionsMailBtn": "Andere Mail-App"
+  },
+  "ads": {
+    "badge": "Anzeige",
+    "catalogBreakTitle": "Dezenter Werbeplatz",
+    "catalogBreakSub": "Adaptives Banner zwischen Sagas (ohne Pop-ups)",
+    "progressFooterTitle": "Ruhiger Werbeplatz",
+    "progressFooterSub": "Festes Banner unten im Profil",
+    "drawerFooterTitle": "Sponsor",
+    "drawerFooterSub": "Dezenter Platz am Ende der Karte"
+  },
+  "auth": {
+    "title": "Cloud-Konto",
+    "descGuest": "Speichere gesehene Filme, Wertungen, Freunde und Optionen auf allen Geräten.",
+    "descSignedIn": "Fortschritt und Einstellungen werden automatisch synchronisiert.",
+    "tabLogin": "Anmelden",
+    "tabRegister": "Registrieren",
+    "usernamePlaceholder": "Benutzername (3–24)",
+    "passwordPlaceholder": "Passwort (mind. 6)",
+    "loginBtn": "Anmelden",
+    "registerBtn": "Erstellen",
+    "logoutBtn": "Abmelden",
+    "syncedBadge": "Synchronisiert · @{user}",
+    "errorTaken": "Dieser Benutzername ist vergeben.",
+    "errorInvalid": "Benutzername oder Passwort falsch.",
+    "errorShortPass": "Passwort muss mind. 6 Zeichen haben.",
+    "errorUsername": "Ungültiger Name (3–24 Zeichen).",
+    "errorNetwork": "Verbindungsfehler. Bitte erneut versuchen.",
+    "successLogin": "Angemeldet! Fortschritt geladen.",
+    "successRegister": "Konto erstellt und synchronisiert!"
+  },
+  "universes": {
+    "Tierra-616": "Erde-616",
+    "AVT / Multiverso": "TVA / Multiversum",
+    "Tierra-10005": "Erde-10005",
+    "Tierra-828": "Erde-828",
+    "Convergencia Multiversal": "Multiversums-Konvergenz"
+  },
+  "watchNotes": {
+    "Disponible en streaming en el catálogo de Marvel en Disney+": "Im Stream auf Disney+ verfügbar",
+    "Serie original disponible al completo en suscripción Disney+": "Komplette Originalserie auf Disney+",
+    "Rotación de derechos Sony Pictures: disponible en Disney+, Prime Video, Netflix o alquiler digital según país": "Sony-Rechte: Disney+, Prime Video, Netflix oder Leihe je nach Land",
+    "Estreno en cines en 2026 (Sony Pictures) y posterior llegada a plataformas digitales": "Kino 2026, danach digital verfügbar",
+    "Gran estreno mundial en cines en diciembre de 2026 y después en exclusiva en Disney+": "Weltweit im Kino (Dez. 2026), danach exklusiv auf Disney+",
+    "Disponible en streaming dentro de la colección X-Men en Disney+": "In der X-Men-Sammlung auf Disney+ verfügbar",
+    "Ya estrenada en cines (diciembre 2026) y próximamente en exclusiva en Disney+": "Jetzt im Kino (Dezember 2026) und bald exklusiv bei Disney+"
+  },
+  "rentNotes": {
+    "Precios orientativos de alquiler y compra digital en España (HD/4K)": "Richtpreise für Leihe/Kauf digital (HD/4K)",
+    "Temporadas disponibles para compra digital además de suscripción en Disney+": "Staffeln digital kaufbar und auf Disney+",
+    "Exclusiva de suscripción Disney+ (sin alquiler individual en España)": "Exklusiv im Disney+-Abo",
+    "Alquiler digital disponible tras su estreno en cines": "Digitale Leihe nach dem Kinostart",
+    "Alquiler digital disponible tras su paso por cines": "Digitaler Verleih nach dem Kinostart verfügbar"
+  },
+  "chronoTerms": {
+    "Primavera": "Frühling",
+    "Verano": "Sommer",
+    "Otoño": "Herbst",
+    "Invierno": "Winter",
+    "Diciembre": "Dez.",
+    "Noviembre": "Nov.",
+    "Mayo": "Mai",
+    "Fuera del Tiempo": "Außerhalb der Zeit",
+    "Multiverso (Infinito)": "Multiversum (Unendlich)",
+    "Antigüedad": "Antike",
+    "Futuro": "Zukunft",
+    "Convergencia": "Konvergenz",
+    "Tierra-10005": "Erde-10005",
+    "Tierra-828": "Erde-828",
+    "AVT": "TVA",
+    "a.C.": "v. Chr."
+  }
+}

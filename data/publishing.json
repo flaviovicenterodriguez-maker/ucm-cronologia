@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-24",
+  "appName": "WatchOrder",
+  "androidPackage": "com.flavio.watchorder",
+  "playConsole": {
+    "developerAccountId": "4775221042914082252",
+    "identityStatus": "pending_google_review",
+    "nextStepAfterApproval": "Verify phone number, create app WatchOrder, run 12-tester 14-day closed test with TEST_MODE true"
+  },
+  "admob": {
+    "publisherId": "pub-8172912544202092",
+    "appId": "ca-app-pub-8172912544202092~9152248357",
+    "bannerUnitId": "ca-app-pub-8172912544202092/9518070703",
+    "testMode": true,
+    "umpGdprWired": true
+  },
+  "adsense": {
+    "publisherId": "pub-8172912544202092",
+    "clientId": "ca-pub-8172912544202092",
+    "accountStatus": "inactive_needs_reactivation",
+    "webAutoAdsWired": true,
+    "note": "Requires clicking Reactivar cuenta in AdSense and adding a top-level custom domain (e.g. watchorder.app) for web approval"
+  },
+  "webMonetization": {
+    "activeProvider": "adsterra",
+    "website": "app.watchorder.workers.dev",
+    "websiteId": "6310336",
+    "category": "Movies",
+    "formats": ["banner_320x50_mobile", "banner_728x90_desktop"],
+    "units": {
+      "mobile320x50": { "id": "33071242", "status": "active", "key": "a6bfd2cc28e1efb355f399edebcb89d8" },
+      "desktop728x90": { "id": "33071243", "status": "active", "key": "2b9ddde61816f96ceea9040677d6a90c" }
+    },
+    "popupsAllowed": false,
+    "adultAdsAllowed": false,
+    "adsterraStatus": "active",
+    "upgradePath": "Switch provider to adsense in src/core/adsConfig.js once custom domain is added"
+  },
+  "cloudflare": {
+    "subdomain": "watchorder",
+    "workerScript": "app",
+    "stagingWorkerScript": "staging",
+    "liveUrl": "https://app.watchorder.workers.dev/",
+    "stagingUrl": "https://staging.watchorder.workers.dev/",
+    "friendsApiUrl": "https://app.watchorder.workers.dev/api/friends",
+    "authApiUrl": "https://app.watchorder.workers.dev/api/auth",
+    "kvNamespaceTitle": "watchorder-friends",
+    "kvNamespaceId": "b1d0f36e2f60462d92d9a021e0dd4624"
+  },
+  "urls": {
+    "currentWebUrl": "https://app.watchorder.workers.dev/",
+    "stagingWebUrl": "https://staging.watchorder.workers.dev/",
+    "upstreamWebUrl": "https://flaviovicenterodriguez-maker.github.io/ucm-cronologia/",
+    "rootDomainUrl": "https://flaviovicenterodriguez-maker.github.io/",
+    "privacyPolicy": "https://app.watchorder.workers.dev/privacy-policy.html",
+    "sitemap": "https://app.watchorder.workers.dev/sitemap.xml",
+    "robotsTxt": "https://app.watchorder.workers.dev/robots.txt",
+    "ogCover": "https://app.watchorder.workers.dev/og-cover.jpg",
+    "appAdsTxt": "https://app.watchorder.workers.dev/app-ads.txt",
+    "adsTxt": "https://app.watchorder.workers.dev/ads.txt"
+  },
+  "i18n": {
+    "locales": ["es", "en", "pt", "fr", "de", "it", "ja"],
+    "defaultLocale": "es",
+    "fallbackGlobalLocale": "en",
+    "autoDetect": true,
+    "auditReportPath": "/data/i18n/audit-report.json"
+  },
+  "assets": {
+    "allInAppRasterWebP": true,
+    "postersWebp": 68,
+    "avatarsWebp": 42,
+    "portraitsWebp": 101,
+    "episodeStillsWebp": 200,
+    "galaxyVariants": ["galaxy-4k.webp", "galaxy-mobile.webp"],
+    "ogCover": "og-cover.jpg",
+    "splashWebp": "icon-splash.webp"
+  }
+}

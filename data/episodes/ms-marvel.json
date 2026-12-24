@@ -1,0 +1,56 @@
+[
+  {
+    "id": "ms-marvel-s1e1",
+    "season": 1,
+    "number": 1,
+    "name": "Generation Why",
+    "runtime": 47,
+    "stillUrl": "episodes/ms-marvel/ms-marvel-s1e1.webp",
+    "avgRating": 7.1
+  },
+  {
+    "id": "ms-marvel-s1e2",
+    "season": 1,
+    "number": 2,
+    "name": "Crushed",
+    "runtime": 49,
+    "stillUrl": "episodes/ms-marvel/ms-marvel-s1e2.webp",
+    "avgRating": 7.4
+  },
+  {
+    "id": "ms-marvel-s1e3",
+    "season": 1,
+    "number": 3,
+    "name": "Destined",
+    "runtime": 45,
+    "stillUrl": "episodes/ms-marvel/ms-marvel-s1e3.webp",
+    "avgRating": 7.3
+  },
+  {
+    "id": "ms-marvel-s1e4",
+    "season": 1,
+    "number": 4,
+    "name": "Seeing Red",
+    "runtime": 45,
+    "stillUrl": "episodes/ms-marvel/ms-marvel-s1e4.webp",
+    "avgRating": 7.3
+  },
+  {
+    "id": "ms-marvel-s1e5",
+    "season": 1,
+    "number": 5,
+    "name": "Time and Again",
+    "runtime": 40,
+    "stillUrl": "episodes/ms-marvel/ms-marvel-s1e5.webp",
+    "avgRating": 7.3
+  },
+  {
+    "id": "ms-marvel-s1e6",
+    "season": 1,
+    "number": 6,
+    "name": "No Normal",
+    "runtime": 49,
+    "stillUrl": "episodes/ms-marvel/ms-marvel-s1e6.webp",
+    "avgRating": 7.4
+  }
+]

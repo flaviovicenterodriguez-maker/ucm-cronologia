@@ -1,0 +1,83 @@
+[
+  {
+    "id": "agatha-all-along-s1e1",
+    "season": 1,
+    "number": 1,
+    "name": "Seekest Thou the Road",
+    "runtime": 40,
+    "stillUrl": "episodes/agatha-all-along/agatha-all-along-s1e1.webp",
+    "avgRating": 7.4
+  },
+  {
+    "id": "agatha-all-along-s1e2",
+    "season": 1,
+    "number": 2,
+    "name": "Circle Sewn with Fate Unlock Thy Hidden Gate",
+    "runtime": 42,
+    "stillUrl": "episodes/agatha-all-along/agatha-all-along-s1e2.webp",
+    "avgRating": 7.3
+  },
+  {
+    "id": "agatha-all-along-s1e3",
+    "season": 1,
+    "number": 3,
+    "name": "Through Many Miles of Tricks and Trials",
+    "runtime": 36,
+    "stillUrl": "episodes/agatha-all-along/agatha-all-along-s1e3.webp",
+    "avgRating": 7.2
+  },
+  {
+    "id": "agatha-all-along-s1e4",
+    "season": 1,
+    "number": 4,
+    "name": "If I Can't Reach You Let My Song Teach You",
+    "runtime": 41,
+    "stillUrl": "episodes/agatha-all-along/agatha-all-along-s1e4.webp",
+    "avgRating": 7.4
+  },
+  {
+    "id": "agatha-all-along-s1e5",
+    "season": 1,
+    "number": 5,
+    "name": "Darkest Hour, Wake Thy Power",
+    "runtime": 30,
+    "stillUrl": "episodes/agatha-all-along/agatha-all-along-s1e5.webp",
+    "avgRating": 7.5
+  },
+  {
+    "id": "agatha-all-along-s1e6",
+    "season": 1,
+    "number": 6,
+    "name": "Familiar by Thy Side",
+    "runtime": 47,
+    "stillUrl": "episodes/agatha-all-along/agatha-all-along-s1e6.webp",
+    "avgRating": 7.4
+  },
+  {
+    "id": "agatha-all-along-s1e7",
+    "season": 1,
+    "number": 7,
+    "name": "Death's Hand in Mine",
+    "runtime": 35,
+    "stillUrl": "episodes/agatha-all-along/agatha-all-along-s1e7.webp",
+    "avgRating": 8
+  },
+  {
+    "id": "agatha-all-along-s1e8",
+    "season": 1,
+    "number": 8,
+    "name": "Follow Me My Friend To Glory at the End",
+    "runtime": 46,
+    "stillUrl": "episodes/agatha-all-along/agatha-all-along-s1e8.webp",
+    "avgRating": 8.2
+  },
+  {
+    "id": "agatha-all-along-s1e9",
+    "season": 1,
+    "number": 9,
+    "name": "Maiden Mother Crone",
+    "runtime": 42,
+    "stillUrl": "episodes/agatha-all-along/agatha-all-along-s1e9.webp",
+    "avgRating": 8.1
+  }
+]

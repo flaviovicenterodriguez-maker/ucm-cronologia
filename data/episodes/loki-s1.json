@@ -1,0 +1,56 @@
+[
+  {
+    "id": "loki-s1-s1e1",
+    "season": 1,
+    "number": 1,
+    "name": "Glorious Purpose",
+    "runtime": 50,
+    "stillUrl": "episodes/loki-s1/loki-s1-s1e1.webp",
+    "avgRating": 8
+  },
+  {
+    "id": "loki-s1-s1e2",
+    "season": 1,
+    "number": 2,
+    "name": "The Variant",
+    "runtime": 53,
+    "stillUrl": "episodes/loki-s1/loki-s1-s1e2.webp",
+    "avgRating": 8.1
+  },
+  {
+    "id": "loki-s1-s1e3",
+    "season": 1,
+    "number": 3,
+    "name": "Lamentis",
+    "runtime": 41,
+    "stillUrl": "episodes/loki-s1/loki-s1-s1e3.webp",
+    "avgRating": 7.8
+  },
+  {
+    "id": "loki-s1-s1e4",
+    "season": 1,
+    "number": 4,
+    "name": "The Nexus Event",
+    "runtime": 48,
+    "stillUrl": "episodes/loki-s1/loki-s1-s1e4.webp",
+    "avgRating": 8.4
+  },
+  {
+    "id": "loki-s1-s1e5",
+    "season": 1,
+    "number": 5,
+    "name": "Journey Into Mystery",
+    "runtime": 48,
+    "stillUrl": "episodes/loki-s1/loki-s1-s1e5.webp",
+    "avgRating": 8.4
+  },
+  {
+    "id": "loki-s1-s1e6",
+    "season": 1,
+    "number": 6,
+    "name": "For All Time. Always.",
+    "runtime": 45,
+    "stillUrl": "episodes/loki-s1/loki-s1-s1e6.webp",
+    "avgRating": 8.1
+  }
+]

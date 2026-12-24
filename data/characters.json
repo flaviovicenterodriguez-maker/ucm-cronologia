@@ -1,0 +1,447 @@
+{
+  "avatars": [
+    {
+      "id": "iron-man-mark3",
+      "heroGroup": "Iron Man",
+      "name": "Iron Man",
+      "variant": "Armadura Clásica",
+      "color": "#e11d2a",
+      "imageUrl": "avatars/iron-man-mark3.webp"
+    },
+    {
+      "id": "iron-man-cine",
+      "heroGroup": "Iron Man",
+      "name": "Iron Man",
+      "variant": "Mark III Cine",
+      "color": "#dc2626",
+      "imageUrl": "avatars/iron-man-cine.webp"
+    },
+    {
+      "id": "iron-man-mark42",
+      "heroGroup": "Iron Man",
+      "name": "Iron Man",
+      "variant": "Mark XLII",
+      "color": "#b91c1c",
+      "imageUrl": "avatars/iron-man-mark42.webp"
+    },
+    {
+      "id": "tony-stark",
+      "heroGroup": "Iron Man",
+      "name": "Tony Stark",
+      "variant": "Sin traje",
+      "color": "#d97706",
+      "imageUrl": "avatars/tony-stark.webp"
+    },
+    {
+      "id": "spider-man-classic",
+      "heroGroup": "Spider-Man",
+      "name": "Spider-Man",
+      "variant": "Cómic Clásico",
+      "color": "#dc2626",
+      "imageUrl": "avatars/spider-man-classic.webp"
+    },
+    {
+      "id": "spider-man-homecoming",
+      "heroGroup": "Spider-Man",
+      "name": "Spider-Man",
+      "variant": "Homecoming",
+      "color": "#1d4ed8",
+      "imageUrl": "avatars/spider-man-homecoming.webp"
+    },
+    {
+      "id": "spider-man-nwh",
+      "heroGroup": "Spider-Man",
+      "name": "Spider-Man",
+      "variant": "No Way Home",
+      "color": "#991b1b",
+      "imageUrl": "avatars/spider-man-nwh.webp"
+    },
+    {
+      "id": "peter-parker",
+      "heroGroup": "Spider-Man",
+      "name": "Peter Parker",
+      "variant": "Sin máscara",
+      "color": "#ef4444",
+      "imageUrl": "avatars/peter-parker.webp"
+    },
+    {
+      "id": "cap-classic",
+      "heroGroup": "Capitán América",
+      "name": "Capitán América",
+      "variant": "Cómic",
+      "color": "#2563eb",
+      "imageUrl": "avatars/cap-classic.webp"
+    },
+    {
+      "id": "cap-winter",
+      "heroGroup": "Capitán América",
+      "name": "Capitán América",
+      "variant": "Soldado de Invierno",
+      "color": "#1e3a8a",
+      "imageUrl": "avatars/cap-winter.webp"
+    },
+    {
+      "id": "cap-steve",
+      "heroGroup": "Capitán América",
+      "name": "Steve Rogers",
+      "variant": "Sin casco",
+      "color": "#1d4ed8",
+      "imageUrl": "avatars/cap-steve.webp"
+    },
+    {
+      "id": "cap-sam",
+      "heroGroup": "Capitán América",
+      "name": "Sam Wilson",
+      "variant": "Brave New World",
+      "color": "#0284c7",
+      "imageUrl": "avatars/cap-sam.webp"
+    },
+    {
+      "id": "loki-asgard",
+      "heroGroup": "Loki",
+      "name": "Loki",
+      "variant": "Asgard",
+      "color": "#047857",
+      "imageUrl": "avatars/loki-asgard.webp"
+    },
+    {
+      "id": "loki-tva",
+      "heroGroup": "Loki",
+      "name": "Loki",
+      "variant": "Agente AVT",
+      "color": "#b45309",
+      "imageUrl": "avatars/loki-tva.webp"
+    },
+    {
+      "id": "loki-god",
+      "heroGroup": "Loki",
+      "name": "Loki",
+      "variant": "Dios de las Historias",
+      "color": "#059669",
+      "imageUrl": "avatars/loki-god.webp"
+    },
+    {
+      "id": "wanda-scarlet",
+      "heroGroup": "Wanda y Magia",
+      "name": "Bruja Escarlata",
+      "variant": "Cómic",
+      "color": "#be123c",
+      "imageUrl": "avatars/wanda-scarlet.webp"
+    },
+    {
+      "id": "wanda-westview",
+      "heroGroup": "Wanda y Magia",
+      "name": "Wanda",
+      "variant": "Sin tiara",
+      "color": "#e11d48",
+      "imageUrl": "avatars/wanda-westview.webp"
+    },
+    {
+      "id": "doctor-strange",
+      "heroGroup": "Wanda y Magia",
+      "name": "Doctor Strange",
+      "variant": "Cómic",
+      "color": "#0f766e",
+      "imageUrl": "avatars/doctor-strange.webp"
+    },
+    {
+      "id": "doctor-strange-cine",
+      "heroGroup": "Wanda y Magia",
+      "name": "Doctor Strange",
+      "variant": "Cine",
+      "color": "#0d9488",
+      "imageUrl": "avatars/doctor-strange-cine.webp"
+    },
+    {
+      "id": "thor-classic",
+      "heroGroup": "Thor",
+      "name": "Thor",
+      "variant": "Cómic Asgard",
+      "color": "#0284c7",
+      "imageUrl": "avatars/thor-classic.webp"
+    },
+    {
+      "id": "thor-ragnarok",
+      "heroGroup": "Thor",
+      "name": "Thor",
+      "variant": "Gladiador Ragnarok",
+      "color": "#0369a1",
+      "imageUrl": "avatars/thor-ragnarok.webp"
+    },
+    {
+      "id": "thor-love",
+      "heroGroup": "Thor",
+      "name": "Thor",
+      "variant": "Love and Thunder",
+      "color": "#4f46e5",
+      "imageUrl": "avatars/thor-love.webp"
+    },
+    {
+      "id": "wolverine-yellow",
+      "heroGroup": "Lobezno y Deadpool",
+      "name": "Lobezno",
+      "variant": "Traje Amarillo",
+      "color": "#ca8a04",
+      "imageUrl": "avatars/wolverine-yellow.webp"
+    },
+    {
+      "id": "wolverine-logan",
+      "heroGroup": "Lobezno y Deadpool",
+      "name": "Logan",
+      "variant": "Sin máscara",
+      "color": "#a16207",
+      "imageUrl": "avatars/wolverine-logan.webp"
+    },
+    {
+      "id": "wolverine-2029",
+      "heroGroup": "Lobezno y Deadpool",
+      "name": "Viejo Logan",
+      "variant": "2029",
+      "color": "#78350f",
+      "imageUrl": "avatars/wolverine-2029.webp"
+    },
+    {
+      "id": "deadpool-classic",
+      "heroGroup": "Lobezno y Deadpool",
+      "name": "Deadpool",
+      "variant": "Cómic",
+      "color": "#991b1b",
+      "imageUrl": "avatars/deadpool-classic.webp"
+    },
+    {
+      "id": "deadpool-cine",
+      "heroGroup": "Lobezno y Deadpool",
+      "name": "Deadpool",
+      "variant": "Cine",
+      "color": "#dc2626",
+      "imageUrl": "avatars/deadpool-cine.webp"
+    },
+    {
+      "id": "professor-x",
+      "heroGroup": "X-Men Clásicos",
+      "name": "Profesor X",
+      "variant": "Charles Xavier",
+      "color": "#0369a1",
+      "imageUrl": "avatars/professor-x.webp"
+    },
+    {
+      "id": "magneto",
+      "heroGroup": "X-Men Clásicos",
+      "name": "Magneto",
+      "variant": "Casco Mutante",
+      "color": "#7e22ce",
+      "imageUrl": "avatars/magneto.webp"
+    },
+    {
+      "id": "cyclops",
+      "heroGroup": "X-Men Clásicos",
+      "name": "Cíclope",
+      "variant": "Scott Summers",
+      "color": "#1d4ed8",
+      "imageUrl": "avatars/cyclops.webp"
+    },
+    {
+      "id": "nightcrawler",
+      "heroGroup": "X-Men Clásicos",
+      "name": "Rondador Nocturno",
+      "variant": "Kurt Wagner",
+      "color": "#4338ca",
+      "imageUrl": "avatars/nightcrawler.webp"
+    },
+    {
+      "id": "mystique",
+      "heroGroup": "X-Men Clásicos",
+      "name": "Mística",
+      "variant": "Raven Darkhölme",
+      "color": "#0284c7",
+      "imageUrl": "avatars/mystique.webp"
+    },
+    {
+      "id": "beast",
+      "heroGroup": "X-Men Clásicos",
+      "name": "Bestia",
+      "variant": "Hank McCoy",
+      "color": "#1e40af",
+      "imageUrl": "avatars/beast.webp"
+    },
+    {
+      "id": "doctor-doom",
+      "heroGroup": "4 Fantásticos y Doom",
+      "name": "Doctor Doom",
+      "variant": "Doomsday 2026",
+      "color": "#065f46",
+      "imageUrl": "avatars/doctor-doom.webp"
+    },
+    {
+      "id": "reed-richards",
+      "heroGroup": "4 Fantásticos y Doom",
+      "name": "Reed Richards",
+      "variant": "Tierra-828",
+      "color": "#0284c7",
+      "imageUrl": "avatars/reed-richards.webp"
+    },
+    {
+      "id": "sue-storm",
+      "heroGroup": "4 Fantásticos y Doom",
+      "name": "Sue Storm",
+      "variant": "Mujer Invisible",
+      "color": "#38bdf8",
+      "imageUrl": "avatars/sue-storm.webp"
+    },
+    {
+      "id": "johnny-storm",
+      "heroGroup": "4 Fantásticos y Doom",
+      "name": "Johnny Storm",
+      "variant": "Antorcha Humana",
+      "color": "#ea580c",
+      "imageUrl": "avatars/johnny-storm.webp"
+    },
+    {
+      "id": "ben-grimm",
+      "heroGroup": "4 Fantásticos y Doom",
+      "name": "Ben Grimm",
+      "variant": "La Cosa",
+      "color": "#b45309",
+      "imageUrl": "avatars/ben-grimm.webp"
+    },
+    {
+      "id": "black-panther",
+      "heroGroup": "4 Fantásticos y Doom",
+      "name": "Black Panther",
+      "variant": "Wakanda",
+      "color": "#6d28d9",
+      "imageUrl": "avatars/black-panther.webp"
+    },
+    {
+      "id": "daredevil",
+      "heroGroup": "4 Fantásticos y Doom",
+      "name": "Daredevil",
+      "variant": "Born Again",
+      "color": "#9f1239",
+      "imageUrl": "avatars/daredevil.webp"
+    },
+    {
+      "id": "hulk",
+      "heroGroup": "4 Fantásticos y Doom",
+      "name": "Hulk",
+      "variant": "Bruce Banner",
+      "color": "#15803d",
+      "imageUrl": "avatars/hulk.webp"
+    },
+    {
+      "id": "thanos",
+      "heroGroup": "4 Fantásticos y Doom",
+      "name": "Thanos",
+      "variant": "Titán Loco",
+      "color": "#6b21a8",
+      "imageUrl": "avatars/thanos.webp"
+    }
+  ],
+  "portraits": {
+    "Steve Rogers": "portraits/steve-rogers.webp",
+    "Peggy Carter": "portraits/peggy-carter.webp",
+    "Bucky Barnes": "portraits/bucky-barnes.webp",
+    "Howard Stark": "portraits/howard-stark.webp",
+    "Tony Stark": "portraits/tony-stark.webp",
+    "Pepper Potts": "portraits/pepper-potts.webp",
+    "Obadiah Stane": "portraits/obadiah-stane.webp",
+    "Nick Fury": "portraits/nick-fury.webp",
+    "Natasha Romanoff": "portraits/natasha-romanoff.webp",
+    "Viuda Negra": "portraits/natasha-romanoff.webp",
+    "Bruce Banner": "portraits/bruce-banner.webp",
+    "Hulk": "portraits/bruce-banner.webp",
+    "Emil Blonsky": "portraits/emil-blonsky.webp",
+    "Thor": "portraits/thor.webp",
+    "Loki": "portraits/loki.webp",
+    "Jane Foster": "portraits/jane-foster.webp",
+    "Clint Barton": "portraits/clint-barton.webp",
+    "Iron Man": "portraits/iron-man.webp",
+    "Capitán América": "portraits/capitan-america.webp",
+    "Edwin Jarvis": "portraits/edwin-jarvis.webp",
+    "Daniel Sousa": "portraits/daniel-sousa.webp",
+    "Malekith": "portraits/malekith.webp",
+    "Trevor Slattery": "portraits/trevor-slattery.webp",
+    "Sam Wilson": "portraits/sam-wilson.webp",
+    "Matt Murdock": "portraits/matt-murdock.webp",
+    "Wilson Fisk": "portraits/wilson-fisk.webp",
+    "Karen Page": "portraits/karen-page.webp",
+    "Frank Castle": "portraits/frank-castle.webp",
+    "Peter Quill": "portraits/peter-quill.webp",
+    "Gamora": "portraits/gamora.webp",
+    "Rocket": "portraits/rocket.webp",
+    "Groot": "portraits/groot.webp",
+    "Wanda Maximoff": "portraits/wanda-maximoff.webp",
+    "Visión": "portraits/vision.webp",
+    "Visión Blanco": "portraits/vision.webp",
+    "Scott Lang": "portraits/scott-lang.webp",
+    "Hank Pym": "portraits/hank-pym.webp",
+    "Carol Danvers": "portraits/carol-danvers.webp",
+    "Talos": "portraits/talos.webp",
+    "Monica Rambeau": "portraits/monica-rambeau.webp",
+    "Nebula": "portraits/nebula.webp",
+    "T'Challa": "portraits/t-challa.webp",
+    "Peter Parker": "portraits/peter-parker.webp",
+    "Shuri": "portraits/shuri.webp",
+    "Okoye": "portraits/okoye.webp",
+    "Nakia": "portraits/nakia.webp",
+    "Stephen Strange": "portraits/stephen-strange.webp",
+    "Doctor Strange": "portraits/stephen-strange.webp",
+    "Wong": "portraits/wong.webp",
+    "Hela": "portraits/hela.webp",
+    "Thanos": "portraits/thanos.webp",
+    "Spider-Man": "portraits/spider-man.webp",
+    "Happy Hogan": "portraits/happy-hogan.webp",
+    "Yelena Belova": "portraits/yelena-belova.webp",
+    "Alexei Shostakov": "portraits/alexei-shostakov.webp",
+    "Melina Vostokoff": "portraits/melina-vostokoff.webp",
+    "Sylvie": "portraits/sylvie.webp",
+    "Kahhori": "portraits/kahhori.webp",
+    "Agatha Harkness": "portraits/agatha-harkness.webp",
+    "John Walker": "portraits/john-walker.webp",
+    "Shang-Chi": "portraits/shang-chi.webp",
+    "Xialing": "portraits/xialing.webp",
+    "Kate Bishop": "portraits/kate-bishop.webp",
+    "Maya Lopez": "portraits/maya-lopez.webp",
+    "Marc Spector": "portraits/marc-spector.webp",
+    "Layla El-Faouly": "portraits/layla-el-faouly.webp",
+    "Arthur Harrow": "portraits/arthur-harrow.webp",
+    "Khonshu": "portraits/khonshu.webp",
+    "Riri Williams": "portraits/riri-williams.webp",
+    "Jennifer Walters": "portraits/jennifer-walters.webp",
+    "Kamala Khan": "portraits/kamala-khan.webp",
+    "Bruno Carrelli": "portraits/bruno-carrelli.webp",
+    "Nakia Bahadir": "portraits/nakia-bahadir.webp",
+    "Muneeba Khan": "portraits/muneeba-khan.webp",
+    "Korg": "portraits/korg.webp",
+    "Biscuits": "portraits/biscuits.webp",
+    "Gravik": "portraits/gravik.webp",
+    "G'iah": "portraits/g-iah.webp",
+    "Sonya Falsworth": "portraits/sonya-falsworth.webp",
+    "Parker Robbins": "portraits/parker-robbins.webp",
+    "Natalie Washington": "portraits/natalie-washington.webp",
+    "Rio Vidal": "portraits/rio-vidal.webp",
+    "Jennifer Kale": "portraits/jennifer-kale.webp",
+    "Lilia Calderu": "portraits/lilia-calderu.webp",
+    "Wade Wilson": "portraits/wade-wilson.webp",
+    "Logan": "portraits/logan.webp",
+    "Noni": "portraits/noni.webp",
+    "Memnon": "portraits/memnon.webp",
+    "Kuda": "portraits/kuda.webp",
+    "Reed Richards": "portraits/reed-richards.webp",
+    "Sue Storm": "portraits/sue-storm.webp",
+    "Johnny Storm": "portraits/johnny-storm.webp",
+    "Ben Grimm": "portraits/ben-grimm.webp",
+    "Galactus": "portraits/galactus.webp",
+    "Simon Williams": "portraits/simon-williams.webp",
+    "Doctor Doom": "portraits/doctor-doom.webp",
+    "Charles Xavier": "portraits/charles-xavier.webp",
+    "Magneto": "portraits/magneto.webp",
+    "Mística": "portraits/mistica.webp",
+    "Bestia": "portraits/bestia.webp",
+    "Cíclope": "portraits/ciclope.webp",
+    "Tormenta": "portraits/tormenta.webp",
+    "Rondador Nocturno": "portraits/rondador-nocturno.webp",
+    "Jean Grey": "portraits/jean-grey.webp",
+    "Cable": "portraits/cable.webp"
+  }
+}

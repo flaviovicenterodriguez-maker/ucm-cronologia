@@ -1,0 +1,83 @@
+[
+  {
+    "id": "wandavision-s1e1",
+    "season": 1,
+    "number": 1,
+    "name": "Filmed Before a Live Studio Audience",
+    "runtime": 27,
+    "stillUrl": "episodes/wandavision/wandavision-s1e1.webp",
+    "avgRating": 6.6
+  },
+  {
+    "id": "wandavision-s1e2",
+    "season": 1,
+    "number": 2,
+    "name": "Don't Touch That Dial",
+    "runtime": 34,
+    "stillUrl": "episodes/wandavision/wandavision-s1e2.webp",
+    "avgRating": 6.9
+  },
+  {
+    "id": "wandavision-s1e3",
+    "season": 1,
+    "number": 3,
+    "name": "Now in Color",
+    "runtime": 30,
+    "stillUrl": "episodes/wandavision/wandavision-s1e3.webp",
+    "avgRating": 7.3
+  },
+  {
+    "id": "wandavision-s1e4",
+    "season": 1,
+    "number": 4,
+    "name": "We Interrupt This Program",
+    "runtime": 33,
+    "stillUrl": "episodes/wandavision/wandavision-s1e4.webp",
+    "avgRating": 8.2
+  },
+  {
+    "id": "wandavision-s1e5",
+    "season": 1,
+    "number": 5,
+    "name": "On a Very Special Episode…",
+    "runtime": 38,
+    "stillUrl": "episodes/wandavision/wandavision-s1e5.webp",
+    "avgRating": 7.8
+  },
+  {
+    "id": "wandavision-s1e6",
+    "season": 1,
+    "number": 6,
+    "name": "All-New Halloween Spooktacular!",
+    "runtime": 35,
+    "stillUrl": "episodes/wandavision/wandavision-s1e6.webp",
+    "avgRating": 7.8
+  },
+  {
+    "id": "wandavision-s1e7",
+    "season": 1,
+    "number": 7,
+    "name": "Breaking the Fourth Wall",
+    "runtime": 34,
+    "stillUrl": "episodes/wandavision/wandavision-s1e7.webp",
+    "avgRating": 7.8
+  },
+  {
+    "id": "wandavision-s1e8",
+    "season": 1,
+    "number": 8,
+    "name": "Previously On",
+    "runtime": 43,
+    "stillUrl": "episodes/wandavision/wandavision-s1e8.webp",
+    "avgRating": 7.9
+  },
+  {
+    "id": "wandavision-s1e9",
+    "season": 1,
+    "number": 9,
+    "name": "The Series Finale",
+    "runtime": 47,
+    "stillUrl": "episodes/wandavision/wandavision-s1e9.webp",
+    "avgRating": 8.1
+  }
+]

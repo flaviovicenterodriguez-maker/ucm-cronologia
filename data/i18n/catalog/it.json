@@ -1,0 +1,410 @@
+{
+  "cap-first-avenger": {
+    "title": "Captain America - Il primo Vendicatore",
+    "synopsis": "Il giovane Steve Rogers si sottopone all'esperimento del supersoldato durante la Seconda Guerra Mondiale per fermare Teschio Rosso e l'organizzazione HYDRA.",
+    "note": "Ambientato nella Seconda Guerra Mondiale, presenta le origini di Steve Rogers, il Tesseract e la minaccia storica dell'HYDRA.",
+    "mcuImpact": "Introduce il siero del supersoldato, lo scudo in vibranio e la prima Gemma dell'Infinito apparsa nella saga."
+  },
+  "iron-man": {
+    "title": "Iron Man",
+    "synopsis": "Dopo essere stato rapito, il geniale miliardario Tony Stark costruisce un'armatura ad alta tecnologia per fuggire e decide di usare il proprio ingegno per proteggere il mondo.",
+    "note": "Tony Stark costruisce la sua armatura e rivela al mondo di essere Iron Man. Nick Fury gli presenta per la prima volta l'Iniziativa Avengers.",
+    "mcuImpact": "Dà inizio all'era moderna dei supereroi e pone il pilastro centrale dell'intera Saga dell'Infinito."
+  },
+  "iron-man-2": {
+    "title": "Iron Man 2",
+    "synopsis": "Con la propria identità ormai pubblica, Tony Stark affronta le pressioni del governo, l'avvelenamento da palladio e la vendetta di Ivan Vanko.",
+    "note": "Fa parte della Grande Settimana di Fury insieme a L'incredibile Hulk e Thor, ampliando la presenza dello S.H.I.E.L.D.",
+    "mcuImpact": "Presenta Natasha Romanoff (Vedova Nera), trasforma Rhodey in War Machine e approfondisce l'eredità di Howard Stark."
+  },
+  "incredible-hulk": {
+    "title": "L'incredibile Hulk",
+    "synopsis": "Bruce Banner cerca una cura per le radiazioni gamma mentre fugge dal generale Ross e affronta il mostruoso Abominio.",
+    "note": "Si svolge in parallelo a Iron Man 2 e Thor durante la stessa settimana, come confermano i monitor dello S.H.I.E.L.D.",
+    "mcuImpact": "Introduce Bruce Banner, il generale Thaddeus Ross e Abominio, personaggi che tornano nelle fasi successive."
+  },
+  "thor": {
+    "title": "Thor",
+    "synopsis": "Esiliato da Asgard per la sua arroganza, il Dio del Tuono cade nel Nuovo Messico senza poteri e deve dimostrare di essere degno di impugnare Mjolnir.",
+    "note": "L'agente Coulson lascia Tony Stark in Iron Man 2 per indagare sull'arrivo del martello di Thor nel Nuovo Messico.",
+    "mcuImpact": "Apre le porte al lato mitologico dell'MCU e presenta Loki, Occhio di Falco e Asgard."
+  },
+  "avengers": {
+    "title": "The Avengers",
+    "synopsis": "Nick Fury riunisce Iron Man, Capitan America, Thor, Hulk, Vedova Nera e Occhio di Falco per fermare l'invasione dei Chitauri guidata da Loki.",
+    "note": "La Battaglia di New York segna il punto di svolta che divide il mondo dell'MCU in un prima e un dopo.",
+    "mcuImpact": "Forma la squadra originale degli Avengers, mostra Thanos per la prima volta e origina la deviazione temporale di Loki."
+  },
+  "agent-carter": {
+    "title": "Agent Carter",
+    "synopsis": "Dopo la fine della guerra, Peggy Carter lavora in segreto per Howard Stark mentre riabilita il proprio nome e getta le basi dello S.H.I.E.L.D.",
+    "note": "Riprende la storia subito dopo Captain America - Il primo Vendicatore e copre il ponte storico verso la fondazione dello S.H.I.E.L.D.",
+    "mcuImpact": "Amplia l'eredità di Peggy Carter e presenta l'umano Edwin Jarvis che ha ispirato l'IA di Tony Stark."
+  },
+  "thor-dark-world": {
+    "title": "Thor: The Dark World",
+    "synopsis": "Thor deve stringere una scomoda alleanza con Loki per fermare Malekith e gli Elfi Oscuri, intenzionati a far sprofondare i Nove Regni nell'oscurità con l'Aether.",
+    "note": "La cronologia ufficiale lo colloca nell'autunno 2013, poco prima del Natale di Iron Man 3.",
+    "mcuImpact": "Presenta la Gemma della Realtà e un momento chiave rivisitato durante il Furto del Tempo in Endgame."
+  },
+  "iron-man-3": {
+    "title": "Iron Man 3",
+    "synopsis": "Tormentato dagli incubi dopo New York, Tony Stark affronta il falso Mandarino e Aldrich Killian, scoprendo che l'eroe è l'uomo e non l'armatura.",
+    "note": "Ambientato nel Natale 2013, mostra le conseguenze psicologiche della Battaglia di New York su Tony Stark.",
+    "mcuImpact": "Presenta Trevor Slattery e la minaccia dei Dieci Anelli, ripresi in Shang-Chi e Wonder Man."
+  },
+  "cap-winter-soldier": {
+    "title": "Captain America: The Winter Soldier",
+    "synopsis": "Steve Rogers scopre una cospirazione all'interno dello S.H.I.E.L.D. mentre è braccato da un letale assassino del passato: il Soldato d'Inverno.",
+    "note": "La caduta dello S.H.I.E.L.D., dopo la scoperta dell'infiltrazione dell'HYDRA, trasforma l'intero equilibrio geopolitico dell'MCU.",
+    "mcuImpact": "Presenta Sam Wilson (Falcon) e riporta in scena Bucky Barnes, fulcro di Civil War, Falcon e Thunderbolts*."
+  },
+  "daredevil-classic": {
+    "title": "Daredevil (S1–S3)",
+    "synopsis": "L'avvocato cieco Matt Murdock difende Hell's Kitchen di notte nei panni del vigilante Daredevil mentre combatte l'impero criminale di Wilson Fisk.",
+    "note": "Le tre stagioni coprono la fase urbana di New York dopo la Battaglia di New York e prima di Infinity War.",
+    "mcuImpact": "Definisce la rivalità tra Daredevil e Kingpin, base diretta per Hawkeye, Echo e Daredevil - Rinascita."
+  },
+  "gotg-1": {
+    "title": "Guardiani della Galassia",
+    "synopsis": "Un gruppo di disadattati galattici guidati da Peter Quill deve unirsi per impedire a Ronan l'Accusatore di distruggere Xandar con l'Orb.",
+    "note": "Apre in pieno il ramo cosmico dell'MCU lontano dalla Terra nell'estate 2014.",
+    "mcuImpact": "Presenta i Guardiani, Thanos di persona e spiega l'origine cosmica delle sei Gemme dell'Infinito."
+  },
+  "avengers-age-of-ultron": {
+    "title": "Avengers: Age of Ultron",
+    "synopsis": "Un programma di difesa globale creato da Tony Stark prende coscienza di sé come Ultron e decide di sterminare l'umanità.",
+    "note": "La distruzione di Sokovia provoca direttamente il dibattito politico che scatena gli Accordi di Sokovia.",
+    "mcuImpact": "Nasce Visione e si unisce Wanda Maximoff, protagonisti chiave di WandaVision e VisionQuest."
+  },
+  "ant-man": {
+    "title": "Ant-Man",
+    "synopsis": "Il ladro redento Scott Lang riceve da Hank Pym una tuta capace di rimpicciolirlo per compiere un furto decisivo.",
+    "note": "Scott Lang si infiltra nella nuova base degli Avengers poche settimane dopo la battaglia di Sokovia.",
+    "mcuImpact": "Introduce il Regno Quantico, la tecnologia essenziale per annullare lo schiocco in Avengers: Endgame."
+  },
+  "captain-marvel": {
+    "title": "Captain Marvel",
+    "synopsis": "Carol Danvers scopre il proprio passato sulla Terra del 1995 mentre resta coinvolta nella guerra galattica tra Kree e Skrull.",
+    "note": "Ambientato negli anni '90, ispira il nome dell'Iniziativa Avengers e presenta un giovane Nick Fury.",
+    "mcuImpact": "Presenta Carol Danvers, Monica Rambeau e gli Skrull, pilastri di Secret Invasion e The Marvels."
+  },
+  "gotg-2": {
+    "title": "Guardiani della Galassia Vol. 2",
+    "synopsis": "Mentre attraversano il cosmo, i Guardiani scoprono il vero lignaggio celeste del padre di Peter Quill, Ego.",
+    "note": "Pur essendo uscito nel 2017, si svolge solo pochi mesi dopo il primo capitolo dei Guardiani.",
+    "mcuImpact": "Riconcilia Gamora e Nebula e introduce Mantis e il seme di Adam Warlock."
+  },
+  "cap-civil-war": {
+    "title": "Captain America: Civil War",
+    "synopsis": "La pressione politica per supervisionare gli Avengers divide la squadra in due fazioni guidate da Steve Rogers e Tony Stark.",
+    "note": "La frattura della squadra nel 2016 apre quattro percorsi paralleli prima dello scontro contro Thanos.",
+    "mcuImpact": "Presenta Black Panther, Spider-Man e il Barone Zemo, lasciando gli Avengers divisi verso Infinity War."
+  },
+  "black-panther": {
+    "title": "Black Panther",
+    "synopsis": "T'Challa torna nella tecnologica nazione africana del Wakanda per salire al trono, ma la sua leadership viene sfidata da Erik Killmonger.",
+    "note": "Si svolge appena una settimana dopo la morte di re T'Chaka durante gli eventi di Civil War.",
+    "mcuImpact": "Apre il Wakanda al mondo e presenta Shuri, Okoye e le Dora Milaje come forza chiave dell'MCU."
+  },
+  "spider-man-homecoming": {
+    "title": "Spider-Man: Homecoming",
+    "synopsis": "Entusiasta dopo il debutto accanto agli Avengers, Peter Parker si divide tra il liceo e la lotta contro l'Avvoltoio nel Queens.",
+    "note": "Riprende la vita scolastica di Peter Parker un paio di mesi dopo la battaglia all'aeroporto in Civil War.",
+    "mcuImpact": "Consolida il rapporto mentore-allievo tra Tony Stark e Peter Parker prima di Infinity War."
+  },
+  "doctor-strange": {
+    "title": "Doctor Strange",
+    "synopsis": "Dopo aver perso l'uso delle mani in un incidente, il neurochirurgo Stephen Strange scopre le arti mistiche a Kamar-Taj.",
+    "note": "L'incidente e l'addestramento mistico di Strange si estendono dalla fine del 2016 all'inizio del 2017.",
+    "mcuImpact": "Introduce le arti mistiche, il concetto di Multiverso e la Gemma del Tempo (l'Occhio di Agamotto)."
+  },
+  "thor-ragnarok": {
+    "title": "Thor: Ragnarok",
+    "synopsis": "Prigioniero su Sakaar senza il suo martello, Thor deve sopravvivere a un duello contro Hulk e tornare in tempo per fermare Hela e il Ragnarok.",
+    "note": "La scena dopo i titoli di coda si collega all'istante con l'inizio di Avengers: Infinity War.",
+    "mcuImpact": "Distrugge Asgard, presenta Valchiria e riunisce Thor, Hulk e Loki davanti alla nave di Thanos."
+  },
+  "ant-man-and-the-wasp": {
+    "title": "Ant-Man and the Wasp",
+    "synopsis": "Scott Lang e Hope van Dyne collaborano per salvare Janet van Dyne dal Regno Quantico sfuggendo alla misteriosa Ghost.",
+    "note": "Si svolge in parallelo al finale di Infinity War e la scena post-crediti coincide con l'istante esatto dello schiocco.",
+    "mcuImpact": "Lascia Scott Lang intrappolato nel Regno Quantico, pedina chiave per il piano di Endgame, e presenta Ghost."
+  },
+  "avengers-infinity-war": {
+    "title": "Avengers: Infinity War",
+    "synopsis": "Gli Avengers e i loro alleati galattici rischiano tutto per impedire a Thanos di riunire le sei Gemme dell'Infinito.",
+    "note": "Corona dieci anni di trame intrecciate con lo schiocco che elimina metà della vita nell'universo.",
+    "mcuImpact": "Scatena il Blip di cinque anni che definisce le emozioni e i conflitti della Saga del Multiverso."
+  },
+  "avengers-endgame": {
+    "title": "Avengers: Endgame",
+    "synopsis": "Gli eroi sopravvissuti eseguono un rischioso viaggio nel Regno Quantico per recuperare le Gemme e annullare lo schiocco.",
+    "note": "Dopo un salto di cinque anni fino al 2023, chiude la Saga dell'Infinito e apre il Multiverso con il Furto del Tempo.",
+    "mcuImpact": "La fuga di Loki nel 2012, il lutto di Wanda e il passaggio dello scudo a Sam Wilson innescano tutta la Fase 4."
+  },
+  "spider-man-far-from-home": {
+    "title": "Spider-Man: Far from Home",
+    "synopsis": "Durante una gita scolastica in Europa, Peter Parker viene reclutato per combattere gli Elementali insieme all'enigmatico Mysterio.",
+    "note": "Otto mesi dopo Endgame, nell'estate 2024, Mysterio rivela pubblicamente l'identità di Peter.",
+    "mcuImpact": "Il finale si collega minuto per minuto a Spider-Man: No Way Home e mostra Nick Fury fuori dalla Terra."
+  },
+  "black-widow": {
+    "title": "Black Widow",
+    "synopsis": "In fuga dopo Civil War, Natasha Romanoff ritrova la sua famiglia di spie per distruggere definitivamente la Stanza Rossa.",
+    "note": "Pur essendo uscito nella Fase 4, si svolge subito dopo la fuga di Natasha in seguito a Captain America: Civil War.",
+    "mcuImpact": "Presenta Yelena Belova, Red Guardian e Taskmaster, futuri protagonisti di Hawkeye e Thunderbolts*."
+  },
+  "loki-s1": {
+    "title": "Loki (Stagione 1)",
+    "synopsis": "Il Loki fuggito con il Tesseract nel 2012 viene catturato dalla Time Variance Authority e scopre la fragilità della Sacra Linea Temporale.",
+    "note": "Pur svolgendosi fuori dal tempo, nasce direttamente dalla fuga di Loki durante il Furto del Tempo di Endgame.",
+    "mcuImpact": "Spezza la Sacra Linea Temporale, libera il Multiverso e presenta la TVA e Colui Che Rimane."
+  },
+  "what-if": {
+    "title": "What If...? (S1–S3)",
+    "synopsis": "L'Osservatore scruta realtà alternative in cui un singolo cambiamento nella storia dell'MCU trasforma completamente il destino degli eroi.",
+    "note": "Si dispiega subito dopo che il finale di Loki S1 libera infinite ramificazioni nel Multiverso.",
+    "mcuImpact": "Amplia visivamente le regole del Multiverso e presenta Captain Carter e l'Osservatore."
+  },
+  "wandavision": {
+    "title": "WandaVision",
+    "synopsis": "Immersa nel lutto dopo Endgame, Wanda Maximoff crea una realtà ideale ispirata alle sitcom classiche a Westview mentre perde il controllo della propria magia.",
+    "note": "Si colloca appena tre settimane dopo Avengers: Endgame, inaugurando l'era post-Blip.",
+    "mcuImpact": "Trasforma Wanda in Scarlet Witch, crea Visione Bianca, dona poteri a Monica Rambeau e presenta Agatha Harkness."
+  },
+  "falcon-winter-soldier": {
+    "title": "The Falcon and the Winter Soldier",
+    "synopsis": "Sei mesi dopo Endgame, Sam Wilson e Bucky Barnes si uniscono per fermare i Flag-Smasher mentre il governo nomina un nuovo Capitan America.",
+    "note": "Si svolge nella primavera 2024, sei mesi dopo il ritorno di metà della popolazione.",
+    "mcuImpact": "Consacra Sam Wilson come nuovo Capitan America e presenta John Walker, Joaquin Torres e Valentina Allegra."
+  },
+  "shang-chi": {
+    "title": "Shang-Chi e la leggenda dei Dieci Anelli",
+    "synopsis": "Shang-Chi deve affrontare il passato che credeva di essersi lasciato alle spalle quando viene trascinato nella rete dell'organizzazione dei Dieci Anelli.",
+    "note": "Ambientato durante il Festival Qingming nell'aprile 2024, mesi dopo Endgame.",
+    "mcuImpact": "Introduce i Dieci Anelli e recupera Wong, Abominio e Trevor Slattery per future serie e film."
+  },
+  "eternals": {
+    "title": "Eternals",
+    "synopsis": "Una stirpe di esseri immortali vissuta in segreto sulla Terra per millenni si riunisce per proteggere l'umanità dai Devianti.",
+    "note": "Pur ripercorrendo 7.000 anni di storia, la trama principale si svolge nell'autunno 2024 dopo l'energia del ritorno dal Blip.",
+    "mcuImpact": "Lascia l'Isola Celestiale (Tiamut) emergere nell'oceano, origine diretta dell'adamantio in Brave New World."
+  },
+  "spider-man-no-way-home": {
+    "title": "Spider-Man: No Way Home",
+    "synopsis": "Chiedendo aiuto a Doctor Strange per nascondere la sua identità, un incantesimo fallito apre il Multiverso portando nemici ed eroi di altre realtà.",
+    "note": "Inizia subito dopo il finale di Far from Home e si estende fino al Natale 2024.",
+    "mcuImpact": "Riazzera la vita di Peter Parker, reintroduce Matt Murdock al cinema e apre varchi tra universi."
+  },
+  "doctor-strange-mom": {
+    "title": "Doctor Strange nel Multiverso della Follia",
+    "synopsis": "Stephen Strange viaggia tra realtà alternative insieme ad America Chavez per fermare una Scarlet Witch corrotta dal Darkhold.",
+    "note": "Prosegue direttamente l'arco di Wanda dopo WandaVision e le fratture viste in No Way Home.",
+    "mcuImpact": "Spiega il pericolo delle incursioni tra universi, il Darkhold e presenta gli Illuminati e America Chavez."
+  },
+  "hawkeye": {
+    "title": "Hawkeye",
+    "synopsis": "Durante il Natale 2024 a New York, Clint Barton fa squadra con la giovane arciera Kate Bishop per chiudere i conti del suo passato da Ronin.",
+    "note": "Si svolge nello stesso Natale 2024 della chiusura di Spider-Man: No Way Home.",
+    "mcuImpact": "Presenta Kate Bishop e Maya Lopez (Echo), reintroduce Kingpin nell'MCU e prosegue il lutto di Yelena Belova."
+  },
+  "moon-knight": {
+    "title": "Moon Knight",
+    "synopsis": "Steven Grant scopre di condividere il corpo con il mercenario Marc Spector ed essere l'avatar del dio egizio Khonshu in una guerra tra divinità.",
+    "note": "Collocato nella primavera 2025 come avventura autonoma tra Londra e l'Egitto.",
+    "mcuImpact": "Introduce il pantheon degli dèi egizi e un nuovo eroe soprannaturale su Terra-616."
+  },
+  "black-panther-wakanda-forever": {
+    "title": "Black Panther: Wakanda Forever",
+    "synopsis": "Dopo la morte di re T'Challa, Shuri e i leader del Wakanda proteggono la nazione dal regno sottomarino di Talokan e dal suo sovrano, Namor.",
+    "note": "La cronologia ufficiale lo colloca nella primavera 2025, un anno dopo la scomparsa di T'Challa.",
+    "mcuImpact": "Incorona Shuri come nuova Black Panther, presenta Namor e Talokan e segna il debutto di Riri Williams (Ironheart)."
+  },
+  "she-hulk": {
+    "title": "She-Hulk: Attorney at Law",
+    "synopsis": "L'avvocata Jennifer Walters acquisisce poteri gamma dopo un incidente con il cugino Bruce Banner e guida una divisione legale dedicata ai superumani.",
+    "note": "Si svolge nell'estate 2025 con apparizioni di Wong, Abominio, Daredevil e Bruce Banner.",
+    "mcuImpact": "Presenta Jennifer Walters, il figlio di Hulk (Skaar) e riporta Matt Murdock con tono ironico su Terra-616."
+  },
+  "ms-marvel": {
+    "title": "Ms. Marvel",
+    "synopsis": "Kamala Khan, un'adolescente del New Jersey fan di Captain Marvel, sblocca poteri cosmici grazie a un antico bracciale di famiglia.",
+    "note": "La scena post-crediti la scambia direttamente di posto con Carol Danvers, collegandosi a The Marvels.",
+    "mcuImpact": "Presenta Kamala Khan, il bracciale quantico e cita per la prima volta la parola mutante su Terra-616."
+  },
+  "thor-love-and-thunder": {
+    "title": "Thor: Love and Thunder",
+    "synopsis": "Thor cerca la pace interiore finché Gorr il Macellatore di Dei minaccia tutti gli immortali, costringendolo ad allearsi con Jane Foster nei panni di Mighty Thor.",
+    "note": "Si svolge nell'autunno 2025 e mostra il commiato di Thor dai Guardiani della Galassia.",
+    "mcuImpact": "Presenta Zeus, la figlia adottiva di Thor (Love) e traccia il percorso separato dei Guardiani."
+  },
+  "werewolf-by-night": {
+    "title": "Licantropus",
+    "synopsis": "Una società segreta di cacciatori di mostri si riunisce in una dimora gotica per contendersi la Pietra di Sangue.",
+    "note": "Speciale di Halloween in bianco e nero collocato nell'angolo soprannaturale del 2025.",
+    "mcuImpact": "Presenta Jack Russell, Elsa Bloodstone e Man-Thing nel lato più cupo e horror dell'MCU."
+  },
+  "gotg-holiday-special": {
+    "title": "Guardiani della Galassia Holiday Special",
+    "synopsis": "Per tirare su di morale Peter Quill a Natale, Mantis e Drax viaggiano sulla Terra con l'assurdo piano di regalargli Kevin Bacon.",
+    "note": "Ponte diretto nel Natale 2025 tra Love and Thunder e Guardiani della Galassia Vol. 3.",
+    "mcuImpact": "Rivela che Mantis è sorella di Peter Quill e mostra i Guardiani ormai stabiliti su Ovunque."
+  },
+  "echo": {
+    "title": "Echo",
+    "synopsis": "Braccata dall'impero criminale di Wilson Fisk, Maya Lopez torna nella sua città natale in Oklahoma per riconnettersi con le proprie radici.",
+    "note": "Si svolge cinque mesi dopo il finale di Hawkeye e funge da preludio diretto a Daredevil - Rinascita.",
+    "mcuImpact": "Spinge Wilson Fisk verso la campagna politica per diventare sindaco di New York."
+  },
+  "ant-man-quantumania": {
+    "title": "Ant-Man and the Wasp: Quantumania",
+    "synopsis": "Scott Lang, Hope, Cassie, Hank e Janet vengono risucchiati nel Regno Quantico, dove scoprono un impero governato da Kang il Conquistatore.",
+    "note": "Inaugura la Fase 5 nel 2026 esplorando le profondità del Regno Quantico.",
+    "mcuImpact": "Presenta Cassie Lang come eroina e mostra il Consiglio delle varianti di Kang insieme a un'anticipazione di Loki S2."
+  },
+  "gotg-3": {
+    "title": "Guardiani della Galassia Vol. 3",
+    "synopsis": "Stabiliti su Ovunque, i Guardiani intraprendono una missione disperata per salvare la vita di Rocket affrontando il suo creatore, l'Alto Evoluzionario.",
+    "note": "Si svolge nel 2026 poco dopo l'Holiday Special e chiude la trilogia classica della squadra.",
+    "mcuImpact": "Forma la nuova squadra di Guardiani guidata da Rocket e aggiunge Adam Warlock al fronte cosmico."
+  },
+  "loki-s2": {
+    "title": "Loki (Stagione 2)",
+    "synopsis": "Loki subisce salti temporali incontrollabili mentre cerca di salvare il Telaio Temporale e stabilizzare il Multiverso insieme a Mobius e Ouroboros.",
+    "note": "Riprende nell'istante esatto del finale della Stagione 1 e ridefinisce per sempre la struttura del Multiverso.",
+    "mcuImpact": "Loki diventa il Dio delle Storie sostenendo l'albero Yggdrasil delle linee temporali."
+  },
+  "secret-invasion": {
+    "title": "Secret Invasion",
+    "synopsis": "Nick Fury torna sulla Terra quando scopre che una fazione ribelle di Skrull si è infiltrata ai vertici dei governi mondiali.",
+    "note": "Ha luogo nel 2026, poco prima che Fury comandi la stazione spaziale S.A.B.E.R. in The Marvels.",
+    "mcuImpact": "Cambia il rapporto tra umanità e alieni, lasciando un clima di sfiducia politica globale."
+  },
+  "the-marvels": {
+    "title": "The Marvels",
+    "synopsis": "Quando i loro poteri cosmici si intrecciano, Carol Danvers, Monica Rambeau e Kamala Khan devono combattere insieme la guerriera Kree Dar-Benn.",
+    "note": "Incrocia i percorsi di WandaVision, Ms. Marvel e Secret Invasion nel 2026.",
+    "mcuImpact": "Lascia Monica Rambeau intrappolata in un universo con gli X-Men e avvia il reclutamento dei giovani eroi."
+  },
+  "ironheart": {
+    "title": "Ironheart",
+    "synopsis": "Dopo la sua esperienza in Wakanda, la giovane geniale Riri Williams torna a Chicago decisa a costruire l'armatura più avanzata mentre si scontra con la magia oscura di Hood.",
+    "note": "Prosegue direttamente la storia di Riri Williams dopo il suo debutto in Black Panther: Wakanda Forever.",
+    "mcuImpact": "Unisce l'eredità tecnologica di Iron Man alle forze mistiche e demoniache che si espandono nella saga."
+  },
+  "agatha-all-along": {
+    "title": "Agatha All Along",
+    "synopsis": "Liberata dall'incantesimo di Wanda, la strega Agatha Harkness riunisce una congrega per affrontare la pericolosa Strada delle Streghe e recuperare il proprio potere.",
+    "note": "Si colloca tre anni dopo gli eventi di WandaVision a Westview.",
+    "mcuImpact": "Introduce Billy Maximoff (Wiccan), conferma la presenza della Morte e si collega direttamente a VisionQuest."
+  },
+  "daredevil-born-again": {
+    "title": "Daredevil - Rinascita (S1–S2)",
+    "synopsis": "Matt Murdock lotta per la giustizia in tribunale mentre Wilson Fisk sale al potere come sindaco di New York e avvia una crociata contro i vigilanti.",
+    "note": "Prosegue l'arco urbano dopo Echo e riconfigura la situazione dei vigilanti a New York.",
+    "mcuImpact": "Prepara lo scenario urbano ostile di New York in cui si svolgerà Spider-Man: Brand New Day."
+  },
+  "deadpool-and-wolverine": {
+    "title": "Deadpool & Wolverine",
+    "synopsis": "La Time Variance Authority strappa Wade Wilson al ritiro e lo costringe a reclutare una variante di Wolverine per salvare il proprio universo.",
+    "note": "Ambientato su Terra-10005 e nel Vuoto dopo la riorganizzazione della TVA alla fine di Loki S2.",
+    "mcuImpact": "Integra ufficialmente l'eredità mutante e introduce il concetto degli Esseri Ancora nella convergenza multiversale."
+  },
+  "cap-brave-new-world": {
+    "title": "Captain America: Brave New World",
+    "synopsis": "Sam Wilson assume pienamente lo scudo di Capitan America e si ritrova coinvolto in un complotto internazionale attorno al presidente Thaddeus Ross e all'Isola Celestiale.",
+    "note": "Raccoglie le conseguenze politiche di The Falcon and the Winter Soldier e l'adamantio estratto da Tiamut.",
+    "mcuImpact": "Stabilisce il trattato globale sull'adamantio e spinge Sam Wilson a riunire nuovamente gli Avengers."
+  },
+  "thunderbolts": {
+    "title": "Thunderbolts*",
+    "synopsis": "Un gruppo di antieroi ed ex agenti dal passato turbolento viene riunito da Valentina Allegra de Fontaine per una missione segreta che mette alla prova la loro redenzione.",
+    "note": "Chiude la Fase 5 nel 2027 incrociando personaggi di Black Widow, The Falcon and the Winter Soldier e Ant-Man and the Wasp.",
+    "mcuImpact": "Consolida una nuova squadra di eroi nell'ex Torre degli Avengers e si collega all'arrivo dei Fantastici Quattro."
+  },
+  "eyes-of-wakanda": {
+    "title": "Eyes of Wakanda",
+    "synopsis": "Antologia animata che segue coraggiosi guerrieri wakandiani di varie epoche mentre recuperano manufatti in vibranio perduti in tutto il mondo.",
+    "note": "Pur essendo uscita nella Fase 6, è la storia più antica nella cronologia ufficiale dell'MCU.",
+    "mcuImpact": "Espande il lore millenario del Wakanda e del vibranio molto prima della Seconda Guerra Mondiale."
+  },
+  "fantastic-four-first-steps": {
+    "title": "I Fantastici Quattro - Gli inizi",
+    "synopsis": "In un mondo retrofuturistico anni '60, Reed Richards, Sue Storm, Johnny Storm e Ben Grimm difendono la loro Terra da Galactus e Silver Surfer.",
+    "note": "Si svolge in un universo parallelo ambientato nel 1964 prima di collegarsi a Terra-616 nella convergenza multiversale.",
+    "mcuImpact": "Introduce la Prima Famiglia Marvel e Galactus, pedine essenziali per Avengers: Doomsday."
+  },
+  "vision-quest": {
+    "title": "VisionQuest",
+    "synopsis": "Dopo aver recuperato i propri ricordi a Westview, Visione Bianca intraprende un viaggio per comprendere la sua identità, il suo scopo e il legame con la famiglia Maximoff.",
+    "note": "Corona la trilogia televisiva iniziata con WandaVision e proseguita in Agatha All Along.",
+    "mcuImpact": "Definisce il destino di Visione Bianca e riporta intelligenze artificiali e minacce robotiche verso Doomsday."
+  },
+  "spider-man-brand-new-day": {
+    "title": "Spider-Man: Brand New Day",
+    "synopsis": "Completamente solo dopo l'incantesimo dell'oblio, Peter Parker inizia una nuova fase urbana a New York poco prima della grande crisi multiversale.",
+    "note": "È il primo capitolo di Peter Parker senza la rete di supporto degli Avengers dopo No Way Home.",
+    "mcuImpact": "Posiziona Spider-Man come eroe maturo e urbano pronto ad affrontare il collasso delle realtà in Doomsday."
+  },
+  "wonder-man": {
+    "title": "Wonder Man",
+    "synopsis": "Simon Williams, un attore che aspira a recitare in un film di supereroi, scopre i propri poteri straordinari nel cuore satirico di Hollywood.",
+    "note": "Sotto l'etichetta Marvel Spotlight, offre uno sguardo diverso e autoconclusivo sul mondo degli eroi famosi.",
+    "mcuImpact": "Recupera l'amato Trevor Slattery e presenta Simon Williams come nuova figura dotata di poteri ionici."
+  },
+  "avengers-doomsday": {
+    "title": "Avengers: Doomsday",
+    "synopsis": "Le realtà del Multiverso collidono quando il Dottor Destino emerge come la più grande minaccia esistenziale, costringendo gli eroi di più Terre a unirsi.",
+    "note": "È il grande evento culminante in cui convergono Terra-616, Terra-828, Terra-10005 e il destino della TVA.",
+    "mcuImpact": "Riunisce Avengers, Thunderbolts*, Fantastici Quattro ed eroi multiversali contro il Dottor Destino."
+  },
+  "x-men-first-class": {
+    "title": "X-Men - L'inizio",
+    "synopsis": "Nel pieno della crisi dei missili del 1962, Charles Xavier ed Erik Lehnsherr riuniscono i primi giovani mutanti per fermare il Club Infernale.",
+    "note": "Esplora le origini dell'amicizia e rivalità tra il Professor X e Magneto nell'universo mutante Terra-10005.",
+    "mcuImpact": "Pone le basi della storia dei mutanti e del dualismo tra Charles Xavier e Magneto che si collega alla saga multiversale."
+  },
+  "x-men-2000": {
+    "title": "X-Men",
+    "synopsis": "In un mondo che teme e diffida dei mutanti, Wolverine e Rogue si uniscono alla scuola di Charles Xavier per fermare il piano di Magneto a Liberty Island.",
+    "note": "È la prima presentazione della squadra classica degli X-Men su Terra-10005, il cui cast ritorna in Avengers: Doomsday.",
+    "mcuImpact": "Presenta Logan, Charles Xavier, Magneto, Ciclope, Tempesta e Mystica come pilastri dell'eredità mutante nel Multiverso."
+  },
+  "x2-x-men-united": {
+    "title": "X-Men 2",
+    "synopsis": "Quando un misterioso mutante assalta la Casa Bianca, gli X-Men sono costretti ad allearsi con Magneto per fermare la crociata di William Stryker contro la loro specie.",
+    "note": "Considerato l'apice della trilogia originale di Terra-10005, introduce Nightcrawler dal vivo.",
+    "mcuImpact": "Riunisce Nightcrawler, Mystica, Ciclope, Xavier e Magneto, personaggi chiave confermati verso Avengers: Doomsday."
+  },
+  "x-men-last-stand": {
+    "title": "X-Men - Conflitto finale",
+    "synopsis": "La scoperta di una cura per il gene mutante divide l'umanità mentre il potere incontrollato della Fenice Nera di Jean Grey scatena la guerra totale.",
+    "note": "Chiude la trilogia classica della Fox e introduce Bestia interpretato da Kelsey Grammer.",
+    "mcuImpact": "Bestia torna con lo stesso aspetto classico nella scena post-crediti di The Marvels collegando entrambi gli universi."
+  },
+  "x-men-days-of-future-past": {
+    "title": "X-Men - Giorni di un futuro passato",
+    "synopsis": "Di fronte allo sterminio mutante per mano delle Sentinelle, la coscienza di Wolverine viaggia nel 1973 per riunire i giovani Xavier e Magneto e riscrivere la storia.",
+    "note": "Unisce le due generazioni di X-Men e riavvia la linea temporale di Terra-10005.",
+    "mcuImpact": "Stabilisce il viaggio temporale mutante e lascia intatta la squadra classica per il grande salto verso Avengers: Doomsday."
+  },
+  "deadpool-1": {
+    "title": "Deadpool",
+    "synopsis": "Dopo essersi sottoposto a un esperimento clandestino che gli dona un fattore rigenerante accelerato, il mercenario Wade Wilson assume l'identità di Deadpool per dare la caccia al suo creatore.",
+    "note": "Si colloca nella linea temporale riscritta di Terra-10005 dopo Giorni di un futuro passato.",
+    "mcuImpact": "Presenta l'antieroe destinato a infrangere la barriera del Multiverso tra Fox e Marvel Studios."
+  },
+  "deadpool-2": {
+    "title": "Deadpool 2",
+    "synopsis": "Wade Wilson forma la X-Force per proteggere un giovane mutante da Cable, un soldato cibernetico venuto dal futuro pronto a tutto per cambiare la propria tragedia.",
+    "note": "Il dispositivo temporale di Cable spiega perché la TVA tenga d'occhio Wade Wilson in Deadpool & Wolverine.",
+    "mcuImpact": "Lascia direttamente la scena post-crediti dei salti temporali che si collega alla Time Variance Authority."
+  },
+  "logan-2017": {
+    "title": "Logan - The Wolverine",
+    "synopsis": "In un futuro crepuscolare del 2029, un invecchiato Wolverine si prende cura di Charles Xavier mentre protegge Laura, una giovane mutante clonata con i suoi stessi poteri.",
+    "note": "La morte di Logan in questo futuro è il detonatore esatto della trama dell'Essere Ancora in Deadpool & Wolverine.",
+    "mcuImpact": "Introduce Laura (X-23) e suggella il destino di Terra-10005 prima dell'intervento di Deadpool e della TVA."
+  }
+}

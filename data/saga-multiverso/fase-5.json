@@ -1,0 +1,936 @@
+[
+  {
+    "id": "echo",
+    "order": 47,
+    "title": "Echo",
+    "original": "Echo",
+    "type": "series",
+    "importance": "recomendada",
+    "episodes": 5,
+    "runtimeMin": 210,
+    "chronoYear": "Mayo 2025",
+    "releaseYear": 2024,
+    "phase": "Fase 5",
+    "saga": "Saga del Multiverso",
+    "universe": "Tierra-616",
+    "branch": "street",
+    "col": 19,
+    "row": 1,
+    "palette": [
+      "#7f1d1d",
+      "#b45309",
+      "#18181b"
+    ],
+    "poster": "/posters/echo.webp",
+    "prev": [
+      "hawkeye"
+    ],
+    "next": [
+      "daredevil-born-again"
+    ],
+    "synopsis": "Perseguida por el imperio criminal de Wilson Fisk, Maya Lopez regresa a su ciudad natal en Oklahoma para reconectar con sus raíces.",
+    "note": "Se desarrolla cinco meses después del final de Ojo de Halcón y sirve de antesala directa a Daredevil: Born Again.",
+    "mcuImpact": "Impulsa a Wilson Fisk hacia su campaña política por la alcaldía de Nueva York.",
+    "keyCharacters": [
+      "Maya Lopez",
+      "Wilson Fisk",
+      "Chula",
+      "Biscuits",
+      "Matt Murdock"
+    ],
+    "mediaSource": {
+      "tvmazeQuery": "Echo",
+      "imdbQuery": "Echo 2024 Marvel",
+      "wikiSlug": "Echo_(miniseries)"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Serie original disponible al completo en suscripción Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
+    },
+    "ratings": {
+      "imdb": 6,
+      "rt": 70,
+      "metacritic": 62
+    },
+    "rentOn": {
+      "note": "Exclusiva de suscripción Disney+ (sin alquiler individual en España)",
+      "offers": []
+    }
+  },
+  {
+    "id": "ant-man-quantumania",
+    "order": 53,
+    "title": "Ant-Man y la Avispa: Quantumania",
+    "original": "Ant-Man and the Wasp: Quantumania",
+    "type": "movie",
+    "importance": "imprescindible",
+    "episodes": null,
+    "runtimeMin": 124,
+    "chronoYear": "Verano 2026",
+    "releaseYear": 2023,
+    "phase": "Fase 5",
+    "saga": "Saga del Multiverso",
+    "universe": "Tierra-616",
+    "branch": "sacred",
+    "col": 22,
+    "row": -1,
+    "palette": [
+      "#6d28d9",
+      "#be123c",
+      "#0f172a"
+    ],
+    "poster": "/posters/ant-man-quantumania.webp",
+    "prev": [
+      "black-panther-wakanda-forever",
+      "she-hulk"
+    ],
+    "next": [
+      "loki-s2",
+      "secret-invasion",
+      "cap-brave-new-world"
+    ],
+    "synopsis": "Scott Lang, Hope, Cassie, Hank y Janet son absorbidos hacia el Reino Cuántico, donde descubren un imperio gobernado por Kang el Conquistador.",
+    "note": "Inaugura la Fase 5 en 2026 explorando las profundidades del Reino Cuántico.",
+    "mcuImpact": "Presenta a Cassie Lang como heroína y muestra el Consejo de variantes de Kang junto a un adelanto de Loki T2.",
+    "keyCharacters": [
+      "Scott Lang",
+      "Hope van Dyne",
+      "Cassie Lang",
+      "Janet van Dyne",
+      "Kang"
+    ],
+    "mediaSource": {
+      "imdbQuery": "Ant-Man and the Wasp Quantumania 2023",
+      "imdbId": "tt10954600",
+      "wikiSlug": "Ant-Man_and_the_Wasp:_Quantumania"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
+    },
+    "ratings": {
+      "imdb": 6,
+      "rt": 46,
+      "metacritic": 48
+    },
+    "rentOn": {
+      "note": "Precios orientativos de alquiler y compra digital en España (HD/4K)",
+      "offers": [
+        {
+          "store": "Apple TV",
+          "color": "#111827",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://tv.apple.com/es/search?term=Ant-Man%20y%20la%20Avispa%3A%20Quantumania"
+        },
+        {
+          "store": "Prime Video",
+          "color": "#0078b8",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.primevideo.com/search?phrase=Ant-Man%20y%20la%20Avispa%3A%20Quantumania"
+        },
+        {
+          "store": "Google TV",
+          "color": "#0f766e",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://play.google.com/store/search?q=Ant-Man%20y%20la%20Avispa%3A%20Quantumania&c=movies"
+        },
+        {
+          "store": "Rakuten TV",
+          "color": "#b45309",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.rakuten.tv/es/search?q=Ant-Man%20y%20la%20Avispa%3A%20Quantumania"
+        }
+      ]
+    }
+  },
+  {
+    "id": "gotg-3",
+    "order": 54,
+    "title": "Guardianes de la Galaxia Vol. 3",
+    "original": "Guardians of the Galaxy Vol. 3",
+    "type": "movie",
+    "importance": "imprescindible",
+    "episodes": null,
+    "runtimeMin": 150,
+    "chronoYear": "2026",
+    "releaseYear": 2023,
+    "phase": "Fase 5",
+    "saga": "Saga del Multiverso",
+    "universe": "Tierra-616",
+    "branch": "cosmic",
+    "col": 22,
+    "row": 2,
+    "palette": [
+      "#1e3a8a",
+      "#c026d3",
+      "#090d16"
+    ],
+    "poster": "/posters/gotg-3.webp",
+    "prev": [
+      "gotg-holiday-special"
+    ],
+    "next": [
+      "the-marvels"
+    ],
+    "synopsis": "Establecidos en Sapiencial, los Guardianes emprenden una misión desesperada para salvar la vida de Rocket enfrentándose a su creador, el Alto Evolucionador.",
+    "note": "Acontece en 2026 poco después del Especial Felices Fiestas y cierra la trilogía clásica del equipo.",
+    "mcuImpact": "Forma la nueva alineación de Guardianes liderada por Rocket y suma a Adam Warlock al frente cósmico.",
+    "keyCharacters": [
+      "Rocket",
+      "Peter Quill",
+      "Nebula",
+      "Adam Warlock",
+      "Alto Evolucionador"
+    ],
+    "mediaSource": {
+      "imdbQuery": "Guardians of the Galaxy Vol 3 2023",
+      "imdbId": "tt6791350",
+      "wikiSlug": "Guardians_of_the_Galaxy_Vol._3"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
+    },
+    "ratings": {
+      "imdb": 7.9,
+      "rt": 82,
+      "metacritic": 64
+    },
+    "rentOn": {
+      "note": "Precios orientativos de alquiler y compra digital en España (HD/4K)",
+      "offers": [
+        {
+          "store": "Apple TV",
+          "color": "#111827",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://tv.apple.com/es/search?term=Guardianes%20de%20la%20Galaxia%20Vol.%203"
+        },
+        {
+          "store": "Prime Video",
+          "color": "#0078b8",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.primevideo.com/search?phrase=Guardianes%20de%20la%20Galaxia%20Vol.%203"
+        },
+        {
+          "store": "Google TV",
+          "color": "#0f766e",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://play.google.com/store/search?q=Guardianes%20de%20la%20Galaxia%20Vol.%203&c=movies"
+        },
+        {
+          "store": "Rakuten TV",
+          "color": "#b45309",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.rakuten.tv/es/search?q=Guardianes%20de%20la%20Galaxia%20Vol.%203"
+        }
+      ]
+    }
+  },
+  {
+    "id": "loki-s2",
+    "order": 55,
+    "title": "Loki (Temporada 2)",
+    "original": "Loki Season 2",
+    "type": "series",
+    "importance": "imprescindible",
+    "episodes": 6,
+    "runtimeMin": 295,
+    "chronoYear": "Fuera del Tiempo (AVT)",
+    "releaseYear": 2023,
+    "phase": "Fase 5",
+    "saga": "Saga del Multiverso",
+    "universe": "AVT / Multiverso",
+    "branch": "e10005",
+    "col": 22,
+    "row": 3,
+    "palette": [
+      "#065f46",
+      "#10b981",
+      "#090d16"
+    ],
+    "poster": "/posters/loki-s2.webp",
+    "prev": [
+      "loki-s1",
+      "ant-man-quantumania"
+    ],
+    "next": [
+      "deadpool-and-wolverine"
+    ],
+    "synopsis": "Loki sufre saltos temporales incontrolables mientras intenta salvar el Telar del Tiempo y estabilizar el Multiverso junto a Mobius y Ouroboros.",
+    "note": "Retoma en el instante exacto del final de la Temporada 1 y reordena para siempre la estructura del Multiverso.",
+    "mcuImpact": "Loki se convierte en el Dios de las Historias sosteniendo el árbol Yggdrasil de líneas temporales.",
+    "keyCharacters": [
+      "Loki",
+      "Mobius",
+      "Sylvie",
+      "Ouroboros",
+      "Victor Timely"
+    ],
+    "mediaSource": {
+      "tvmazeQuery": "Loki",
+      "tvmazeSeason": 2,
+      "imdbQuery": "Loki 2023",
+      "wikiSlug": "Loki_season_2"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Serie original disponible al completo en suscripción Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
+    },
+    "ratings": {
+      "imdb": 8.2,
+      "rt": 82,
+      "metacritic": 65
+    },
+    "rentOn": {
+      "note": "Exclusiva de suscripción Disney+ (sin alquiler individual en España)",
+      "offers": []
+    }
+  },
+  {
+    "id": "secret-invasion",
+    "order": 56,
+    "title": "Invasión Secreta",
+    "original": "Secret Invasion",
+    "type": "series",
+    "importance": "imprescindible",
+    "episodes": 6,
+    "runtimeMin": 265,
+    "chronoYear": "Otoño 2026",
+    "releaseYear": 2023,
+    "phase": "Fase 5",
+    "saga": "Saga del Multiverso",
+    "universe": "Tierra-616",
+    "branch": "sacred",
+    "col": 23,
+    "row": -1,
+    "palette": [
+      "#065f46",
+      "#1e293b",
+      "#450a0a"
+    ],
+    "poster": "/posters/secret-invasion.webp",
+    "prev": [
+      "ant-man-quantumania"
+    ],
+    "next": [
+      "the-marvels",
+      "cap-brave-new-world"
+    ],
+    "synopsis": "Nick Fury regresa a la Tierra al descubrir que una facción rebelde de Skrulls se ha infiltrado en los niveles más altos de los gobiernos mundiales.",
+    "note": "Tiene lugar en 2026, justo antes de que Fury comande la estación espacial S.A.B.E.R. en The Marvels.",
+    "mcuImpact": "Cambia la relación entre la humanidad y los alienígenas, dejando un clima de desconfianza política mundial.",
+    "keyCharacters": [
+      "Nick Fury",
+      "Talos",
+      "Gravik",
+      "G'iah",
+      "Sonya Falsworth"
+    ],
+    "mediaSource": {
+      "tvmazeQuery": "Secret Invasion",
+      "imdbQuery": "Secret Invasion 2023",
+      "wikiSlug": "Secret_Invasion_(miniseries)"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Serie original disponible al completo en suscripción Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
+    },
+    "ratings": {
+      "imdb": 5.9,
+      "rt": 53,
+      "metacritic": 63
+    },
+    "rentOn": {
+      "note": "Exclusiva de suscripción Disney+ (sin alquiler individual en España)",
+      "offers": []
+    }
+  },
+  {
+    "id": "the-marvels",
+    "order": 57,
+    "title": "The Marvels",
+    "original": "The Marvels",
+    "type": "movie",
+    "importance": "imprescindible",
+    "episodes": null,
+    "runtimeMin": 105,
+    "chronoYear": "2026",
+    "releaseYear": 2023,
+    "phase": "Fase 5",
+    "saga": "Saga del Multiverso",
+    "universe": "Tierra-616",
+    "branch": "cosmic",
+    "col": 23,
+    "row": 2,
+    "palette": [
+      "#1d4ed8",
+      "#9333ea",
+      "#b91c1c"
+    ],
+    "poster": "/posters/the-marvels.webp",
+    "prev": [
+      "wandavision",
+      "ms-marvel",
+      "gotg-3",
+      "secret-invasion"
+    ],
+    "next": [
+      "avengers-doomsday"
+    ],
+    "synopsis": "Cuando sus poderes cósmicos quedan entrelazados, Carol Danvers, Monica Rambeau y Kamala Khan deben luchar juntas contra la guerrera Kree Dar-Benn.",
+    "note": "Cruza los caminos de Bruja Escarlata y Visión, Ms. Marvel e Invasión Secreta en 2026.",
+    "mcuImpact": "Deja a Monica Rambeau atrapada en un universo con los X-Men y activa el reclutamiento de jóvenes héroes.",
+    "keyCharacters": [
+      "Carol Danvers",
+      "Monica Rambeau",
+      "Kamala Khan",
+      "Nick Fury",
+      "Dar-Benn"
+    ],
+    "mediaSource": {
+      "imdbQuery": "The Marvels 2023",
+      "imdbId": "tt10676048",
+      "wikiSlug": "The_Marvels"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
+    },
+    "ratings": {
+      "imdb": 5.5,
+      "rt": 62,
+      "metacritic": 50
+    },
+    "rentOn": {
+      "note": "Precios orientativos de alquiler y compra digital en España (HD/4K)",
+      "offers": [
+        {
+          "store": "Apple TV",
+          "color": "#111827",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://tv.apple.com/es/search?term=The%20Marvels"
+        },
+        {
+          "store": "Prime Video",
+          "color": "#0078b8",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.primevideo.com/search?phrase=The%20Marvels"
+        },
+        {
+          "store": "Google TV",
+          "color": "#0f766e",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://play.google.com/store/search?q=The%20Marvels&c=movies"
+        },
+        {
+          "store": "Rakuten TV",
+          "color": "#b45309",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.rakuten.tv/es/search?q=The%20Marvels"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ironheart",
+    "order": 58,
+    "title": "Ironheart",
+    "original": "Ironheart",
+    "type": "series",
+    "importance": "imprescindible",
+    "episodes": 6,
+    "runtimeMin": 280,
+    "chronoYear": "2026",
+    "releaseYear": 2025,
+    "phase": "Fase 5",
+    "saga": "Saga del Multiverso",
+    "universe": "Tierra-616",
+    "branch": "sacred",
+    "col": 24,
+    "row": 0,
+    "palette": [
+      "#b91c1c",
+      "#d97706",
+      "#0f172a"
+    ],
+    "poster": "/posters/ironheart.webp",
+    "prev": [
+      "black-panther-wakanda-forever"
+    ],
+    "next": [
+      "cap-brave-new-world"
+    ],
+    "synopsis": "Tras su paso por Wakanda, la joven genio Riri Williams regresa a Chicago dispuesta a construir la armadura más avanzada mientras choca con la magia oscura de The Hood.",
+    "note": "Continúa directamente la historia de Riri Williams tras su debut en Black Panther: Wakanda Forever.",
+    "mcuImpact": "Une el legado tecnológico de Iron Man con las fuerzas místicas y demoníacas que se expanden en la saga.",
+    "keyCharacters": [
+      "Riri Williams",
+      "Parker Robbins",
+      "Natalie Washington",
+      "Zeke Stane"
+    ],
+    "mediaSource": {
+      "tvmazeQuery": "Ironheart",
+      "imdbQuery": "Ironheart 2025",
+      "wikiSlug": "Ironheart_(miniseries)"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Serie original disponible al completo en suscripción Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
+    },
+    "ratings": {
+      "imdb": 5.6,
+      "rt": 68,
+      "metacritic": 58
+    },
+    "rentOn": {
+      "note": "Exclusiva de suscripción Disney+ (sin alquiler individual en España)",
+      "offers": []
+    }
+  },
+  {
+    "id": "agatha-all-along",
+    "order": 59,
+    "title": "Agatha, ¿quién si no?",
+    "original": "Agatha All Along",
+    "type": "series",
+    "importance": "imprescindible",
+    "episodes": 9,
+    "runtimeMin": 375,
+    "chronoYear": "Otoño 2026",
+    "releaseYear": 2024,
+    "phase": "Fase 5",
+    "saga": "Saga del Multiverso",
+    "universe": "Tierra-616",
+    "branch": "sacred",
+    "col": 24,
+    "row": -1,
+    "palette": [
+      "#581c87",
+      "#065f46",
+      "#090d16"
+    ],
+    "poster": "/posters/agatha-all-along.webp",
+    "prev": [
+      "wandavision"
+    ],
+    "next": [
+      "vision-quest"
+    ],
+    "synopsis": "Liberada del hechizo de Wanda, la bruja Agatha Harkness reúne un aquelarre para recorrer la peligrosa Senda de las Brujas y recuperar su poder.",
+    "note": "Se sitúa tres años después de los acontecimientos de Bruja Escarlata y Visión en Westview.",
+    "mcuImpact": "Introduce a Billy Maximoff (Wiccan), confirma la presencia de la Muerte y enlaza directamente con VisionQuest.",
+    "keyCharacters": [
+      "Agatha Harkness",
+      "Billy Maximoff",
+      "Rio Vidal",
+      "Jennifer Kale",
+      "Lilia Calderu"
+    ],
+    "mediaSource": {
+      "tvmazeQuery": "Agatha All Along",
+      "imdbQuery": "Agatha All Along 2024",
+      "wikiSlug": "Agatha_All_Along_(miniseries)"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Serie original disponible al completo en suscripción Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
+    },
+    "ratings": {
+      "imdb": 7.2,
+      "rt": 84,
+      "metacritic": 66
+    },
+    "rentOn": {
+      "note": "Exclusiva de suscripción Disney+ (sin alquiler individual en España)",
+      "offers": []
+    }
+  },
+  {
+    "id": "daredevil-born-again",
+    "order": 60,
+    "title": "Daredevil: Born Again (T1–T2)",
+    "original": "Daredevil: Born Again",
+    "type": "series",
+    "importance": "imprescindible",
+    "episodes": 17,
+    "runtimeMin": 780,
+    "chronoYear": "2026–2027",
+    "releaseYear": "2025–2026",
+    "phase": "Fase 5",
+    "saga": "Saga del Multiverso",
+    "universe": "Tierra-616",
+    "branch": "street",
+    "col": 24,
+    "row": 1,
+    "palette": [
+      "#991b1b",
+      "#18181b",
+      "#450a0a"
+    ],
+    "poster": "/posters/daredevil-born-again.webp",
+    "prev": [
+      "daredevil-classic",
+      "echo"
+    ],
+    "next": [
+      "spider-man-brand-new-day"
+    ],
+    "synopsis": "Matt Murdock lucha por la justicia en los tribunales mientras Wilson Fisk asciende al poder como alcalde de Nueva York e inicia una cruzada contra los vigilantes.",
+    "note": "Continúa el arco callejero tras Echo y reconfigura la situación de los vigilantes en Nueva York.",
+    "mcuImpact": "Prepara el escenario urbano hostil de Nueva York donde tendrá lugar Spider-Man: Brand New Day.",
+    "keyCharacters": [
+      "Matt Murdock",
+      "Wilson Fisk",
+      "Frank Castle",
+      "Karen Page",
+      "Bullseye"
+    ],
+    "mediaSource": {
+      "tvmazeQuery": "Daredevil: Born Again",
+      "imdbQuery": "Daredevil Born Again 2025",
+      "wikiSlug": "Daredevil:_Born_Again"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Serie original disponible al completo en suscripción Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
+    },
+    "ratings": {
+      "imdb": 8.2,
+      "rt": 87,
+      "metacritic": 69
+    },
+    "rentOn": {
+      "note": "Exclusiva de suscripción Disney+ (sin alquiler individual en España)",
+      "offers": []
+    }
+  },
+  {
+    "id": "deadpool-and-wolverine",
+    "order": 62,
+    "title": "Deadpool y Lobezno",
+    "original": "Deadpool & Wolverine",
+    "type": "movie",
+    "importance": "imprescindible",
+    "episodes": null,
+    "runtimeMin": 128,
+    "chronoYear": "2024 (Tierra-10005 / AVT)",
+    "releaseYear": 2024,
+    "phase": "Fase 5",
+    "saga": "Saga del Multiverso",
+    "universe": "Tierra-10005",
+    "branch": "e10005",
+    "col": 24,
+    "row": 3,
+    "palette": [
+      "#b91c1c",
+      "#eab308",
+      "#18181b"
+    ],
+    "poster": "/posters/deadpool-and-wolverine.webp",
+    "prev": [
+      "loki-s2",
+      "logan-2017"
+    ],
+    "next": [
+      "avengers-doomsday"
+    ],
+    "synopsis": "La Autoridad de Variación Temporal saca a Wade Wilson de su retiro y lo obliga a reclutar a una variante de Lobezno para salvar su universo.",
+    "note": "Ambientada en Tierra-10005 y El Vacío tras la reorganización de la AVT al final de Loki T2.",
+    "mcuImpact": "Integra oficialmente el legado mutante y presenta el concepto de los seres ancla en la convergencia multiversal.",
+    "keyCharacters": [
+      "Wade Wilson",
+      "Logan",
+      "Cassandra Nova",
+      "Paradox",
+      "X-23"
+    ],
+    "mediaSource": {
+      "imdbQuery": "Deadpool Wolverine 2024",
+      "imdbId": "tt6263850",
+      "wikiSlug": "Deadpool_%26_Wolverine"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
+    },
+    "ratings": {
+      "imdb": 7.6,
+      "rt": 78,
+      "metacritic": 56
+    },
+    "rentOn": {
+      "note": "Precios orientativos de alquiler y compra digital en España (HD/4K)",
+      "offers": [
+        {
+          "store": "Apple TV",
+          "color": "#111827",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://tv.apple.com/es/search?term=Deadpool%20y%20Lobezno"
+        },
+        {
+          "store": "Prime Video",
+          "color": "#0078b8",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.primevideo.com/search?phrase=Deadpool%20y%20Lobezno"
+        },
+        {
+          "store": "Google TV",
+          "color": "#0f766e",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://play.google.com/store/search?q=Deadpool%20y%20Lobezno&c=movies"
+        },
+        {
+          "store": "Rakuten TV",
+          "color": "#b45309",
+          "rent": "3,99 €",
+          "buy": "11,99 €",
+          "url": "https://www.rakuten.tv/es/search?q=Deadpool%20y%20Lobezno"
+        }
+      ]
+    }
+  },
+  {
+    "id": "cap-brave-new-world",
+    "order": 63,
+    "title": "Capitán América: Brave New World",
+    "original": "Captain America: Brave New World",
+    "type": "movie",
+    "importance": "imprescindible",
+    "episodes": null,
+    "runtimeMin": 118,
+    "chronoYear": "2026–2027",
+    "releaseYear": 2025,
+    "phase": "Fase 5",
+    "saga": "Saga del Multiverso",
+    "universe": "Tierra-616",
+    "branch": "sacred",
+    "col": 25,
+    "row": 0,
+    "palette": [
+      "#1e3a8a",
+      "#dc2626",
+      "#0f172a"
+    ],
+    "poster": "/posters/cap-brave-new-world.webp",
+    "prev": [
+      "falcon-winter-soldier",
+      "eternals",
+      "ant-man-quantumania",
+      "secret-invasion",
+      "ironheart"
+    ],
+    "next": [
+      "thunderbolts"
+    ],
+    "synopsis": "Sam Wilson asume plenamente el escudo del Capitán América y se ve envuelto en un complot internacional en torno al presidente Thaddeus Ross y la Isla Celestial.",
+    "note": "Recoge las consecuencias políticas de Falcon y el Soldado de Invierno y el adamantium extraído de Tiamut.",
+    "mcuImpact": "Establece el tratado global del adamantium y motiva a Sam Wilson a reunir de nuevo a los Vengadores.",
+    "keyCharacters": [
+      "Sam Wilson",
+      "Thaddeus Ross",
+      "Joaquín Torres",
+      "Samuel Sterns",
+      "Isaiah Bradley"
+    ],
+    "mediaSource": {
+      "imdbQuery": "Captain America Brave New World 2025",
+      "imdbId": "tt14513804",
+      "wikiSlug": "Captain_America:_Brave_New_World"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
+    },
+    "ratings": {
+      "imdb": 5.8,
+      "rt": 48,
+      "metacritic": 42
+    },
+    "rentOn": {
+      "note": "Precios orientativos de alquiler y compra digital en España (HD/4K)",
+      "offers": [
+        {
+          "store": "Apple TV",
+          "color": "#111827",
+          "rent": "4,99 €",
+          "buy": "14,99 €",
+          "url": "https://tv.apple.com/es/search?term=Capit%C3%A1n%20Am%C3%A9rica%3A%20Brave%20New%20World"
+        },
+        {
+          "store": "Prime Video",
+          "color": "#0078b8",
+          "rent": "4,99 €",
+          "buy": "14,99 €",
+          "url": "https://www.primevideo.com/search?phrase=Capit%C3%A1n%20Am%C3%A9rica%3A%20Brave%20New%20World"
+        },
+        {
+          "store": "Google TV",
+          "color": "#0f766e",
+          "rent": "4,99 €",
+          "buy": "14,99 €",
+          "url": "https://play.google.com/store/search?q=Capit%C3%A1n%20Am%C3%A9rica%3A%20Brave%20New%20World&c=movies"
+        },
+        {
+          "store": "Rakuten TV",
+          "color": "#b45309",
+          "rent": "4,99 €",
+          "buy": "14,99 €",
+          "url": "https://www.rakuten.tv/es/search?q=Capit%C3%A1n%20Am%C3%A9rica%3A%20Brave%20New%20World"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thunderbolts",
+    "order": 64,
+    "title": "Thunderbolts*",
+    "original": "Thunderbolts*",
+    "type": "movie",
+    "importance": "imprescindible",
+    "episodes": null,
+    "runtimeMin": 127,
+    "chronoYear": "2027",
+    "releaseYear": 2025,
+    "phase": "Fase 5",
+    "saga": "Saga del Multiverso",
+    "universe": "Tierra-616",
+    "branch": "sacred",
+    "col": 26,
+    "row": 0,
+    "palette": [
+      "#334155",
+      "#ca8a04",
+      "#090d16"
+    ],
+    "poster": "/posters/thunderbolts.webp",
+    "prev": [
+      "falcon-winter-soldier",
+      "hawkeye",
+      "cap-brave-new-world"
+    ],
+    "next": [
+      "avengers-doomsday"
+    ],
+    "synopsis": "Un grupo de antihéroes y exagentes con pasados turbulentos es reunido por Valentina Allegra de Fontaine para una misión encubierta que pone a prueba su redención.",
+    "note": "Cierra la Fase 5 en 2027 cruzando personajes de Viuda Negra, Falcon y el Soldado de Invierno y Ant-Man y la Avispa.",
+    "mcuImpact": "Consolida un nuevo equipo de héroes en la antigua Torre de los Vengadores y conecta con la llegada de los 4F.",
+    "keyCharacters": [
+      "Yelena Belova",
+      "Bucky Barnes",
+      "Red Guardian",
+      "John Walker",
+      "Sentry"
+    ],
+    "mediaSource": {
+      "imdbQuery": "Thunderbolts 2025",
+      "imdbId": "tt20969586",
+      "wikiSlug": "Thunderbolts*"
+    },
+    "watchOn": {
+      "platform": "Disney+",
+      "badge": "Disney+",
+      "color": "#0063e5",
+      "availability": "streaming",
+      "note": "Disponible en streaming en el catálogo de Marvel en Disney+",
+      "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
+    },
+    "ratings": {
+      "imdb": 7.4,
+      "rt": 88,
+      "metacritic": 68
+    },
+    "rentOn": {
+      "note": "Precios orientativos de alquiler y compra digital en España (HD/4K)",
+      "offers": [
+        {
+          "store": "Apple TV",
+          "color": "#111827",
+          "rent": "4,99 €",
+          "buy": "14,99 €",
+          "url": "https://tv.apple.com/es/search?term=Thunderbolts*"
+        },
+        {
+          "store": "Prime Video",
+          "color": "#0078b8",
+          "rent": "4,99 €",
+          "buy": "14,99 €",
+          "url": "https://www.primevideo.com/search?phrase=Thunderbolts*"
+        },
+        {
+          "store": "Google TV",
+          "color": "#0f766e",
+          "rent": "4,99 €",
+          "buy": "14,99 €",
+          "url": "https://play.google.com/store/search?q=Thunderbolts*&c=movies"
+        },
+        {
+          "store": "Rakuten TV",
+          "color": "#b45309",
+          "rent": "4,99 €",
+          "buy": "14,99 €",
+          "url": "https://www.rakuten.tv/es/search?q=Thunderbolts*"
+        }
+      ]
+    }
+  }
+]

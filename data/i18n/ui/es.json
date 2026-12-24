@@ -1,0 +1,357 @@
+{
+  "meta": {
+    "pageTitle": "WatchOrder · Guía de Cronología",
+    "splashSubtitle": "Guía cronológica interactiva",
+    "loading": "Cargando WatchOrder",
+    "errorTitle": "Error al cargar datos",
+    "pageDescription": "Descubre qué películas y series ver en orden cronológico y de estreno rumbo a Avengers: Doomsday y Secret Wars. Árbol interactivo, ruta de imprescindibles, puntuaciones, dónde verlas y seguimiento con amigos."
+  },
+  "tabs": {
+    "tree": "Árbol",
+    "catalog": "Catálogo",
+    "progress": "Progreso",
+    "settings": "Ajustes",
+    "search": "Buscar"
+  },
+  "topbar": {
+    "essential": "Imprescindibles",
+    "filters": "Filtros",
+    "searchAria": "Buscar",
+    "profileAria": "Perfil y ajustes",
+    "filtersAria": "Abrir filtros",
+    "topNavAria": "Navegación superior flotante",
+    "mainNavAria": "Navegación principal"
+  },
+  "langBanner": {
+    "detectedTitle": "Idioma del sistema: {lang}",
+    "keepBtn": "Usar este",
+    "switchBtn": "Cambiar",
+    "dismissAria": "Cerrar aviso de idioma"
+  },
+  "tree": {
+    "swapToLinear": "Animar a línea recta",
+    "swapToTree": "Animar a árbol",
+    "swapAria": "Cambiar disposición",
+    "lanes": {
+      "e828": "Tierra-828 · Los Cuatro Fantásticos (1964)",
+      "mystic": "Mística, Magia, Ant-Man y Legado SHIELD",
+      "sacred": "Sagrada Línea Temporal · Tronco Vengadores",
+      "street": "Rama Callejera · Spider-Man y Daredevil",
+      "cosmic": "Rama Cósmica · Guardianes y The Marvels",
+      "e10005": "Tierra-10005 y AVT · X-Men, Loki y Deadpool",
+      "xmen": "Mutantes · Futuro y Convergencia"
+    },
+    "milestones": {
+      "start": "Inicio de la Cronología",
+      "expansion": "Expansión del UCM",
+      "multiverse": "Endgame y el Multiverso",
+      "doomsday": "Camino a Doomsday"
+    }
+  },
+  "catalog": {
+    "nextUp": "Siguiente",
+    "markWatched": "Marcar como vista",
+    "watched": "Vista",
+    "fullDetails": "Ver ficha completa",
+    "locateInTree": "Ubicar en el Árbol",
+    "visualGuide": "Guía visual",
+    "entriesCount": "{count} entregas",
+    "sortChrono": "Cronológico (1 → {total})",
+    "sortRelease": "Estreno",
+    "noMatches": "No hay entregas que coincidan con tus filtros actuales.",
+    "seenOf": "{done} / {total} vistas",
+    "markPhase": "Marcar fase vista",
+    "unmarkPhase": "Desmarcar fase",
+    "releaseOrderHeading": "Orden de estreno"
+  },
+  "filters": {
+    "title": "Filtros de visionado",
+    "showing": "Mostrando {match} de {total} entregas",
+    "closeAria": "Cerrar filtros",
+    "route": "Ruta",
+    "onlyEssential": "Solo Imprescindibles",
+    "allMcu": "Todo el catálogo",
+    "format": "Formato",
+    "all": "Todos",
+    "movies": "Películas",
+    "seriesSpecials": "Series y Especiales",
+    "status": "Estado",
+    "allFem": "Todas",
+    "pending": "Pendientes",
+    "watched": "Vistas",
+    "platform": "Plataforma",
+    "disneyPlus": "Disney+",
+    "sonyMixed": "Sony / Varias",
+    "cinema2026": "En cines",
+    "allSagas": "Todas las Sagas",
+    "allPhases": "Todas las Fases",
+    "reset": "Restablecer filtros",
+    "showCount": "Ver {count} entregas"
+  },
+  "phases": {
+    "Fase 1": "Fase 1",
+    "Fase 2": "Fase 2",
+    "Fase 3": "Fase 3",
+    "Fase 4": "Fase 4",
+    "Fase 5": "Fase 5",
+    "Fase 6": "Fase 6",
+    "Línea X-Men (Tierra-10005)": "Línea X-Men (Tierra-10005)"
+  },
+  "sagas": {
+    "Saga del Infinito": "Saga del Infinito",
+    "Saga del Multiverso": "Saga del Multiverso",
+    "Multiverso Mutante (Tierra-10005)": "Multiverso Mutante (Tierra-10005)"
+  },
+  "types": {
+    "movie": "Película",
+    "series": "Serie",
+    "special": "Especial"
+  },
+  "importance": {
+    "imprescindible": "Imprescindible",
+    "recomendada": "Recomendada",
+    "opcional": "Opcional"
+  },
+  "search": {
+    "ariaLabel": "Buscar en WatchOrder",
+    "placeholder": "Buscar película, serie, héroe o año...",
+    "clear": "Limpiar",
+    "close": "Cerrar búsqueda",
+    "noResults": "Sin resultados para «{query}»"
+  },
+  "drawer": {
+    "ofTotal": "#{num} de {total}",
+    "closeAria": "Cerrar ficha",
+    "episodesShort": "{count} ep.",
+    "markWatched": "Marcar como vista",
+    "watchedCheck": "Vista ✓",
+    "showInTree": "Ver en el Árbol",
+    "globalAverage": "Media global",
+    "yourRating": "Tu puntuación",
+    "unrated": "Sin puntuar",
+    "favoriteAdd": "Marcar como favorita",
+    "favoriteRemove": "Quitar de favoritas",
+    "notePlaceholder": "Escribe tu reseña, escena favorita o teoría...",
+    "whereToWatch": "¿Dónde verla?",
+    "open": "Abrir",
+    "rentOrBuy": "Alquilar o comprar",
+    "rentShort": "Alq.",
+    "buyShort": "Compra",
+    "episodes": "Episodios",
+    "markAll": "Todos",
+    "unmarkAll": "Desmarcar",
+    "loadingEpisodes": "Cargando episodios y carátulas...",
+    "season": "Temporada {num}",
+    "whyHere": "Por qué va aquí",
+    "mcuImpact": "Qué aporta al multiverso",
+    "spoilers": "Spoilers",
+    "synopsis": "Sinopsis",
+    "keyCharacters": "Personajes clave",
+    "precededBy": "Precedida por",
+    "connectsTo": "Conecta con",
+    "rateEpisodeAria": "Puntuar episodio",
+    "starsAria": "{val} estrellas",
+    "upcomingRatings": "Próximo estreno · Puntuaciones disponibles tras su lanzamiento",
+    "chronoYearLabel": "Año",
+    "releaseYearLabel": "Estreno"
+  },
+  "chart": {
+    "heading": "Gráfica de puntuaciones por episodio",
+    "yourRatings": "Tus notas",
+    "publicRatings": "Público",
+    "yAxis": "PUNTUACIÓN",
+    "xAxis": "POR EPISODIO",
+    "avgPrefix": "MEDIA",
+    "noScore": "Sin nota",
+    "emptyUser": "Puntúa un episodio arriba para iluminar esta temporada",
+    "emptyPublic": "Sin puntuaciones públicas registradas todavía",
+    "seasonOf": "Temporada {cur} de {total}",
+    "prevSeason": "Temporada anterior",
+    "nextSeason": "Siguiente temporada"
+  },
+  "profile": {
+    "back": "Volver",
+    "settingsAria": "Ajustes del perfil",
+    "removeFriendAria": "Eliminar a {name}",
+    "level": "Nivel {level}",
+    "yourCode": "Tu código: {tag}",
+    "copied": "¡Copiado!",
+    "copyLink": "Copiar enlace",
+    "linkCopied": "¡Enlace copiado!",
+    "copyCode": "Copiar código",
+    "codeCopied": "¡Código copiado!",
+    "series": "Series",
+    "movies": "Películas",
+    "totalTime": "Tiempo total",
+    "friends": "Amigos",
+    "favorites": "Favoritas",
+    "rated": "Puntuadas",
+    "inCommon": "En común",
+    "missingForYou": "Te faltan",
+    "totalWatched": "Total vistas",
+    "filterAll": "Todas ({count})",
+    "filterCommon": "En común ({count})",
+    "filterMissing": "Te faltan ({count})",
+    "shelfFavorites": "Películas y series favoritas",
+    "shelfMyMovies": "Películas vistas",
+    "shelfFriendMovies": "Películas de {name}",
+    "shelfMySeries": "Mis series y especiales",
+    "shelfFriendSeries": "Series de {name}",
+    "seeAll": "Ver todas ({count})",
+    "seeLess": "Ver menos",
+    "emptySelf": "Marca películas o series como vistas para empezar a llenar tu estantería.",
+    "emptyFriend": "No hay títulos en este filtro todavía.",
+    "ranks": [
+      "Recluta S.H.I.E.L.D.",
+      "Agente Vengador",
+      "Vigilante del Multiverso",
+      "Hechicero Supremo",
+      "Dios de las Historias"
+    ]
+  },
+  "progress": {
+    "friendsTitle": "Amigos ({count})",
+    "friendsDesc": "Añade a tus amigos con su código o enlace y pulsa sobre su tarjeta para entrar a su perfil completo con sus películas y series vistas.",
+    "friendPlaceholder": "Pega el código o enlace de tu amigo...",
+    "addFriend": "Añadir amigo",
+    "friendInvalidShort": "No encontramos ese código corto. Comprueba que esté bien escrito (p. ej. LOKI-4829) o pide el enlace directo.",
+    "friendInvalid": "Código no válido. Pide a tu amigo su enlace o código (p. ej. LOKI-4829, WO1: o UCM2:).",
+    "friendAdded": "¡{name} añadido! Pulsa sobre su tarjeta para ver su perfil.",
+    "noFriends": "Aún no has añadido amigos. Pulsa Copiar enlace arriba para compartir el tuyo.",
+    "viewProfile": "Ver perfil",
+    "seenShort": "{done} / {total} vistas ({pct}%)",
+    "inCommonShort": "{count} en común",
+    "total": "Total",
+    "moviesSeriesSpecials": "Películas, series y especiales",
+    "movies": "Películas",
+    "seriesAndSpecials": "Series y Especiales",
+    "watchedTimeSuffix": "vistas",
+    "essentialRoute": "Ruta Imprescindible",
+    "roadToDoomsday": "Camino directo a Doomsday",
+    "progressByPhase": "Progreso por Fase",
+    "marathonTime": "Tiempo Total de Maratón",
+    "timeWatched": "Tiempo visto",
+    "timeRemaining": "Tiempo restante",
+    "achievements": "Logros del Maratón",
+    "badges": {
+      "iniciativa": {
+        "title": "Iniciativa Vengadores",
+        "desc": "Completa tus primeras 5 entregas"
+      },
+      "fase-1": {
+        "title": "Vengador Original",
+        "desc": "Termina toda la Fase 1"
+      },
+      "gemas": {
+        "title": "Guardián del Infinito",
+        "desc": "Completa la Saga del Infinito"
+      },
+      "series-fan": {
+        "title": "Fan de las Series",
+        "desc": "Mira al menos 8 series o especiales"
+      },
+      "avt": {
+        "title": "Agente de la AVT",
+        "desc": "Completa Loki T1 y T2"
+      },
+      "doomsday": {
+        "title": "Listo para Doomsday",
+        "desc": "Completa toda la ruta imprescindible"
+      }
+    },
+    "exportJson": "Exportar JSON",
+    "importJson": "Importar JSON",
+    "reset": "Reiniciar",
+    "resetConfirm": "¿Seguro que quieres borrar tu progreso guardado en este navegador?"
+  },
+  "settings": {
+    "title": "Ajustes",
+    "subtitle": "Personaliza tu perfil, idioma, apariencia y copia de seguridad",
+    "yourProfile": "Tu perfil en este dispositivo",
+    "namePlaceholder": "Tu nombre",
+    "handlePlaceholder": "@tuusuario",
+    "codePlaceholder": "LOKI-4829",
+    "regenCodeTitle": "Generar otro código fácil de recordar",
+    "saveProfile": "Guardar perfil",
+    "saved": "Guardado",
+    "chooseHero": "Elige tu héroe y su traje ({count} opciones)",
+    "allGroup": "Todos",
+    "languageSection": "Idioma",
+    "languageDesc": "Detectamos automáticamente el idioma de tu dispositivo y puedes cambiarlo cuando quieras.",
+    "systemDetected": "Detectado",
+    "appearance": "Apariencia",
+    "themes": {
+      "galaxy": {
+        "label": "Galaxia 8K",
+        "desc": "Nebulosa viva con efecto cinemagraph y estrellas"
+      },
+      "light": {
+        "label": "Claro",
+        "desc": "Fondo limpio editorial"
+      },
+      "dark": {
+        "label": "Oscuro",
+        "desc": "Fondo nocturno sobrio"
+      }
+    },
+    "dataBackup": "Datos y copia de seguridad",
+    "disclaimer": "Guía no oficial creada por fans. Cada dispositivo guarda su progreso en local sin interferir con otros dispositivos.",
+    "suggestionsTitle": "Buzón de sugerencias",
+    "suggestionsDesc": "¿Echas en falta alguna mejora, idioma o corrección? Escríbeme directamente por correo.",
+    "suggestionsGmailBtn": "Enviar sugerencia por Gmail",
+    "suggestionsMailBtn": "Otra app de correo"
+  },
+  "ads": {
+    "badge": "Anuncio",
+    "catalogBreakTitle": "Espacio patrocinado discreto",
+    "catalogBreakSub": "Banner adaptativo integrado entre sagas (0 ventanas emergentes)",
+    "progressFooterTitle": "Espacio de anuncio no intrusivo",
+    "progressFooterSub": "Banner horizontal fijo al final del panel de progreso",
+    "drawerFooterTitle": "Patrocinador integrado",
+    "drawerFooterSub": "Hueco discreto al final de la ficha"
+  },
+  "auth": {
+    "title": "Cuenta en la nube",
+    "descGuest": "Guarda tus películas vistas, puntuaciones, amigos y preferencias en todos tus dispositivos.",
+    "descSignedIn": "Tu progreso y ajustes se sincronizan automáticamente en la nube.",
+    "tabLogin": "Iniciar sesión",
+    "tabRegister": "Crear cuenta",
+    "usernamePlaceholder": "usuario (3–24 letras/números)",
+    "passwordPlaceholder": "Contraseña (mín. 6)",
+    "loginBtn": "Entrar",
+    "registerBtn": "Crear cuenta",
+    "logoutBtn": "Cerrar sesión",
+    "syncedBadge": "Sincronizada · @{user}",
+    "errorTaken": "Ese usuario ya existe. Prueba otro o inicia sesión.",
+    "errorInvalid": "Usuario o contraseña incorrectos.",
+    "errorShortPass": "La contraseña debe tener al menos 6 caracteres.",
+    "errorUsername": "Usuario inválido (3–24 caracteres: letras, números, punto o guion).",
+    "errorNetwork": "Error de conexión. Inténtalo de nuevo.",
+    "successLogin": "¡Sesión iniciada! Progreso recuperado.",
+    "successRegister": "¡Cuenta creada y sincronizada!"
+  },
+  "universes": {
+    "Tierra-616": "Tierra-616",
+    "AVT / Multiverso": "AVT / Multiverso",
+    "Tierra-10005": "Tierra-10005",
+    "Tierra-828": "Tierra-828",
+    "Convergencia Multiversal": "Convergencia Multiversal"
+  },
+  "watchNotes": {
+    "Disponible en streaming en el catálogo de Marvel en Disney+": "Disponible en streaming en Disney+",
+    "Serie original disponible al completo en suscripción Disney+": "Serie original disponible completa en Disney+",
+    "Rotación de derechos Sony Pictures: disponible en Disney+, Prime Video, Netflix o alquiler digital según país": "Derechos Sony Pictures: Disney+, Prime Video, Netflix o alquiler según país",
+    "Estreno en cines en 2026 (Sony Pictures) y posterior llegada a plataformas digitales": "Estreno en cines 2026 y luego en digital",
+    "Gran estreno mundial en cines en diciembre de 2026 y después en exclusiva en Disney+": "Estreno mundial en cines (dic. 2026) y después en Disney+",
+    "Disponible en streaming dentro de la colección X-Men en Disney+": "Disponible en la colección X-Men en Disney+",
+    "Ya estrenada en cines (diciembre 2026) y próximamente en exclusiva en Disney+": "Ya estrenada en cines (diciembre 2026) y próximamente en exclusiva en Disney+"
+  },
+  "rentNotes": {
+    "Precios orientativos de alquiler y compra digital en España (HD/4K)": "Precios orientativos de alquiler y compra digital en España (HD/4K)",
+    "Temporadas disponibles para compra digital además de suscripción en Disney+": "Temporadas disponibles para compra digital y en Disney+",
+    "Exclusiva de suscripción Disney+ (sin alquiler individual en España)": "Exclusiva de Disney+ (sin alquiler individual)",
+    "Alquiler digital disponible tras su estreno en cines": "Alquiler digital disponible tras su estreno en cines",
+    "Alquiler digital disponible tras su paso por cines": "Alquiler digital disponible tras su paso por cines"
+  },
+  "chronoTerms": {}
+}
