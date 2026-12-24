@@ -40,7 +40,9 @@
   "cloudflare": {
     "subdomain": "watchorder",
     "workerScript": "app",
+    "stagingWorkerScript": "staging",
     "liveUrl": "https://app.watchorder.workers.dev/",
+    "stagingUrl": "https://staging.watchorder.workers.dev/",
     "friendsApiUrl": "https://app.watchorder.workers.dev/api/friends",
     "authApiUrl": "https://app.watchorder.workers.dev/api/auth",
     "kvNamespaceTitle": "watchorder-friends",
@@ -48,9 +50,13 @@
   },
   "urls": {
     "currentWebUrl": "https://app.watchorder.workers.dev/",
+    "stagingWebUrl": "https://staging.watchorder.workers.dev/",
     "upstreamWebUrl": "https://flaviovicenterodriguez-maker.github.io/ucm-cronologia/",
     "rootDomainUrl": "https://flaviovicenterodriguez-maker.github.io/",
     "privacyPolicy": "https://app.watchorder.workers.dev/privacy-policy.html",
+    "sitemap": "https://app.watchorder.workers.dev/sitemap.xml",
+    "robotsTxt": "https://app.watchorder.workers.dev/robots.txt",
+    "ogCover": "https://app.watchorder.workers.dev/og-cover.jpg",
     "appAdsTxt": "https://app.watchorder.workers.dev/app-ads.txt",
     "adsTxt": "https://app.watchorder.workers.dev/ads.txt"
   },
@@ -63,11 +69,12 @@
   },
   "assets": {
     "allInAppRasterWebP": true,
-    "postersWebp": 68,
+    "postersWebp": 69,
     "avatarsWebp": 42,
     "portraitsWebp": 101,
     "episodeStillsWebp": 200,
     "galaxyVariants": ["galaxy-4k.webp", "galaxy-mobile.webp"],
+    "ogCover": "og-cover.jpg",
     "splashWebp": "icon-splash.webp"
   }
 }

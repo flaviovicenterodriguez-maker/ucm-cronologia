@@ -406,5 +406,11 @@
     "synopsis": "Dans un futur crépusculaire en 2029, un Wolverine vieillissant veille sur Charles Xavier tout en protégeant Laura, une jeune mutante clonée dotée des mêmes pouvoirs.",
     "note": "La mort de Logan dans ce futur est le déclencheur exact de l'intrigue de l'être d'ancrage dans Deadpool & Wolverine.",
     "mcuImpact": "Introduit Laura (X-23) et scelle le destin de Terre-10005 avant l'intervention de Deadpool et de la TVA."
+  },
+  "avengers-secret-wars": {
+    "title": "Avengers : Secret Wars",
+    "synopsis": "Après l’effondrement des réalités déclenché par Docteur Fatalis, héros et variants de tout le Multivers se battent pour le destin de l’existence sur Battleworld.",
+    "note": "Final épique de la Saga du Multivers et suite directe des événements d’Avengers : Doomsday.",
+    "mcuImpact": "Réunit toutes les lignes temporelles de Terre-616, Terre-828, Terre-10005 et la TVA dans le plus grand événement multiversel."
   }
 }

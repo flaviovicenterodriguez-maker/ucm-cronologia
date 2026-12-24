@@ -200,9 +200,9 @@
       "searchUrl": "https://www.disneyplus.com/es-es/brand/marvel"
     },
     "ratings": {
-      "imdb": null,
-      "rt": null,
-      "metacritic": null
+      "imdb": 7.7,
+      "rt": 88,
+      "metacritic": 64
     },
     "rentOn": {
       "note": "Exclusiva de suscripción Disney+ (sin alquiler individual en España)",
@@ -254,21 +254,50 @@
       "wikiSlug": "Spider-Man:_Brand_New_Day"
     },
     "watchOn": {
-      "platform": "Cines (2026) · Sony",
-      "badge": "Cines 2026",
-      "color": "#e11d2a",
-      "availability": "cinema",
-      "note": "Estreno en cines en 2026 (Sony Pictures) y posterior llegada a plataformas digitales",
+      "platform": "Netflix · Prime Video · Sony",
+      "badge": "Sony / Varias",
+      "color": "#111827",
+      "availability": "mixed",
+      "note": "Rotación de derechos Sony Pictures: disponible en Disney+, Prime Video, Netflix o alquiler digital según país",
       "searchUrl": "https://www.justwatch.com/es/buscar?q=Spider-Man%3A%20Brand%20New%20Day"
     },
     "ratings": {
-      "imdb": null,
-      "rt": null,
-      "metacritic": null
+      "imdb": 7.9,
+      "rt": 90,
+      "metacritic": 66
     },
     "rentOn": {
-      "note": "Alquiler digital disponible tras su estreno en cines",
-      "offers": []
+      "note": "Precios orientativos de alquiler y compra digital en España (HD/4K)",
+      "offers": [
+        {
+          "store": "Apple TV",
+          "color": "#111827",
+          "rent": "4,99 €",
+          "buy": "14,99 €",
+          "url": "https://tv.apple.com/es/search?term=Spider-Man%3A%20Brand%20New%20Day"
+        },
+        {
+          "store": "Prime Video",
+          "color": "#0078b8",
+          "rent": "4,99 €",
+          "buy": "14,99 €",
+          "url": "https://www.primevideo.com/search?phrase=Spider-Man%3A%20Brand%20New%20Day"
+        },
+        {
+          "store": "Google TV",
+          "color": "#0f766e",
+          "rent": "4,99 €",
+          "buy": "14,99 €",
+          "url": "https://play.google.com/store/search?q=Spider-Man%3A%20Brand%20New%20Day&c=movies"
+        },
+        {
+          "store": "Rakuten TV",
+          "color": "#b45309",
+          "rent": "4,99 €",
+          "buy": "14,99 €",
+          "url": "https://www.rakuten.tv/es/search?q=Spider-Man%3A%20Brand%20New%20Day"
+        }
+      ]
     }
   },
   {
@@ -361,7 +390,9 @@
       "spider-man-brand-new-day",
       "x-men-days-of-future-past"
     ],
-    "next": [],
+    "next": [
+      "avengers-secret-wars"
+    ],
     "synopsis": "Las realidades del Multiverso chocan cuando el Doctor Doom emerge como la mayor amenaza existencial, forzando la unión de héroes de múltiples Tierras.",
     "note": "Es el gran evento culminante donde convergen Tierra-616, Tierra-828, Tierra-10005 y el destino de la AVT.",
     "mcuImpact": "Reúne a Vengadores, Thunderbolts*, Cuatro Fantásticos y héroes multiversales frente al Doctor Doom.",
@@ -378,12 +409,74 @@
       "wikiSlug": "Avengers:_Doomsday"
     },
     "watchOn": {
-      "platform": "En Cines (Dic 2026)",
-      "badge": "Cines Dic 2026",
+      "platform": "En cines ahora",
+      "badge": "En cines",
       "color": "#059669",
       "availability": "cinema",
-      "note": "Gran estreno mundial en cines en diciembre de 2026 y después en exclusiva en Disney+",
+      "note": "Ya estrenada en cines (diciembre 2026) y próximamente en exclusiva en Disney+",
       "searchUrl": "https://www.justwatch.com/es/buscar?q=Avengers%3A%20Doomsday"
+    },
+    "ratings": {
+      "imdb": 6.9,
+      "rt": 41,
+      "metacritic": 38
+    },
+    "rentOn": {
+      "note": "Alquiler digital disponible tras su paso por cines",
+      "offers": []
+    }
+  },
+  {
+    "id": "avengers-secret-wars",
+    "order": 69,
+    "title": "Avengers: Secret Wars",
+    "original": "Avengers: Secret Wars",
+    "type": "movie",
+    "importance": "imprescindible",
+    "episodes": null,
+    "runtimeMin": 170,
+    "chronoYear": "2028–2029 (Battleworld)",
+    "releaseYear": 2027,
+    "phase": "Fase 6",
+    "saga": "Saga del Multiverso",
+    "universe": "Convergencia Multiversal",
+    "branch": "convergence",
+    "col": 29,
+    "row": 0,
+    "palette": [
+      "#7c2d12",
+      "#eab308",
+      "#090d16"
+    ],
+    "poster": "/posters/avengers-secret-wars.webp",
+    "prev": [
+      "avengers-doomsday"
+    ],
+    "next": [],
+    "synopsis": "Tras el colapso de las realidades desencadenado por el Doctor Doom, héroes y variantes de todo el Multiverso luchan por el destino definitivo de la existencia en Battleworld.",
+    "note": "Cierre épico de la Saga del Multiverso y continuación directa de los acontecimientos de Avengers: Doomsday.",
+    "mcuImpact": "Culmina todas las líneas temporales de Tierra-616, Tierra-828, Tierra-10005 y la AVT en el mayor evento del multiverso.",
+    "keyCharacters": [
+      "Doctor Doom",
+      "Reed Richards",
+      "Peter Parker",
+      "Sam Wilson",
+      "Thor",
+      "Loki",
+      "Doctor Strange"
+    ],
+    "mediaSource": {
+      "imdbQuery": "Avengers Secret Wars 2027",
+      "imdbId": "tt21361444",
+      "wikiSlug": "Avengers:_Secret_Wars"
+    },
+    "watchOn": {
+      "platform": "Próximo estreno (Dic 2027)",
+      "badge": "Estreno 2027",
+      "color": "#7c3aed",
+      "availability": "cinema",
+      "note": "Próximo estreno mundial en cines en diciembre de 2027 y después en exclusiva en Disney+",
+      "searchUrl": "https://www.justwatch.com/es/buscar?q=Avengers%3A%20Secret%20Wars"
     },
     "ratings": {
       "imdb": null,

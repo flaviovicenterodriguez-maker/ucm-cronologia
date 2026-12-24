@@ -406,5 +406,11 @@
     "synopsis": "In a bleak 2029 future, an aging Wolverine cares for Charles Xavier while protecting Laura, a young mutant cloned with his same powers.",
     "note": "Logan's death in this future is the exact catalyst for the Anchor Being plot in Deadpool & Wolverine.",
     "mcuImpact": "Introduces Laura (X-23) and seals Earth-10005's fate prior to the intervention of Deadpool and the TVA."
+  },
+  "avengers-secret-wars": {
+    "title": "Avengers: Secret Wars",
+    "synopsis": "After the collapse of realities unleashed by Doctor Doom, heroes and variants from across the Multiverse battle for the ultimate fate of existence on Battleworld.",
+    "note": "Epic finale of the Multiverse Saga and direct continuation of the events of Avengers: Doomsday.",
+    "mcuImpact": "Brings together every timeline across Earth-616, Earth-828, Earth-10005, and the TVA in the biggest multiversal event."
   }
 }

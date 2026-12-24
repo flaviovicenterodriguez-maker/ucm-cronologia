@@ -3,7 +3,8 @@
     "pageTitle": "WatchOrder · 視聴順ガイド",
     "splashSubtitle": "インタラクティブ時系列ガイド",
     "loading": "WatchOrderを読み込み中",
-    "errorTitle": "データの読み込みに失敗しました"
+    "errorTitle": "データの読み込みに失敗しました",
+    "pageDescription": "『アベンジャーズ／ドゥームズデイ』や『シークレット・ウォーズ』の前に見るべき映画・ドラマを時系列・公開順で網羅。インタラクティブ・ツリー、必須ルート、評価、フレンド進捗対応。"
   },
   "tabs": {
     "tree": "ツリー",
@@ -25,7 +26,8 @@
     "detectedTitle": "端末の言語: {lang}",
     "keepBtn": "このまま",
     "switchBtn": "変更",
-    "dismissAria": "言語通知を閉じる"
+    "dismissAria": "言語通知を閉じる",
+    "unsupportedTitle": "お使いの言語は未対応のため英語で表示中"
   },
   "tree": {
     "swapToLinear": "直線表示に切替",
@@ -81,7 +83,7 @@
     "platform": "配信先",
     "disneyPlus": "Disney+",
     "sonyMixed": "Sony / 他",
-    "cinema2026": "2026年公開",
+    "cinema2026": "劇場公開中",
     "allSagas": "すべてのサーガ",
     "allPhases": "すべてのフェーズ",
     "reset": "リセット",
@@ -126,7 +128,7 @@
     "watchedCheck": "視聴済み ✓",
     "showInTree": "ツリーで表示",
     "globalAverage": "総合スコア",
-    "yourRating": "あなたの評価 (Letterboxd風)",
+    "yourRating": "あなたの評価",
     "unrated": "未評価",
     "favoriteAdd": "お気に入りに追加",
     "favoriteRemove": "お気に入り解除",
@@ -149,7 +151,10 @@
     "precededBy": "前の作品",
     "connectsTo": "次の作品",
     "rateEpisodeAria": "エピソードを評価",
-    "starsAria": "星{val}"
+    "starsAria": "星{val}",
+    "upcomingRatings": "公開予定 · 公開後に評価を表示",
+    "chronoYearLabel": "時系列年",
+    "releaseYearLabel": "公開年"
   },
   "chart": {
     "heading": "エピソード評価グラフ",
@@ -278,8 +283,8 @@
     "appearance": "外観テーマ",
     "themes": {
       "galaxy": {
-        "label": "ギャラクシー4K",
-        "desc": "星と流れ星の明るい宇宙背景"
+        "label": "8K ギャラクシー",
+        "desc": "シネマグラフで揺らめく高精細星雲と星空"
       },
       "light": {
         "label": "ライト",
@@ -291,7 +296,11 @@
       }
     },
     "dataBackup": "データとバックアップ",
-    "disclaimer": "ファンメイドの非公式ガイドです。視聴データは端末内に保存されます。"
+    "disclaimer": "ファンメイドの非公式ガイドです。視聴データは端末内に保存されます。",
+    "suggestionsTitle": "ご意見・ご要望",
+    "suggestionsDesc": "改善案や修正点があれば、メールでお気軽にお知らせください。",
+    "suggestionsGmailBtn": "Gmailで送る",
+    "suggestionsMailBtn": "メールアプリ"
   },
   "ads": {
     "badge": "広告",
@@ -320,7 +329,13 @@
     "errorUsername": "英数字・記号で3〜24文字にしてください。",
     "errorNetwork": "通信エラーが発生しました。",
     "successLogin": "ログイン完了。データを復元しました。",
-    "successRegister": "アカウントを作成し同期しました。"
+    "successRegister": "アカウントを作成し同期しました。",
+    "gateSubtitle": "無料アカウントを作成すると、視聴済み作品・エピソード・評価・フレンドをすべての端末に保存できます。",
+    "registerCta": "アカウント作成して開始",
+    "loginCta": "ツリーを開く",
+    "showPassAria": "パスワードを表示",
+    "hidePassAria": "パスワードを隠す",
+    "working": "読み込み中..."
   },
   "universes": {
     "Tierra-616": "アース616",
@@ -335,13 +350,16 @@
     "Rotación de derechos Sony Pictures: disponible en Disney+, Prime Video, Netflix o alquiler digital según país": "Sony作品のため国によりDisney+ / Prime Video / Netflix / レンタルで配信",
     "Estreno en cines en 2026 (Sony Pictures) y posterior llegada a plataformas digitales": "2026年劇場公開後、デジタル配信予定",
     "Gran estreno mundial en cines en diciembre de 2026 y después en exclusiva en Disney+": "2026年12月世界劇場公開後、Disney+独占配信予定",
-    "Disponible en streaming dentro de la colección X-Men en Disney+": "Disney+のX-MENコレクションで配信中"
+    "Disponible en streaming dentro de la colección X-Men en Disney+": "Disney+のX-MENコレクションで配信中",
+    "Ya estrenada en cines (diciembre 2026) y próximamente en exclusiva en Disney+": "劇場公開中（2026年12月）・後日Disney+独占配信予定",
+    "Próximo estreno mundial en cines en diciembre de 2027 y después en exclusiva en Disney+": "2027年12月に世界劇場公開予定・後日Disney+独占配信"
   },
   "rentNotes": {
     "Precios orientativos de alquiler y compra digital en España (HD/4K)": "デジタルレンタル・購入の参考価格（スペインHD/4K）",
     "Temporadas disponibles para compra digital además de suscripción en Disney+": "Disney+見放題のほかデジタル購入可能",
     "Exclusiva de suscripción Disney+ (sin alquiler individual en España)": "Disney+独占配信（個別レンタルなし）",
-    "Alquiler digital disponible tras su estreno en cines": "劇場公開後にデジタルレンタル配信予定"
+    "Alquiler digital disponible tras su estreno en cines": "劇場公開後にデジタルレンタル配信予定",
+    "Alquiler digital disponible tras su paso por cines": "劇場公開終了後にデジタルレンタル配信予定"
   },
   "chronoTerms": {
     "Primavera": "春",

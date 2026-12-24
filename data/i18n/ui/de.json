@@ -3,7 +3,8 @@
     "pageTitle": "WatchOrder · Zeitstrahl-Guide",
     "splashSubtitle": "Interaktiver Zeitstrahl-Guide",
     "loading": "WatchOrder wird geladen",
-    "errorTitle": "Ladefehler"
+    "errorTitle": "Ladefehler",
+    "pageDescription": "Finde heraus, welche Filme und Serien du in chronologischer oder Veröffentlichungsreihenfolge vor Avengers: Doomsday und Secret Wars sehen solltest. Interaktiver Baum, Wertungen und Freunde."
   },
   "tabs": {
     "tree": "Baum",
@@ -25,7 +26,8 @@
     "detectedTitle": "Systemsprache: {lang}",
     "keepBtn": "Behalten",
     "switchBtn": "Ändern",
-    "dismissAria": "Sprachhinweis schließen"
+    "dismissAria": "Sprachhinweis schließen",
+    "unsupportedTitle": "Systemsprache nicht verfügbar · Englisch aktiv"
   },
   "tree": {
     "swapToLinear": "Als Linie anzeigen",
@@ -81,7 +83,7 @@
     "platform": "Plattform",
     "disneyPlus": "Disney+",
     "sonyMixed": "Sony / Mix",
-    "cinema2026": "Kino 2026",
+    "cinema2026": "Im Kino",
     "allSagas": "Alle Sagas",
     "allPhases": "Alle Phasen",
     "reset": "Zurücksetzen",
@@ -126,7 +128,7 @@
     "watchedCheck": "Gesehen ✓",
     "showInTree": "Im Baum zeigen",
     "globalAverage": "Gesamtschnitt",
-    "yourRating": "Deine Wertung (Letterboxd-Stil)",
+    "yourRating": "Deine Wertung",
     "unrated": "Ohne Wertung",
     "favoriteAdd": "Zu Favoriten",
     "favoriteRemove": "Aus Favoriten",
@@ -149,7 +151,10 @@
     "precededBy": "Davor",
     "connectsTo": "Verbindet mit",
     "rateEpisodeAria": "Episode bewerten",
-    "starsAria": "{val} Sterne"
+    "starsAria": "{val} Sterne",
+    "upcomingRatings": "Demnächst im Kino · Bewertungen nach dem Start verfügbar",
+    "chronoYearLabel": "Jahr",
+    "releaseYearLabel": "Startjahr"
   },
   "chart": {
     "heading": "Episoden-Bewertungen",
@@ -278,8 +283,8 @@
     "appearance": "Darstellung",
     "themes": {
       "galaxy": {
-        "label": "4K-Galaxie",
-        "desc": "Heller Kosmos mit Sternen & Meteoren"
+        "label": "8K-Galaxie",
+        "desc": "Lebendiger Nebel mit Cinemagraph-Bewegung und Sternen"
       },
       "light": {
         "label": "Hell",
@@ -291,7 +296,11 @@
       }
     },
     "dataBackup": "Daten & Backup",
-    "disclaimer": "Inoffizieller Fan-Guide. Alle Daten werden lokal auf deinem Gerät gespeichert."
+    "disclaimer": "Inoffizieller Fan-Guide. Alle Daten werden lokal auf deinem Gerät gespeichert.",
+    "suggestionsTitle": "Vorschlagsbox",
+    "suggestionsDesc": "Fehlt dir eine Funktion, Sprache oder Korrektur? Schreib mir direkt per E-Mail.",
+    "suggestionsGmailBtn": "Per Gmail senden",
+    "suggestionsMailBtn": "Andere Mail-App"
   },
   "ads": {
     "badge": "Anzeige",
@@ -320,7 +329,13 @@
     "errorUsername": "Ungültiger Name (3–24 Zeichen).",
     "errorNetwork": "Verbindungsfehler. Bitte erneut versuchen.",
     "successLogin": "Angemeldet! Fortschritt geladen.",
-    "successRegister": "Konto erstellt und synchronisiert!"
+    "successRegister": "Konto erstellt und synchronisiert!",
+    "gateSubtitle": "Erstelle dein kostenloses Konto, um gesehene Filme, Folgen, Wertungen und Freunde auf allen Geräten zu speichern.",
+    "registerCta": "Konto erstellen & starten",
+    "loginCta": "Zur Zeitlinie",
+    "showPassAria": "Passwort anzeigen",
+    "hidePassAria": "Passwort verbergen",
+    "working": "Lädt..."
   },
   "universes": {
     "Tierra-616": "Erde-616",
@@ -335,13 +350,16 @@
     "Rotación de derechos Sony Pictures: disponible en Disney+, Prime Video, Netflix o alquiler digital según país": "Sony-Rechte: Disney+, Prime Video, Netflix oder Leihe je nach Land",
     "Estreno en cines en 2026 (Sony Pictures) y posterior llegada a plataformas digitales": "Kino 2026, danach digital verfügbar",
     "Gran estreno mundial en cines en diciembre de 2026 y después en exclusiva en Disney+": "Weltweit im Kino (Dez. 2026), danach exklusiv auf Disney+",
-    "Disponible en streaming dentro de la colección X-Men en Disney+": "In der X-Men-Sammlung auf Disney+ verfügbar"
+    "Disponible en streaming dentro de la colección X-Men en Disney+": "In der X-Men-Sammlung auf Disney+ verfügbar",
+    "Ya estrenada en cines (diciembre 2026) y próximamente en exclusiva en Disney+": "Jetzt im Kino (Dezember 2026) und bald exklusiv bei Disney+",
+    "Próximo estreno mundial en cines en diciembre de 2027 y después en exclusiva en Disney+": "Weltweiter Kinostart im Dezember 2027 und danach exklusiv bei Disney+"
   },
   "rentNotes": {
     "Precios orientativos de alquiler y compra digital en España (HD/4K)": "Richtpreise für Leihe/Kauf digital (HD/4K)",
     "Temporadas disponibles para compra digital además de suscripción en Disney+": "Staffeln digital kaufbar und auf Disney+",
     "Exclusiva de suscripción Disney+ (sin alquiler individual en España)": "Exklusiv im Disney+-Abo",
-    "Alquiler digital disponible tras su estreno en cines": "Digitale Leihe nach dem Kinostart"
+    "Alquiler digital disponible tras su estreno en cines": "Digitale Leihe nach dem Kinostart",
+    "Alquiler digital disponible tras su paso por cines": "Digitaler Verleih nach dem Kinostart verfügbar"
   },
   "chronoTerms": {
     "Primavera": "Frühling",

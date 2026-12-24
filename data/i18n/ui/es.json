@@ -3,7 +3,8 @@
     "pageTitle": "WatchOrder · Guía de Cronología",
     "splashSubtitle": "Guía cronológica interactiva",
     "loading": "Cargando WatchOrder",
-    "errorTitle": "Error al cargar datos"
+    "errorTitle": "Error al cargar datos",
+    "pageDescription": "Descubre qué películas y series ver en orden cronológico y de estreno rumbo a Avengers: Doomsday y Secret Wars. Árbol interactivo, ruta de imprescindibles, puntuaciones, dónde verlas y seguimiento con amigos."
   },
   "tabs": {
     "tree": "Árbol",
@@ -25,7 +26,8 @@
     "detectedTitle": "Idioma del sistema: {lang}",
     "keepBtn": "Usar este",
     "switchBtn": "Cambiar",
-    "dismissAria": "Cerrar aviso de idioma"
+    "dismissAria": "Cerrar aviso de idioma",
+    "unsupportedTitle": "Tu idioma no está disponible · Usando inglés"
   },
   "tree": {
     "swapToLinear": "Animar a línea recta",
@@ -81,7 +83,7 @@
     "platform": "Plataforma",
     "disneyPlus": "Disney+",
     "sonyMixed": "Sony / Varias",
-    "cinema2026": "Cines 2026",
+    "cinema2026": "En cines",
     "allSagas": "Todas las Sagas",
     "allPhases": "Todas las Fases",
     "reset": "Restablecer filtros",
@@ -126,7 +128,7 @@
     "watchedCheck": "Vista ✓",
     "showInTree": "Ver en el Árbol",
     "globalAverage": "Media global",
-    "yourRating": "Tu puntuación (estilo Letterboxd)",
+    "yourRating": "Tu puntuación",
     "unrated": "Sin puntuar",
     "favoriteAdd": "Marcar como favorita",
     "favoriteRemove": "Quitar de favoritas",
@@ -149,7 +151,10 @@
     "precededBy": "Precedida por",
     "connectsTo": "Conecta con",
     "rateEpisodeAria": "Puntuar episodio",
-    "starsAria": "{val} estrellas"
+    "starsAria": "{val} estrellas",
+    "upcomingRatings": "Próximo estreno · Puntuaciones disponibles tras su lanzamiento",
+    "chronoYearLabel": "Año",
+    "releaseYearLabel": "Estreno"
   },
   "chart": {
     "heading": "Gráfica de puntuaciones por episodio",
@@ -278,8 +283,8 @@
     "appearance": "Apariencia",
     "themes": {
       "galaxy": {
-        "label": "Galaxia 4K",
-        "desc": "Cielo cósmico luminoso con estrellas y meteoros"
+        "label": "Galaxia 8K",
+        "desc": "Nebulosa viva con efecto cinemagraph y estrellas"
       },
       "light": {
         "label": "Claro",
@@ -291,7 +296,11 @@
       }
     },
     "dataBackup": "Datos y copia de seguridad",
-    "disclaimer": "Guía no oficial creada por fans. Cada dispositivo guarda su progreso en local sin interferir con otros dispositivos."
+    "disclaimer": "Guía no oficial creada por fans. Cada dispositivo guarda su progreso en local sin interferir con otros dispositivos.",
+    "suggestionsTitle": "Buzón de sugerencias",
+    "suggestionsDesc": "¿Echas en falta alguna mejora, idioma o corrección? Escríbeme directamente por correo.",
+    "suggestionsGmailBtn": "Enviar sugerencia por Gmail",
+    "suggestionsMailBtn": "Otra app de correo"
   },
   "ads": {
     "badge": "Anuncio",
@@ -320,7 +329,13 @@
     "errorUsername": "Usuario inválido (3–24 caracteres: letras, números, punto o guion).",
     "errorNetwork": "Error de conexión. Inténtalo de nuevo.",
     "successLogin": "¡Sesión iniciada! Progreso recuperado.",
-    "successRegister": "¡Cuenta creada y sincronizada!"
+    "successRegister": "¡Cuenta creada y sincronizada!",
+    "gateSubtitle": "Crea tu cuenta gratuita para guardar tus películas vistas, episodios, puntuaciones y amigos en todos tus dispositivos.",
+    "registerCta": "Crear cuenta y empezar",
+    "loginCta": "Entrar al árbol",
+    "showPassAria": "Mostrar contraseña",
+    "hidePassAria": "Ocultar contraseña",
+    "working": "Cargando..."
   },
   "universes": {
     "Tierra-616": "Tierra-616",
@@ -335,13 +350,16 @@
     "Rotación de derechos Sony Pictures: disponible en Disney+, Prime Video, Netflix o alquiler digital según país": "Derechos Sony Pictures: Disney+, Prime Video, Netflix o alquiler según país",
     "Estreno en cines en 2026 (Sony Pictures) y posterior llegada a plataformas digitales": "Estreno en cines 2026 y luego en digital",
     "Gran estreno mundial en cines en diciembre de 2026 y después en exclusiva en Disney+": "Estreno mundial en cines (dic. 2026) y después en Disney+",
-    "Disponible en streaming dentro de la colección X-Men en Disney+": "Disponible en la colección X-Men en Disney+"
+    "Disponible en streaming dentro de la colección X-Men en Disney+": "Disponible en la colección X-Men en Disney+",
+    "Ya estrenada en cines (diciembre 2026) y próximamente en exclusiva en Disney+": "Ya estrenada en cines (diciembre 2026) y próximamente en exclusiva en Disney+",
+    "Próximo estreno mundial en cines en diciembre de 2027 y después en exclusiva en Disney+": "Próximo estreno mundial en cines en diciembre de 2027 y después en exclusiva en Disney+"
   },
   "rentNotes": {
     "Precios orientativos de alquiler y compra digital en España (HD/4K)": "Precios orientativos de alquiler y compra digital en España (HD/4K)",
     "Temporadas disponibles para compra digital además de suscripción en Disney+": "Temporadas disponibles para compra digital y en Disney+",
     "Exclusiva de suscripción Disney+ (sin alquiler individual en España)": "Exclusiva de Disney+ (sin alquiler individual)",
-    "Alquiler digital disponible tras su estreno en cines": "Alquiler digital disponible tras su estreno en cines"
+    "Alquiler digital disponible tras su estreno en cines": "Alquiler digital disponible tras su estreno en cines",
+    "Alquiler digital disponible tras su paso por cines": "Alquiler digital disponible tras su paso por cines"
   },
   "chronoTerms": {}
 }

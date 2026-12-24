@@ -1,15 +1,15 @@
 {
-  "auditedAt": "2026-12-24T14:23:24.275Z",
+  "auditedAt": "2026-12-24T15:10:05.074Z",
   "coreMobileQA": {
     "title": "WatchOrder · Guía de Cronología",
     "tabSwitchMs": {
-      "tTreeToCatCold": 128.5,
-      "tCatToProgCold": 171.7,
-      "tProgToTree": 97.8,
-      "tTreeToCatWarm": 41.3
+      "tTreeToCatCold": 353.4,
+      "tCatToProgCold": 181.3,
+      "tProgToTree": 407,
+      "tTreeToCatWarm": 268.7
     },
     "imgAudit": {
-      "totalVisible": 128,
+      "totalVisible": 132,
       "nonWebp": [],
       "broken": []
     },
@@ -26,7 +26,7 @@
         "w": 96,
         "h": 144
       },
-      "tagText": "Tu código: LOKI-8789"
+      "tagText": "Tu código: THOR-7500"
     }
   },
   "locales": {

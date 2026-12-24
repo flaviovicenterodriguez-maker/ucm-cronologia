@@ -3,7 +3,8 @@
     "pageTitle": "WatchOrder · Guide Chronologique",
     "splashSubtitle": "Guide chronologique interactif",
     "loading": "Chargement de WatchOrder",
-    "errorTitle": "Erreur de chargement"
+    "errorTitle": "Erreur de chargement",
+    "pageDescription": "Découvrez quels films et séries regarder dans l’ordre chronologique ou de sortie avant Avengers: Doomsday et Secret Wars. Arbre interactif, parcours essentiel, notes et suivi entre amis."
   },
   "tabs": {
     "tree": "Arbre",
@@ -25,7 +26,8 @@
     "detectedTitle": "Langue du système : {lang}",
     "keepBtn": "Garder",
     "switchBtn": "Changer",
-    "dismissAria": "Fermer le bandeau de langue"
+    "dismissAria": "Fermer le bandeau de langue",
+    "unsupportedTitle": "Langue système indisponible · Anglais activé"
   },
   "tree": {
     "swapToLinear": "Passer en ligne droite",
@@ -81,7 +83,7 @@
     "platform": "Plateforme",
     "disneyPlus": "Disney+",
     "sonyMixed": "Sony / Divers",
-    "cinema2026": "Cinéma 2026",
+    "cinema2026": "Au cinéma",
     "allSagas": "Toutes les sagas",
     "allPhases": "Toutes les phases",
     "reset": "Réinitialiser",
@@ -126,7 +128,7 @@
     "watchedCheck": "Vu ✓",
     "showInTree": "Voir dans l'Arbre",
     "globalAverage": "Note globale",
-    "yourRating": "Votre note (style Letterboxd)",
+    "yourRating": "Votre note",
     "unrated": "Non noté",
     "favoriteAdd": "Ajouter aux favoris",
     "favoriteRemove": "Retirer des favoris",
@@ -149,7 +151,10 @@
     "precededBy": "Précédé par",
     "connectsTo": "Relié à",
     "rateEpisodeAria": "Noter l'épisode",
-    "starsAria": "{val} étoiles"
+    "starsAria": "{val} étoiles",
+    "upcomingRatings": "Sortie prochaine · Notes disponibles après le lancement",
+    "chronoYearLabel": "Année",
+    "releaseYearLabel": "Sortie"
   },
   "chart": {
     "heading": "Notes par épisode",
@@ -278,8 +283,8 @@
     "appearance": "Apparence",
     "themes": {
       "galaxy": {
-        "label": "Galaxie 4K",
-        "desc": "Ciel cosmique lumineux et météores"
+        "label": "Galaxie 8K",
+        "desc": "Nébuleuse vivante avec effet cinémagraphe et étoiles"
       },
       "light": {
         "label": "Clair",
@@ -291,7 +296,11 @@
       }
     },
     "dataBackup": "Données et sauvegarde",
-    "disclaimer": "Guide non officiel créé par des fans. Vos données restent stockées localement."
+    "disclaimer": "Guide non officiel créé par des fans. Vos données restent stockées localement.",
+    "suggestionsTitle": "Boîte à suggestions",
+    "suggestionsDesc": "Une idée, une langue ou une correction à proposer ? Écrivez-moi directement.",
+    "suggestionsGmailBtn": "Envoyer via Gmail",
+    "suggestionsMailBtn": "Autre app mail"
   },
   "ads": {
     "badge": "Pub",
@@ -320,7 +329,13 @@
     "errorUsername": "Identifiant invalide (3–24 lettres, chiffres, point ou tiret).",
     "errorNetwork": "Erreur réseau. Réessayez.",
     "successLogin": "Connecté ! Progression restaurée.",
-    "successRegister": "Compte créé et synchronisé !"
+    "successRegister": "Compte créé et synchronisé !",
+    "gateSubtitle": "Créez votre compte gratuit pour enregistrer vos films vus, épisodes, notes et amis sur tous vos appareils.",
+    "registerCta": "Créer un compte et commencer",
+    "loginCta": "Ouvrir la chronologie",
+    "showPassAria": "Afficher le mot de passe",
+    "hidePassAria": "Masquer le mot de passe",
+    "working": "Chargement..."
   },
   "universes": {
     "Tierra-616": "Terre-616",
@@ -335,13 +350,16 @@
     "Rotación de derechos Sony Pictures: disponible en Disney+, Prime Video, Netflix o alquiler digital según país": "Droits Sony Pictures : Disney+, Prime Video, Netflix ou location selon pays",
     "Estreno en cines en 2026 (Sony Pictures) y posterior llegada a plataformas digitales": "Sortie cinéma 2026 puis numérique",
     "Gran estreno mundial en cines en diciembre de 2026 y después en exclusiva en Disney+": "Au cinéma en déc. 2026 puis en exclusivité sur Disney+",
-    "Disponible en streaming dentro de la colección X-Men en Disney+": "Disponible dans la collection X-Men sur Disney+"
+    "Disponible en streaming dentro de la colección X-Men en Disney+": "Disponible dans la collection X-Men sur Disney+",
+    "Ya estrenada en cines (diciembre 2026) y próximamente en exclusiva en Disney+": "Actuellement au cinéma (décembre 2026) puis en exclusivité sur Disney+",
+    "Próximo estreno mundial en cines en diciembre de 2027 y después en exclusiva en Disney+": "Sortie mondiale au cinéma en décembre 2027 puis en exclusivité sur Disney+"
   },
   "rentNotes": {
     "Precios orientativos de alquiler y compra digital en España (HD/4K)": "Prix indicatifs de location/achat numérique (HD/4K)",
     "Temporadas disponibles para compra digital además de suscripción en Disney+": "Saisons à l'achat numérique et sur Disney+",
     "Exclusiva de suscripción Disney+ (sin alquiler individual en España)": "Exclusivité abonnement Disney+",
-    "Alquiler digital disponible tras su estreno en cines": "Location numérique après la sortie cinéma"
+    "Alquiler digital disponible tras su estreno en cines": "Location numérique après la sortie cinéma",
+    "Alquiler digital disponible tras su paso por cines": "Location numérique disponible après la sortie en salle"
   },
   "chronoTerms": {
     "Primavera": "Printemps",
