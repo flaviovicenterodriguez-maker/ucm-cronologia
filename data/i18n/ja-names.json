@@ -191,13 +191,18 @@
   "heroGroups": {
     "Iron Man": "アイアンマン",
     "Spider-Man": "スパイダーマン",
-    "Capitán América": "キャプテン・アメリカ",
-    "Loki": "ロキ",
-    "Wanda y Magia": "ワンダ＆魔術",
-    "Thor": "ソー",
+    "Capitán América y Bucky": "キャプテン・アメリカ＆バッキー",
+    "Thor y Loki": "ソー＆ロキ",
+    "Wanda, Visión y Magia": "ワンダ、ヴィジョン＆魔術",
+    "Viuda Negra y Ojo de Halcón": "ブラック・ウィドウ＆ホークアイ",
+    "Hulk": "ハルク",
+    "Guardianes de la Galaxia": "ガーディアンズ・オブ・ギャラクシー",
+    "Wakanda y Ant-Man": "ワカンダ＆アントマン",
+    "Callejeros y Héroes Modernos": "ストリート＆新世代ヒーロー",
     "Lobezno y Deadpool": "ウルヴァリン＆デッドプール",
-    "X-Men Clásicos": "クラシックX-MEN",
-    "4 Fantásticos y Doom": "ファンタスティック・フォー＆ドゥーム"
+    "X-Men": "X-MEN",
+    "4 Fantásticos y Cósmicos": "ファンタスティック・フォー＆コズミック",
+    "Villanos Icónicos": "象徴的ヴィラン"
   },
   "avatars": {
     "iron-man-mark3": {
@@ -214,7 +219,7 @@
     },
     "tony-stark": {
       "name": "トニー・スターク",
-      "variant": "スーツなし"
+      "variant": "映画版"
     },
     "spider-man-classic": {
       "name": "スパイダーマン",
@@ -222,15 +227,15 @@
     },
     "spider-man-homecoming": {
       "name": "スパイダーマン",
-      "variant": "ホームカミング"
+      "variant": "MCU版"
     },
     "spider-man-nwh": {
       "name": "スパイダーマン",
-      "variant": "ノー・ウェイ・ホーム"
+      "variant": "アイアン・スパイダー"
     },
     "peter-parker": {
       "name": "ピーター・パーカー",
-      "variant": "素顔"
+      "variant": "MCUクラシックスーツ"
     },
     "cap-classic": {
       "name": "キャプテン・アメリカ",
@@ -238,7 +243,7 @@
     },
     "cap-winter": {
       "name": "キャプテン・アメリカ",
-      "variant": "ウィンター・ソルジャー"
+      "variant": "MCUステルススーツ"
     },
     "cap-steve": {
       "name": "スティーブ・ロジャース",
@@ -246,11 +251,11 @@
     },
     "cap-sam": {
       "name": "サム・ウィルソン",
-      "variant": "ブレイブ・ニュー・ワールド"
+      "variant": "キャプテン・アメリカ"
     },
     "loki-asgard": {
       "name": "ロキ",
-      "variant": "アスガルド"
+      "variant": "アスガルド（コミック）"
     },
     "loki-tva": {
       "name": "ロキ",
@@ -262,11 +267,11 @@
     },
     "wanda-scarlet": {
       "name": "スカーレット・ウィッチ",
-      "variant": "コミック"
+      "variant": "MCU版"
     },
     "wanda-westview": {
-      "name": "ワンダ",
-      "variant": "ティアラなし"
+      "name": "スカーレット・ウィッチ",
+      "variant": "コミック"
     },
     "doctor-strange": {
       "name": "ドクター・ストレンジ",
@@ -274,7 +279,7 @@
     },
     "doctor-strange-cine": {
       "name": "ドクター・ストレンジ",
-      "variant": "映画版"
+      "variant": "マルチバース"
     },
     "thor-classic": {
       "name": "ソー",
@@ -282,7 +287,7 @@
     },
     "thor-ragnarok": {
       "name": "ソー",
-      "variant": "バトルロイヤル闘技場"
+      "variant": "MCU版"
     },
     "thor-love": {
       "name": "ソー",
@@ -293,8 +298,8 @@
       "variant": "イエロースーツ"
     },
     "wolverine-logan": {
-      "name": "ローガン",
-      "variant": "素顔"
+      "name": "ウルヴァリン",
+      "variant": "MCU版"
     },
     "wolverine-2029": {
       "name": "オールドマン・ローガン",
@@ -306,7 +311,7 @@
     },
     "deadpool-cine": {
       "name": "デッドプール",
-      "variant": "映画版"
+      "variant": "MCU版"
     },
     "professor-x": {
       "name": "プロフェッサーX",
@@ -354,7 +359,7 @@
     },
     "black-panther": {
       "name": "ブラックパンサー",
-      "variant": "ワカンダ"
+      "variant": "ティ・チャラ MCU"
     },
     "daredevil": {
       "name": "デアデビル",
@@ -362,11 +367,275 @@
     },
     "hulk": {
       "name": "ハルク",
-      "variant": "ブルース・バナー"
+      "variant": "コミック"
     },
     "thanos": {
       "name": "サノス",
-      "variant": "狂気のタイタン"
+      "variant": "コミック"
+    },
+    "iron-man-mark85": {
+      "name": "アイアンマン",
+      "variant": "マーク85 エンドゲーム"
+    },
+    "iron-man-hulkbuster": {
+      "name": "アイアンマン",
+      "variant": "ハルクバスター"
+    },
+    "war-machine": {
+      "name": "ウォーマシン",
+      "variant": "ジェームズ・ローズ"
+    },
+    "venom-symbiote": {
+      "name": "ヴェノム",
+      "variant": "シンビオート"
+    },
+    "spider-gwen": {
+      "name": "スパイダー・グウェン",
+      "variant": "マルチバース"
+    },
+    "winter-soldier-mcu": {
+      "name": "ウィンター・ソルジャー",
+      "variant": "バッキー MCU"
+    },
+    "winter-soldier-comic": {
+      "name": "ウィンター・ソルジャー",
+      "variant": "コミック"
+    },
+    "falcon-comic": {
+      "name": "ファルコン",
+      "variant": "ファルコン MCU"
+    },
+    "mighty-thor": {
+      "name": "マイティ・ソー",
+      "variant": "ジェーン・フォスター"
+    },
+    "valkyrie": {
+      "name": "ヴァルキリー",
+      "variant": "ニュー・アスガルド"
+    },
+    "sylvie-loki": {
+      "name": "シルヴィ",
+      "variant": "ロキ変異体"
+    },
+    "vision-mcu": {
+      "name": "ヴィジョン",
+      "variant": "MCU版"
+    },
+    "vision-white": {
+      "name": "ホワイト・ヴィジョン",
+      "variant": "ヴィジョンクエスト"
+    },
+    "agatha-harkness": {
+      "name": "アガサ・ハークネス",
+      "variant": "セイラムの魔女"
+    },
+    "wong": {
+      "name": "ウォン",
+      "variant": "ソーサラー・スプリーム"
+    },
+    "strange-supreme": {
+      "name": "ストレンジ・スプリーム",
+      "variant": "ホワット・イフ…？"
+    },
+    "black-widow-mcu": {
+      "name": "ブラック・ウィドウ",
+      "variant": "ナターシャ MCU"
+    },
+    "black-widow-comic": {
+      "name": "ブラック・ウィドウ",
+      "variant": "コミック"
+    },
+    "yelena-belova": {
+      "name": "エレーナ・ベロワ",
+      "variant": "サンダーボルツ*"
+    },
+    "hawkeye-mcu": {
+      "name": "ホークアイ",
+      "variant": "クリント MCU"
+    },
+    "hawkeye-comic": {
+      "name": "ホークアイ",
+      "variant": "Disney+"
+    },
+    "kate-bishop": {
+      "name": "ケイト・ビショップ",
+      "variant": "アーチャー"
+    },
+    "hulk-mcu": {
+      "name": "ハルク",
+      "variant": "MCU版"
+    },
+    "red-hulk": {
+      "name": "レッド・ハルク",
+      "variant": "サディアス・ロス"
+    },
+    "she-hulk": {
+      "name": "シー・ハルク",
+      "variant": "ジェニファー・ウォルターズ"
+    },
+    "star-lord-mcu": {
+      "name": "スター・ロード",
+      "variant": "ピーター・クイル MCU"
+    },
+    "star-lord-comic": {
+      "name": "スター・ロード",
+      "variant": "コミック"
+    },
+    "rocket-mcu": {
+      "name": "ロケット",
+      "variant": "ガーディアンズ Vol.3"
+    },
+    "rocket-comic": {
+      "name": "ロケット",
+      "variant": "コミック"
+    },
+    "groot-mcu": {
+      "name": "グルート",
+      "variant": "MCU版"
+    },
+    "groot-comic": {
+      "name": "グルート",
+      "variant": "コミック"
+    },
+    "gamora-mcu": {
+      "name": "ガモーラ",
+      "variant": "MCU版"
+    },
+    "nebula-mcu": {
+      "name": "ネビュラ",
+      "variant": "MCU版"
+    },
+    "drax-mcu": {
+      "name": "ドラックス",
+      "variant": "ザ・デストロイヤー"
+    },
+    "mantis-mcu": {
+      "name": "マンティス",
+      "variant": "ガーディアンズ"
+    },
+    "shuri-panther": {
+      "name": "シュリ",
+      "variant": "ブラックパンサー"
+    },
+    "ant-man-mcu": {
+      "name": "アントマン",
+      "variant": "スコット・ラング MCU"
+    },
+    "ant-man-comic": {
+      "name": "アントマン",
+      "variant": "コミック"
+    },
+    "wasp-mcu": {
+      "name": "ワスプ",
+      "variant": "ホープ・ヴァン・ダイン"
+    },
+    "wasp-comic": {
+      "name": "ワスプ",
+      "variant": "コミック"
+    },
+    "captain-marvel-mcu": {
+      "name": "キャプテン・マーベル",
+      "variant": "キャロル・ダンヴァース"
+    },
+    "ms-marvel-mcu": {
+      "name": "ミズ・マーベル",
+      "variant": "カマラ・カーン"
+    },
+    "punisher-mcu": {
+      "name": "パニッシャー",
+      "variant": "フランク・キャッスル MCU"
+    },
+    "punisher-comic": {
+      "name": "パニッシャー",
+      "variant": "コミック"
+    },
+    "moon-knight-mcu": {
+      "name": "ムーンナイト",
+      "variant": "マーク・スペクター"
+    },
+    "moon-knight-comic": {
+      "name": "ムーンナイト",
+      "variant": "コミック"
+    },
+    "shang-chi-mcu": {
+      "name": "シャン・チー",
+      "variant": "テン・リングス"
+    },
+    "nick-fury-mcu": {
+      "name": "ニック・フューリー",
+      "variant": "S.H.I.E.L.D."
+    },
+    "sentry": {
+      "name": "セントリー",
+      "variant": "サンダーボルツ*"
+    },
+    "blade": {
+      "name": "ブレイド",
+      "variant": "ヴァンパイアハンター"
+    },
+    "ghost-rider": {
+      "name": "ゴーストライダー",
+      "variant": "復讐の精霊"
+    },
+    "storm": {
+      "name": "ストーム",
+      "variant": "オロロ・マンロー"
+    },
+    "jean-grey": {
+      "name": "ジーン・グレイ",
+      "variant": "フェニックス"
+    },
+    "gambit": {
+      "name": "ガンビット",
+      "variant": "レミー・ルボー"
+    },
+    "colossus": {
+      "name": "コロッサス",
+      "variant": "有機鋼鉄"
+    },
+    "cable": {
+      "name": "ケーブル",
+      "variant": "ネイサン・サマーズ"
+    },
+    "x-23": {
+      "name": "X-23",
+      "variant": "ローラ"
+    },
+    "silver-surfer": {
+      "name": "シルバーサーファー",
+      "variant": "コズミック・ヘラルド"
+    },
+    "galactus": {
+      "name": "ギャラクタス",
+      "variant": "星を喰らう者"
+    },
+    "thanos-mcu": {
+      "name": "サノス",
+      "variant": "MCU版"
+    },
+    "ultron-mcu": {
+      "name": "ウルトロン",
+      "variant": "MCU版"
+    },
+    "ultron-comic": {
+      "name": "ウルトロン",
+      "variant": "コミック"
+    },
+    "hela-mcu": {
+      "name": "ヘラ",
+      "variant": "死の女神"
+    },
+    "green-goblin-mcu": {
+      "name": "グリーン・ゴブリン",
+      "variant": "MCU版"
+    },
+    "green-goblin-comic": {
+      "name": "グリーン・ゴブリン",
+      "variant": "コミック"
+    },
+    "kingpin-mcu": {
+      "name": "キングピン",
+      "variant": "ウィルソン・フィスク"
     }
   }
 }

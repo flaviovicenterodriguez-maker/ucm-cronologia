@@ -28,7 +28,7 @@
       "id": "tony-stark",
       "heroGroup": "Iron Man",
       "name": "Tony Stark",
-      "variant": "Sin traje",
+      "variant": "Cine",
       "color": "#d97706",
       "imageUrl": "avatars/tony-stark.webp"
     },
@@ -44,7 +44,7 @@
       "id": "spider-man-homecoming",
       "heroGroup": "Spider-Man",
       "name": "Spider-Man",
-      "variant": "Homecoming",
+      "variant": "UCM",
       "color": "#1d4ed8",
       "imageUrl": "avatars/spider-man-homecoming.webp"
     },
@@ -52,7 +52,7 @@
       "id": "spider-man-nwh",
       "heroGroup": "Spider-Man",
       "name": "Spider-Man",
-      "variant": "No Way Home",
+      "variant": "Iron Spider",
       "color": "#991b1b",
       "imageUrl": "avatars/spider-man-nwh.webp"
     },
@@ -60,13 +60,13 @@
       "id": "peter-parker",
       "heroGroup": "Spider-Man",
       "name": "Peter Parker",
-      "variant": "Sin máscara",
+      "variant": "Traje Clásico UCM",
       "color": "#ef4444",
       "imageUrl": "avatars/peter-parker.webp"
     },
     {
       "id": "cap-classic",
-      "heroGroup": "Capitán América",
+      "heroGroup": "Capitán América y Bucky",
       "name": "Capitán América",
       "variant": "Cómic",
       "color": "#2563eb",
@@ -74,15 +74,15 @@
     },
     {
       "id": "cap-winter",
-      "heroGroup": "Capitán América",
+      "heroGroup": "Capitán América y Bucky",
       "name": "Capitán América",
-      "variant": "Soldado de Invierno",
+      "variant": "UCM",
       "color": "#1e3a8a",
       "imageUrl": "avatars/cap-winter.webp"
     },
     {
       "id": "cap-steve",
-      "heroGroup": "Capitán América",
+      "heroGroup": "Capitán América y Bucky",
       "name": "Steve Rogers",
       "variant": "Sin casco",
       "color": "#1d4ed8",
@@ -90,23 +90,23 @@
     },
     {
       "id": "cap-sam",
-      "heroGroup": "Capitán América",
+      "heroGroup": "Capitán América y Bucky",
       "name": "Sam Wilson",
-      "variant": "Brave New World",
+      "variant": "Capitán América",
       "color": "#0284c7",
       "imageUrl": "avatars/cap-sam.webp"
     },
     {
       "id": "loki-asgard",
-      "heroGroup": "Loki",
+      "heroGroup": "Thor y Loki",
       "name": "Loki",
-      "variant": "Asgard",
+      "variant": "Cómic Asgard",
       "color": "#047857",
       "imageUrl": "avatars/loki-asgard.webp"
     },
     {
       "id": "loki-tva",
-      "heroGroup": "Loki",
+      "heroGroup": "Thor y Loki",
       "name": "Loki",
       "variant": "Agente AVT",
       "color": "#b45309",
@@ -114,7 +114,7 @@
     },
     {
       "id": "loki-god",
-      "heroGroup": "Loki",
+      "heroGroup": "Thor y Loki",
       "name": "Loki",
       "variant": "Dios de las Historias",
       "color": "#059669",
@@ -122,23 +122,23 @@
     },
     {
       "id": "wanda-scarlet",
-      "heroGroup": "Wanda y Magia",
+      "heroGroup": "Wanda, Visión y Magia",
       "name": "Bruja Escarlata",
-      "variant": "Cómic",
+      "variant": "UCM",
       "color": "#be123c",
       "imageUrl": "avatars/wanda-scarlet.webp"
     },
     {
       "id": "wanda-westview",
-      "heroGroup": "Wanda y Magia",
-      "name": "Wanda",
-      "variant": "Sin tiara",
+      "heroGroup": "Wanda, Visión y Magia",
+      "name": "Bruja Escarlata",
+      "variant": "Cómic",
       "color": "#e11d48",
       "imageUrl": "avatars/wanda-westview.webp"
     },
     {
       "id": "doctor-strange",
-      "heroGroup": "Wanda y Magia",
+      "heroGroup": "Wanda, Visión y Magia",
       "name": "Doctor Strange",
       "variant": "Cómic",
       "color": "#0f766e",
@@ -146,15 +146,15 @@
     },
     {
       "id": "doctor-strange-cine",
-      "heroGroup": "Wanda y Magia",
+      "heroGroup": "Wanda, Visión y Magia",
       "name": "Doctor Strange",
-      "variant": "Cine",
+      "variant": "Multiverso",
       "color": "#0d9488",
       "imageUrl": "avatars/doctor-strange-cine.webp"
     },
     {
       "id": "thor-classic",
-      "heroGroup": "Thor",
+      "heroGroup": "Thor y Loki",
       "name": "Thor",
       "variant": "Cómic Asgard",
       "color": "#0284c7",
@@ -162,15 +162,15 @@
     },
     {
       "id": "thor-ragnarok",
-      "heroGroup": "Thor",
+      "heroGroup": "Thor y Loki",
       "name": "Thor",
-      "variant": "Gladiador Ragnarok",
+      "variant": "UCM",
       "color": "#0369a1",
       "imageUrl": "avatars/thor-ragnarok.webp"
     },
     {
       "id": "thor-love",
-      "heroGroup": "Thor",
+      "heroGroup": "Thor y Loki",
       "name": "Thor",
       "variant": "Love and Thunder",
       "color": "#4f46e5",
@@ -187,8 +187,8 @@
     {
       "id": "wolverine-logan",
       "heroGroup": "Lobezno y Deadpool",
-      "name": "Logan",
-      "variant": "Sin máscara",
+      "name": "Lobezno",
+      "variant": "UCM",
       "color": "#a16207",
       "imageUrl": "avatars/wolverine-logan.webp"
     },
@@ -212,13 +212,13 @@
       "id": "deadpool-cine",
       "heroGroup": "Lobezno y Deadpool",
       "name": "Deadpool",
-      "variant": "Cine",
+      "variant": "UCM",
       "color": "#dc2626",
       "imageUrl": "avatars/deadpool-cine.webp"
     },
     {
       "id": "professor-x",
-      "heroGroup": "X-Men Clásicos",
+      "heroGroup": "X-Men",
       "name": "Profesor X",
       "variant": "Charles Xavier",
       "color": "#0369a1",
@@ -226,7 +226,7 @@
     },
     {
       "id": "magneto",
-      "heroGroup": "X-Men Clásicos",
+      "heroGroup": "X-Men",
       "name": "Magneto",
       "variant": "Casco Mutante",
       "color": "#7e22ce",
@@ -234,7 +234,7 @@
     },
     {
       "id": "cyclops",
-      "heroGroup": "X-Men Clásicos",
+      "heroGroup": "X-Men",
       "name": "Cíclope",
       "variant": "Scott Summers",
       "color": "#1d4ed8",
@@ -242,7 +242,7 @@
     },
     {
       "id": "nightcrawler",
-      "heroGroup": "X-Men Clásicos",
+      "heroGroup": "X-Men",
       "name": "Rondador Nocturno",
       "variant": "Kurt Wagner",
       "color": "#4338ca",
@@ -250,7 +250,7 @@
     },
     {
       "id": "mystique",
-      "heroGroup": "X-Men Clásicos",
+      "heroGroup": "X-Men",
       "name": "Mística",
       "variant": "Raven Darkhölme",
       "color": "#0284c7",
@@ -258,7 +258,7 @@
     },
     {
       "id": "beast",
-      "heroGroup": "X-Men Clásicos",
+      "heroGroup": "X-Men",
       "name": "Bestia",
       "variant": "Hank McCoy",
       "color": "#1e40af",
@@ -266,7 +266,7 @@
     },
     {
       "id": "doctor-doom",
-      "heroGroup": "4 Fantásticos y Doom",
+      "heroGroup": "Villanos Icónicos",
       "name": "Doctor Doom",
       "variant": "Doomsday 2026",
       "color": "#065f46",
@@ -274,7 +274,7 @@
     },
     {
       "id": "reed-richards",
-      "heroGroup": "4 Fantásticos y Doom",
+      "heroGroup": "4 Fantásticos y Cósmicos",
       "name": "Reed Richards",
       "variant": "Tierra-828",
       "color": "#0284c7",
@@ -282,7 +282,7 @@
     },
     {
       "id": "sue-storm",
-      "heroGroup": "4 Fantásticos y Doom",
+      "heroGroup": "4 Fantásticos y Cósmicos",
       "name": "Sue Storm",
       "variant": "Mujer Invisible",
       "color": "#38bdf8",
@@ -290,7 +290,7 @@
     },
     {
       "id": "johnny-storm",
-      "heroGroup": "4 Fantásticos y Doom",
+      "heroGroup": "4 Fantásticos y Cósmicos",
       "name": "Johnny Storm",
       "variant": "Antorcha Humana",
       "color": "#ea580c",
@@ -298,7 +298,7 @@
     },
     {
       "id": "ben-grimm",
-      "heroGroup": "4 Fantásticos y Doom",
+      "heroGroup": "4 Fantásticos y Cósmicos",
       "name": "Ben Grimm",
       "variant": "La Cosa",
       "color": "#b45309",
@@ -306,15 +306,15 @@
     },
     {
       "id": "black-panther",
-      "heroGroup": "4 Fantásticos y Doom",
+      "heroGroup": "Wakanda y Ant-Man",
       "name": "Black Panther",
-      "variant": "Wakanda",
+      "variant": "T'Challa UCM",
       "color": "#6d28d9",
       "imageUrl": "avatars/black-panther.webp"
     },
     {
       "id": "daredevil",
-      "heroGroup": "4 Fantásticos y Doom",
+      "heroGroup": "Callejeros y Héroes Modernos",
       "name": "Daredevil",
       "variant": "Born Again",
       "color": "#9f1239",
@@ -322,19 +322,547 @@
     },
     {
       "id": "hulk",
-      "heroGroup": "4 Fantásticos y Doom",
+      "heroGroup": "Hulk",
       "name": "Hulk",
-      "variant": "Bruce Banner",
+      "variant": "Cómic",
       "color": "#15803d",
       "imageUrl": "avatars/hulk.webp"
     },
     {
       "id": "thanos",
-      "heroGroup": "4 Fantásticos y Doom",
+      "heroGroup": "Villanos Icónicos",
       "name": "Thanos",
-      "variant": "Titán Loco",
+      "variant": "Cómic",
       "color": "#6b21a8",
       "imageUrl": "avatars/thanos.webp"
+    },
+    {
+      "id": "iron-man-mark85",
+      "heroGroup": "Iron Man",
+      "name": "Iron Man",
+      "variant": "Mark LXXXV Endgame",
+      "color": "#dc2626",
+      "imageUrl": "avatars/iron-man-mark85.webp"
+    },
+    {
+      "id": "iron-man-hulkbuster",
+      "heroGroup": "Iron Man",
+      "name": "Iron Man",
+      "variant": "Hulkbuster",
+      "color": "#b91c1c",
+      "imageUrl": "avatars/iron-man-hulkbuster.webp"
+    },
+    {
+      "id": "war-machine",
+      "heroGroup": "Iron Man",
+      "name": "Máquina de Guerra",
+      "variant": "James Rhodes",
+      "color": "#475569",
+      "imageUrl": "avatars/war-machine.webp"
+    },
+    {
+      "id": "venom-symbiote",
+      "heroGroup": "Spider-Man",
+      "name": "Venom",
+      "variant": "Simbionte",
+      "color": "#111827",
+      "imageUrl": "avatars/venom-symbiote.webp"
+    },
+    {
+      "id": "spider-gwen",
+      "heroGroup": "Spider-Man",
+      "name": "Spider-Gwen",
+      "variant": "Multiverso",
+      "color": "#ec4899",
+      "imageUrl": "avatars/spider-gwen.webp"
+    },
+    {
+      "id": "winter-soldier-mcu",
+      "heroGroup": "Capitán América y Bucky",
+      "name": "Soldado de Invierno",
+      "variant": "Bucky Barnes UCM",
+      "color": "#334155",
+      "imageUrl": "avatars/winter-soldier-mcu.webp"
+    },
+    {
+      "id": "winter-soldier-comic",
+      "heroGroup": "Capitán América y Bucky",
+      "name": "Soldado de Invierno",
+      "variant": "Cómic",
+      "color": "#1e293b",
+      "imageUrl": "avatars/winter-soldier-comic.webp"
+    },
+    {
+      "id": "falcon-comic",
+      "heroGroup": "Capitán América y Bucky",
+      "name": "Falcon",
+      "variant": "Falcon UCM",
+      "color": "#b91c1c",
+      "imageUrl": "avatars/falcon-comic.webp"
+    },
+    {
+      "id": "mighty-thor",
+      "heroGroup": "Thor y Loki",
+      "name": "Mighty Thor",
+      "variant": "Jane Foster",
+      "color": "#0284c7",
+      "imageUrl": "avatars/mighty-thor.webp"
+    },
+    {
+      "id": "valkyrie",
+      "heroGroup": "Thor y Loki",
+      "name": "Valquiria",
+      "variant": "Nueva Asgard",
+      "color": "#2563eb",
+      "imageUrl": "avatars/valkyrie.webp"
+    },
+    {
+      "id": "sylvie-loki",
+      "heroGroup": "Thor y Loki",
+      "name": "Sylvie",
+      "variant": "Variante Loki",
+      "color": "#047857",
+      "imageUrl": "avatars/sylvie-loki.webp"
+    },
+    {
+      "id": "vision-mcu",
+      "heroGroup": "Wanda, Visión y Magia",
+      "name": "Visión",
+      "variant": "UCM",
+      "color": "#be123c",
+      "imageUrl": "avatars/vision-mcu.webp"
+    },
+    {
+      "id": "vision-white",
+      "heroGroup": "Wanda, Visión y Magia",
+      "name": "Visión Blanco",
+      "variant": "VisionQuest",
+      "color": "#64748b",
+      "imageUrl": "avatars/vision-white.webp"
+    },
+    {
+      "id": "agatha-harkness",
+      "heroGroup": "Wanda, Visión y Magia",
+      "name": "Agatha Harkness",
+      "variant": "Bruja de Salem",
+      "color": "#6b21a8",
+      "imageUrl": "avatars/agatha-harkness.webp"
+    },
+    {
+      "id": "wong",
+      "heroGroup": "Wanda, Visión y Magia",
+      "name": "Wong",
+      "variant": "Hechicero Supremo",
+      "color": "#b45309",
+      "imageUrl": "avatars/wong.webp"
+    },
+    {
+      "id": "black-widow-mcu",
+      "heroGroup": "Viuda Negra y Ojo de Halcón",
+      "name": "Viuda Negra",
+      "variant": "Natasha UCM",
+      "color": "#111827",
+      "imageUrl": "avatars/black-widow-mcu.webp"
+    },
+    {
+      "id": "black-widow-comic",
+      "heroGroup": "Viuda Negra y Ojo de Halcón",
+      "name": "Viuda Negra",
+      "variant": "Cómic",
+      "color": "#991b1b",
+      "imageUrl": "avatars/black-widow-comic.webp"
+    },
+    {
+      "id": "yelena-belova",
+      "heroGroup": "Viuda Negra y Ojo de Halcón",
+      "name": "Yelena Belova",
+      "variant": "Thunderbolts*",
+      "color": "#374151",
+      "imageUrl": "avatars/yelena-belova.webp"
+    },
+    {
+      "id": "hawkeye-mcu",
+      "heroGroup": "Viuda Negra y Ojo de Halcón",
+      "name": "Ojo de Halcón",
+      "variant": "Clint Barton UCM",
+      "color": "#5b21b6",
+      "imageUrl": "avatars/hawkeye-mcu.webp"
+    },
+    {
+      "id": "hawkeye-comic",
+      "heroGroup": "Viuda Negra y Ojo de Halcón",
+      "name": "Ojo de Halcón",
+      "variant": "Disney+",
+      "color": "#6d28d9",
+      "imageUrl": "avatars/hawkeye-comic.webp"
+    },
+    {
+      "id": "kate-bishop",
+      "heroGroup": "Viuda Negra y Ojo de Halcón",
+      "name": "Kate Bishop",
+      "variant": "Arquera",
+      "color": "#7c3aed",
+      "imageUrl": "avatars/kate-bishop.webp"
+    },
+    {
+      "id": "hulk-mcu",
+      "heroGroup": "Hulk",
+      "name": "Hulk",
+      "variant": "UCM",
+      "color": "#166534",
+      "imageUrl": "avatars/hulk-mcu.webp"
+    },
+    {
+      "id": "red-hulk",
+      "heroGroup": "Hulk",
+      "name": "Hulk Rojo",
+      "variant": "Thaddeus Ross",
+      "color": "#dc2626",
+      "imageUrl": "avatars/red-hulk.webp"
+    },
+    {
+      "id": "she-hulk",
+      "heroGroup": "Hulk",
+      "name": "She-Hulk",
+      "variant": "Jennifer Walters",
+      "color": "#15803d",
+      "imageUrl": "avatars/she-hulk.webp"
+    },
+    {
+      "id": "star-lord-mcu",
+      "heroGroup": "Guardianes de la Galaxia",
+      "name": "Star-Lord",
+      "variant": "Peter Quill UCM",
+      "color": "#991b1b",
+      "imageUrl": "avatars/star-lord-mcu.webp"
+    },
+    {
+      "id": "star-lord-comic",
+      "heroGroup": "Guardianes de la Galaxia",
+      "name": "Star-Lord",
+      "variant": "Cómic",
+      "color": "#b45309",
+      "imageUrl": "avatars/star-lord-comic.webp"
+    },
+    {
+      "id": "rocket-mcu",
+      "heroGroup": "Guardianes de la Galaxia",
+      "name": "Rocket",
+      "variant": "Guardianes Vol. 3",
+      "color": "#7c2d12",
+      "imageUrl": "avatars/rocket-mcu.webp"
+    },
+    {
+      "id": "rocket-comic",
+      "heroGroup": "Guardianes de la Galaxia",
+      "name": "Rocket",
+      "variant": "Cómic",
+      "color": "#92400e",
+      "imageUrl": "avatars/rocket-comic.webp"
+    },
+    {
+      "id": "groot-mcu",
+      "heroGroup": "Guardianes de la Galaxia",
+      "name": "Groot",
+      "variant": "UCM",
+      "color": "#78350f",
+      "imageUrl": "avatars/groot-mcu.webp"
+    },
+    {
+      "id": "groot-comic",
+      "heroGroup": "Guardianes de la Galaxia",
+      "name": "Groot",
+      "variant": "Cómic",
+      "color": "#3f6212",
+      "imageUrl": "avatars/groot-comic.webp"
+    },
+    {
+      "id": "gamora-mcu",
+      "heroGroup": "Guardianes de la Galaxia",
+      "name": "Gamora",
+      "variant": "UCM",
+      "color": "#15803d",
+      "imageUrl": "avatars/gamora-mcu.webp"
+    },
+    {
+      "id": "nebula-mcu",
+      "heroGroup": "Guardianes de la Galaxia",
+      "name": "Nebula",
+      "variant": "UCM",
+      "color": "#1d4ed8",
+      "imageUrl": "avatars/nebula-mcu.webp"
+    },
+    {
+      "id": "drax-mcu",
+      "heroGroup": "Guardianes de la Galaxia",
+      "name": "Drax",
+      "variant": "El Destructor",
+      "color": "#475569",
+      "imageUrl": "avatars/drax-mcu.webp"
+    },
+    {
+      "id": "mantis-mcu",
+      "heroGroup": "Guardianes de la Galaxia",
+      "name": "Mantis",
+      "variant": "Guardianes",
+      "color": "#059669",
+      "imageUrl": "avatars/mantis-mcu.webp"
+    },
+    {
+      "id": "shuri-panther",
+      "heroGroup": "Wakanda y Ant-Man",
+      "name": "Shuri",
+      "variant": "Black Panther",
+      "color": "#7e22ce",
+      "imageUrl": "avatars/shuri-panther.webp"
+    },
+    {
+      "id": "ant-man-mcu",
+      "heroGroup": "Wakanda y Ant-Man",
+      "name": "Ant-Man",
+      "variant": "Scott Lang UCM",
+      "color": "#dc2626",
+      "imageUrl": "avatars/ant-man-mcu.webp"
+    },
+    {
+      "id": "ant-man-comic",
+      "heroGroup": "Wakanda y Ant-Man",
+      "name": "Ant-Man",
+      "variant": "Cómic",
+      "color": "#991b1b",
+      "imageUrl": "avatars/ant-man-comic.webp"
+    },
+    {
+      "id": "wasp-mcu",
+      "heroGroup": "Wakanda y Ant-Man",
+      "name": "Avispa",
+      "variant": "Hope van Dyne",
+      "color": "#ca8a04",
+      "imageUrl": "avatars/wasp-mcu.webp"
+    },
+    {
+      "id": "wasp-comic",
+      "heroGroup": "Wakanda y Ant-Man",
+      "name": "Avispa",
+      "variant": "Cómic",
+      "color": "#a16207",
+      "imageUrl": "avatars/wasp-comic.webp"
+    },
+    {
+      "id": "captain-marvel-mcu",
+      "heroGroup": "Wakanda y Ant-Man",
+      "name": "Capitana Marvel",
+      "variant": "Carol Danvers",
+      "color": "#1d4ed8",
+      "imageUrl": "avatars/captain-marvel-mcu.webp"
+    },
+    {
+      "id": "ms-marvel-mcu",
+      "heroGroup": "Wakanda y Ant-Man",
+      "name": "Ms. Marvel",
+      "variant": "Kamala Khan",
+      "color": "#9333ea",
+      "imageUrl": "avatars/ms-marvel-mcu.webp"
+    },
+    {
+      "id": "punisher-mcu",
+      "heroGroup": "Callejeros y Héroes Modernos",
+      "name": "Punisher",
+      "variant": "Frank Castle UCM",
+      "color": "#111827",
+      "imageUrl": "avatars/punisher-mcu.webp"
+    },
+    {
+      "id": "punisher-comic",
+      "heroGroup": "Callejeros y Héroes Modernos",
+      "name": "Punisher",
+      "variant": "Cómic",
+      "color": "#1f2937",
+      "imageUrl": "avatars/punisher-comic.webp"
+    },
+    {
+      "id": "moon-knight-mcu",
+      "heroGroup": "Callejeros y Héroes Modernos",
+      "name": "Caballero Luna",
+      "variant": "Marc Spector",
+      "color": "#64748b",
+      "imageUrl": "avatars/moon-knight-mcu.webp"
+    },
+    {
+      "id": "moon-knight-comic",
+      "heroGroup": "Callejeros y Héroes Modernos",
+      "name": "Caballero Luna",
+      "variant": "Cómic",
+      "color": "#475569",
+      "imageUrl": "avatars/moon-knight-comic.webp"
+    },
+    {
+      "id": "shang-chi-mcu",
+      "heroGroup": "Callejeros y Héroes Modernos",
+      "name": "Shang-Chi",
+      "variant": "Diez Anillos",
+      "color": "#dc2626",
+      "imageUrl": "avatars/shang-chi-mcu.webp"
+    },
+    {
+      "id": "nick-fury-mcu",
+      "heroGroup": "Callejeros y Héroes Modernos",
+      "name": "Nick Fury",
+      "variant": "S.H.I.E.L.D.",
+      "color": "#1e293b",
+      "imageUrl": "avatars/nick-fury-mcu.webp"
+    },
+    {
+      "id": "sentry",
+      "heroGroup": "Callejeros y Héroes Modernos",
+      "name": "Sentry",
+      "variant": "Thunderbolts*",
+      "color": "#ca8a04",
+      "imageUrl": "avatars/sentry.webp"
+    },
+    {
+      "id": "blade",
+      "heroGroup": "Callejeros y Héroes Modernos",
+      "name": "Blade",
+      "variant": "Cazavampiros",
+      "color": "#7f1d1d",
+      "imageUrl": "avatars/blade.webp"
+    },
+    {
+      "id": "ghost-rider",
+      "heroGroup": "Callejeros y Héroes Modernos",
+      "name": "Ghost Rider",
+      "variant": "Espíritu de Venganza",
+      "color": "#ea580c",
+      "imageUrl": "avatars/ghost-rider.webp"
+    },
+    {
+      "id": "storm",
+      "heroGroup": "X-Men",
+      "name": "Tormenta",
+      "variant": "Ororo Munroe",
+      "color": "#38bdf8",
+      "imageUrl": "avatars/storm.webp"
+    },
+    {
+      "id": "jean-grey",
+      "heroGroup": "X-Men",
+      "name": "Jean Grey",
+      "variant": "Fénix",
+      "color": "#ea580c",
+      "imageUrl": "avatars/jean-grey.webp"
+    },
+    {
+      "id": "gambit",
+      "heroGroup": "X-Men",
+      "name": "Gambito",
+      "variant": "Remy LeBeau",
+      "color": "#db2777",
+      "imageUrl": "avatars/gambit.webp"
+    },
+    {
+      "id": "colossus",
+      "heroGroup": "X-Men",
+      "name": "Coloso",
+      "variant": "Acero Orgánico",
+      "color": "#64748b",
+      "imageUrl": "avatars/colossus.webp"
+    },
+    {
+      "id": "cable",
+      "heroGroup": "X-Men",
+      "name": "Cable",
+      "variant": "Nathan Summers",
+      "color": "#334155",
+      "imageUrl": "avatars/cable.webp"
+    },
+    {
+      "id": "x-23",
+      "heroGroup": "X-Men",
+      "name": "X-23",
+      "variant": "Laura",
+      "color": "#ca8a04",
+      "imageUrl": "avatars/x-23.webp"
+    },
+    {
+      "id": "silver-surfer",
+      "heroGroup": "4 Fantásticos y Cósmicos",
+      "name": "Silver Surfer",
+      "variant": "Heraldo Cósmico",
+      "color": "#64748b",
+      "imageUrl": "avatars/silver-surfer.webp"
+    },
+    {
+      "id": "galactus",
+      "heroGroup": "4 Fantásticos y Cósmicos",
+      "name": "Galactus",
+      "variant": "Devorador de Mundos",
+      "color": "#7e22ce",
+      "imageUrl": "avatars/galactus.webp"
+    },
+    {
+      "id": "thanos-mcu",
+      "heroGroup": "Villanos Icónicos",
+      "name": "Thanos",
+      "variant": "UCM",
+      "color": "#581c87",
+      "imageUrl": "avatars/thanos-mcu.webp"
+    },
+    {
+      "id": "ultron-mcu",
+      "heroGroup": "Villanos Icónicos",
+      "name": "Ultrón",
+      "variant": "UCM",
+      "color": "#475569",
+      "imageUrl": "avatars/ultron-mcu.webp"
+    },
+    {
+      "id": "ultron-comic",
+      "heroGroup": "Villanos Icónicos",
+      "name": "Ultrón",
+      "variant": "Cómic",
+      "color": "#dc2626",
+      "imageUrl": "avatars/ultron-comic.webp"
+    },
+    {
+      "id": "hela-mcu",
+      "heroGroup": "Villanos Icónicos",
+      "name": "Hela",
+      "variant": "Diosa de la Muerte",
+      "color": "#065f46",
+      "imageUrl": "avatars/hela-mcu.webp"
+    },
+    {
+      "id": "green-goblin-mcu",
+      "heroGroup": "Villanos Icónicos",
+      "name": "Duende Verde",
+      "variant": "UCM",
+      "color": "#15803d",
+      "imageUrl": "avatars/green-goblin-mcu.webp"
+    },
+    {
+      "id": "green-goblin-comic",
+      "heroGroup": "Villanos Icónicos",
+      "name": "Duende Verde",
+      "variant": "Cómic",
+      "color": "#16a34a",
+      "imageUrl": "avatars/green-goblin-comic.webp"
+    },
+    {
+      "id": "kingpin-mcu",
+      "heroGroup": "Villanos Icónicos",
+      "name": "Kingpin",
+      "variant": "Wilson Fisk",
+      "color": "#334155",
+      "imageUrl": "avatars/kingpin-mcu.webp"
+    },
+    {
+      "id": "strange-supreme",
+      "heroGroup": "Wanda, Visión y Magia",
+      "name": "Strange Supremo",
+      "variant": "What If...?",
+      "color": "#4c1d95",
+      "imageUrl": "avatars/strange-supreme.webp"
     }
   ],
   "portraits": {
