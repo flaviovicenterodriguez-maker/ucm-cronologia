@@ -3,21 +3,21 @@
     {
       "id": "iron-man",
       "name": "Iron Man",
-      "key": "Iron Man",
+      "key": "Tony Stark",
       "color": "#e11d2a",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/en/f/f2/Robert_Downey_Jr._as_Tony_Stark_in_Avengers_Infinity_War.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {
       "id": "cap",
       "name": "Capitán América",
-      "key": "Capitán América",
+      "key": "Steve Rogers",
       "color": "#2563eb",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/en/6/6b/Chris_Evans_as_Steve_Rogers_Captain_America.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {
       "id": "spider-man",
       "name": "Spider-Man",
-      "key": "Spider-Man",
+      "key": "Peter Parker",
       "color": "#dc2626",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/en/0/0f/Tom_Holland_as_Spider-Man.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
@@ -43,6 +43,13 @@
       "imageUrl": "https://upload.wikimedia.org/wikipedia/en/3/3c/Chris_Hemsworth_as_Thor.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {
+      "id": "hulk",
+      "name": "Hulk",
+      "key": "Bruce Banner",
+      "color": "#15803d",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/c/cd/Edward_Norton_and_Mark_Ruffalo_as_Bruce_Banner_Hulk.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
       "id": "black-panther",
       "name": "Black Panther",
       "key": "T'Challa",
@@ -50,16 +57,23 @@
       "imageUrl": "https://upload.wikimedia.org/wikipedia/en/1/1a/Chadwick_Boseman_as_T%27Challa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {
+      "id": "shuri",
+      "name": "Shuri",
+      "key": "Shuri",
+      "color": "#6d28d9",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/5/5b/Letitia_Wright_as_Shuri_in_Black_Panther_Wakanda_Forever_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
       "id": "doctor-strange",
       "name": "Doctor Strange",
-      "key": "Doctor Strange",
+      "key": "Stephen Strange",
       "color": "#0f766e",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/en/1/18/Benedict_Cumberbatch_as_Doctor_Strange.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {
       "id": "natasha",
       "name": "Viuda Negra",
-      "key": "Viuda Negra",
+      "key": "Natasha Romanoff",
       "color": "#b91c1c",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/en/f/f6/Scarlett_Johansson_as_Black_Widow.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
@@ -71,18 +85,32 @@
       "imageUrl": "https://upload.wikimedia.org/wikipedia/en/1/15/Florence_Pugh_as_Yelena_Belova.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {
+      "id": "clint",
+      "name": "Ojo de Halcón",
+      "key": "Clint Barton",
+      "color": "#5b21b6",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/d/da/Jeremy_Renner_as_Hawkeye.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
+      "id": "kate",
+      "name": "Kate Bishop",
+      "key": "Kate Bishop",
+      "color": "#7e22ce",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/6/64/Hailee_Steinfeld_as_Kate_Bishop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
       "id": "deadpool",
       "name": "Deadpool",
       "key": "Wade Wilson",
       "color": "#991b1b",
-      "imageUrl": null
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/f/fb/Ryan_Reynolds_as_Deadpool_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {
       "id": "wolverine",
       "name": "Lobezno",
       "key": "Logan",
       "color": "#eab308",
-      "imageUrl": null
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Hugh_Jackman_as_Wolverine.png/330px-Hugh_Jackman_as_Wolverine.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
       "id": "daredevil",
@@ -90,6 +118,20 @@
       "key": "Matt Murdock",
       "color": "#9f1239",
       "imageUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/10/25062.jpg"
+    },
+    {
+      "id": "punisher",
+      "name": "Punisher",
+      "key": "Frank Castle",
+      "color": "#1e293b",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/f/fc/Jon_Bernthal_as_Frank_Castle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
+      "id": "kingpin",
+      "name": "Kingpin",
+      "key": "Wilson Fisk",
+      "color": "#334155",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Vincent_D%27Onofrio_GalaxyCon_Nashville_052026-4.jpg/330px-Vincent_D%27Onofrio_GalaxyCon_Nashville_052026-4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
       "id": "sam-wilson",
@@ -102,8 +144,22 @@
       "id": "bucky",
       "name": "Bucky",
       "key": "Bucky Barnes",
-      "color": "#334155",
+      "color": "#475569",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/4b/Sebastian_Stan_as_Bucky_Barnes.jpg/330px-Sebastian_Stan_as_Bucky_Barnes.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "id": "nick-fury",
+      "name": "Nick Fury",
+      "key": "Nick Fury",
+      "color": "#0f172a",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/c/c8/Samuel_L._Jackson_as_Nick_Fury_in_The_Avengers_%282012_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
+      "id": "peggy",
+      "name": "Peggy Carter",
+      "key": "Peggy Carter",
+      "color": "#be123c",
+      "imageUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/549/1373988.jpg"
     },
     {
       "id": "captain-marvel",
@@ -113,18 +169,67 @@
       "imageUrl": "https://upload.wikimedia.org/wikipedia/en/f/f1/Brie_Larson_as_Carol_Danvers.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {
+      "id": "ms-marvel",
+      "name": "Ms. Marvel",
+      "key": "Kamala Khan",
+      "color": "#2563eb",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/8/8f/Iman_Vellani_as_Kamala_Khan.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
+      "id": "ant-man",
+      "name": "Ant-Man",
+      "key": "Scott Lang",
+      "color": "#dc2626",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/8/88/Paul_Rudd_as_Ant-Man.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
+      "id": "vision",
+      "name": "Visión",
+      "key": "Visión",
+      "color": "#0284c7",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/fc/Paul_Bettany_as_Vision.jpg/330px-Paul_Bettany_as_Vision.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "id": "shang-chi",
+      "name": "Shang-Chi",
+      "key": "Shang-Chi",
+      "color": "#b91c1c",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Simu_Liu_by_Gage_Skidmore_2.jpg/330px-Simu_Liu_by_Gage_Skidmore_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "id": "star-lord",
+      "name": "Star-Lord",
+      "key": "Peter Quill",
+      "color": "#9333ea",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/b/b2/Chris_Pratt_as_Peter_Quill.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
+      "id": "gamora",
+      "name": "Gamora",
+      "key": "Gamora",
+      "color": "#16a34a",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/5/54/Zoe_Saldana_as_Gamora.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
       "id": "rocket",
       "name": "Rocket",
       "key": "Rocket",
       "color": "#ea580c",
-      "imageUrl": null
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/f/fc/Rocket_Raccoon_singing_in_a_spaceship%2C_from_Guardians_of_the_Galaxy_Vol_3%2C_2023.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {
       "id": "groot",
       "name": "Groot",
       "key": "Groot",
       "color": "#15803d",
-      "imageUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/549/1374098.jpg"
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/d9/Vin_Diesel_as_Groot.jpeg/330px-Vin_Diesel_as_Groot.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "id": "nebula",
+      "name": "Nebula",
+      "key": "Nebula",
+      "color": "#2563eb",
+      "imageUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/549/1373996.jpg"
     },
     {
       "id": "thanos",
@@ -141,18 +246,11 @@
       "imageUrl": "https://upload.wikimedia.org/wikipedia/en/e/e1/Doctor_Doom_%28circa_2019%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {
-      "id": "reed",
-      "name": "Reed Richards",
-      "key": "Reed Richards",
-      "color": "#0369a1",
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/d/d3/Mister_Fantastic.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-    },
-    {
-      "id": "sue",
-      "name": "Sue Storm",
-      "key": "Sue Storm",
-      "color": "#38bdf8",
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/e/e4/Invisible_Woman.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+      "id": "agatha",
+      "name": "Agatha",
+      "key": "Agatha Harkness",
+      "color": "#581c87",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/3/30/Kathryn_Hahn_as_Agatha_Harkness.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     }
   ],
   "portraits": {
@@ -164,9 +262,9 @@
     "Matt Murdock": "https://static.tvmaze.com/uploads/images/medium_portrait/10/25062.jpg",
     "Karen Page": "https://static.tvmaze.com/uploads/images/medium_portrait/10/25064.jpg",
     "Franklin \"Foggy\" Nelson": "https://static.tvmaze.com/uploads/images/medium_portrait/10/25066.jpg",
-    "Wilson Fisk": "https://static.tvmaze.com/uploads/images/medium_portrait/10/25063.jpg",
+    "Wilson Fisk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Vincent_D%27Onofrio_GalaxyCon_Nashville_052026-4.jpg/330px-Vincent_D%27Onofrio_GalaxyCon_Nashville_052026-4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "Rahul \"Ray\" Nadeem": "https://static.tvmaze.com/uploads/images/medium_portrait/171/429943.jpg",
-    "Frank Castle": "https://static.tvmaze.com/uploads/images/medium_portrait/49/122932.jpg",
+    "Frank Castle": "https://upload.wikimedia.org/wikipedia/en/f/fc/Jon_Bernthal_as_Frank_Castle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "Blake Tower": "https://static.tvmaze.com/uploads/images/medium_portrait/172/430689.jpg",
     "Vanessa Marianna": "https://static.tvmaze.com/uploads/images/medium_portrait/49/122935.jpg",
     "Benjamin \"Dex\" Poindexter": "https://static.tvmaze.com/uploads/images/medium_portrait/171/429960.jpg",
@@ -229,19 +327,19 @@
     "The Incarnate": "https://static.tvmaze.com/uploads/images/medium_portrait/549/1374007.jpg",
     "The Executioner": "https://static.tvmaze.com/uploads/images/medium_portrait/549/1374008.jpg",
     "Erik Stevens": "https://static.tvmaze.com/uploads/images/medium_portrait/549/1374089.jpg",
-    "Scott Lang": "https://static.tvmaze.com/uploads/images/medium_portrait/355/888733.jpg",
+    "Scott Lang": "https://upload.wikimedia.org/wikipedia/en/8/88/Paul_Rudd_as_Ant-Man.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "Hank Pym": "https://static.tvmaze.com/uploads/images/medium_portrait/351/879236.jpg",
     "Dr. Abraham Erskine": "https://static.tvmaze.com/uploads/images/medium_portrait/348/870034.jpg",
     "Carina": "https://static.tvmaze.com/uploads/images/medium_portrait/349/874497.jpg",
     "T'Chaka": "https://static.tvmaze.com/uploads/images/medium_portrait/349/874516.jpg",
     "Lady Sif": "https://static.tvmaze.com/uploads/images/medium_portrait/351/879235.jpg",
-    "Wong": "https://static.tvmaze.com/uploads/images/medium_portrait/353/883229.jpg",
+    "Wong": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Benedict_Wong_2023_by_Peter_Guenzel_02.jpg/330px-Benedict_Wong_2023_by_Peter_Guenzel_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "Christine Everhart": "https://static.tvmaze.com/uploads/images/medium_portrait/357/893321.jpg",
     "Sharon Carter": "https://static.tvmaze.com/uploads/images/medium_portrait/355/888702.jpg",
     "Obadiah Stane": "https://static.tvmaze.com/uploads/images/medium_portrait/357/893277.jpg",
     "Maria Hill": "https://static.tvmaze.com/uploads/images/medium_portrait/359/898742.jpg",
-    "Gamora": "https://static.tvmaze.com/uploads/images/medium_portrait/549/1374090.jpg",
-    "Groot": "https://static.tvmaze.com/uploads/images/medium_portrait/549/1374098.jpg",
+    "Gamora": "https://upload.wikimedia.org/wikipedia/en/5/54/Zoe_Saldana_as_Gamora.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "Groot": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/d9/Vin_Diesel_as_Groot.jpeg/330px-Vin_Diesel_as_Groot.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "Bill Foster": "https://static.tvmaze.com/uploads/images/medium_portrait/497/1244669.jpg",
     "Vasily Karpov": "https://static.tvmaze.com/uploads/images/medium_portrait/549/1374100.jpg",
     "Valkyrie": "https://static.tvmaze.com/uploads/images/medium_portrait/546/1366734.jpg",
@@ -250,11 +348,11 @@
     "Hela": "https://static.tvmaze.com/uploads/images/medium_portrait/546/1366678.jpg",
     "Xu Wenwu": "https://static.tvmaze.com/uploads/images/medium_portrait/497/1244663.jpg",
     "Alexei Shostakov": "https://static.tvmaze.com/uploads/images/medium_portrait/549/1374102.jpg",
-    "Shang-Chi": "https://static.tvmaze.com/uploads/images/medium_portrait/549/1374103.jpg",
+    "Shang-Chi": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Simu_Liu_by_Gage_Skidmore_2.jpg/330px-Simu_Liu_by_Gage_Skidmore_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "Storm": "https://static.tvmaze.com/uploads/images/medium_portrait/549/1373772.jpg",
     "Byrdie": "https://static.tvmaze.com/uploads/images/medium_portrait/549/1374104.jpg",
     "Kraglin Obfonteri": "https://static.tvmaze.com/uploads/images/medium_portrait/349/874509.jpg",
-    "Jane Foster": "https://static.tvmaze.com/uploads/images/medium_portrait/359/898733.jpg",
+    "Jane Foster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/NataliePortman.jpg/330px-NataliePortman.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "Kurt": "https://static.tvmaze.com/uploads/images/medium_portrait/355/888708.jpg",
     "Korath the Pursuer": "https://static.tvmaze.com/uploads/images/medium_portrait/349/874510.jpg",
     "Taserface": "https://static.tvmaze.com/uploads/images/medium_portrait/349/874507.jpg",
@@ -309,11 +407,11 @@
     "Laufey": "https://static.tvmaze.com/uploads/images/medium_portrait/549/1374135.jpg",
     "Zeus": "https://static.tvmaze.com/uploads/images/medium_portrait/549/1374136.jpg",
     "Beerbot 5000": "https://static.tvmaze.com/uploads/images/medium_portrait/549/1374137.jpg",
-    "Riri Williams": "https://static.tvmaze.com/uploads/images/medium_portrait/549/1374138.jpg",
+    "Riri Williams": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/DominiqueThorn-byPhilipRomano.jpg/330px-DominiqueThorn-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "Quentin Beck": "https://static.tvmaze.com/uploads/images/medium_portrait/549/1374170.jpg",
     "Ying Nan": "https://static.tvmaze.com/uploads/images/medium_portrait/549/1374172.jpg",
     "Kate Bishop": "https://upload.wikimedia.org/wikipedia/en/6/64/Hailee_Steinfeld_as_Kate_Bishop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "John Walker": "https://static.tvmaze.com/uploads/images/medium_portrait/549/1374175.jpg",
+    "John Walker": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Wyatt_Russell_at_Comic_Con_Connections_26_19_%28cropped%29.jpg/330px-Wyatt_Russell_at_Comic_Con_Connections_26_19_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "Xialing": "https://static.tvmaze.com/uploads/images/medium_portrait/549/1374177.jpg",
     "Sonny Burch": "https://static.tvmaze.com/uploads/images/medium_portrait/549/1374179.jpg",
     "Kwai Jun-Fan": "https://static.tvmaze.com/uploads/images/medium_portrait/549/1374180.jpg",
@@ -350,7 +448,7 @@
     "Ammit": "https://static.tvmaze.com/uploads/images/medium_portrait/407/1019371.jpg",
     "Wendy Spector": "https://static.tvmaze.com/uploads/images/medium_portrait/407/1019375.jpg",
     "Elias Spector": "https://static.tvmaze.com/uploads/images/medium_portrait/407/1019376.jpg",
-    "Jennifer Walters": "https://static.tvmaze.com/uploads/images/medium_portrait/418/1046282.jpg",
+    "Jennifer Walters": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Tatiana_Maslany_at_the_2026_New_York_Film_Festival-017.jpg/330px-Tatiana_Maslany_at_the_2026_New_York_Film_Festival-017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "Nikki Ramos": "https://static.tvmaze.com/uploads/images/medium_portrait/418/1046284.jpg",
     "Mallory Book": "https://static.tvmaze.com/uploads/images/medium_portrait/422/1056282.jpg",
     "Titania": "https://static.tvmaze.com/uploads/images/medium_portrait/418/1046283.jpg",
@@ -479,9 +577,16 @@
     "Viuda Negra": "https://upload.wikimedia.org/wikipedia/en/f/f6/Scarlett_Johansson_as_Black_Widow.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "Shuri": "https://upload.wikimedia.org/wikipedia/en/5/5b/Letitia_Wright_as_Shuri_in_Black_Panther_Wakanda_Forever_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "Reed Richards": "https://upload.wikimedia.org/wikipedia/en/d/d3/Mister_Fantastic.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "Sue Storm": "https://upload.wikimedia.org/wikipedia/en/e/e4/Invisible_Woman.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "Sue Storm": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Vanessa_Kirby_at_the_2024_Toronto_International_Film_Festival_08_%28Cropped%29.jpg/330px-Vanessa_Kirby_at_the_2024_Toronto_International_Film_Festival_08_%28Cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "Doctor Doom": "https://upload.wikimedia.org/wikipedia/en/e/e1/Doctor_Doom_%28circa_2019%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "Galactus": "https://upload.wikimedia.org/wikipedia/en/a/a7/Galactus_%282018%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "Pepper Potts": "https://upload.wikimedia.org/wikipedia/en/2/25/Virginia_%27Pepper%27_Potts.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    "Pepper Potts": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Gwyneth_Paltrow_-_Marty_Supreme.jpg/330px-Gwyneth_Paltrow_-_Marty_Supreme.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "Wade Wilson": "https://upload.wikimedia.org/wikipedia/en/f/fb/Ryan_Reynolds_as_Deadpool_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "Logan": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Hugh_Jackman_as_Wolverine.png/330px-Hugh_Jackman_as_Wolverine.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "Rocket": "https://upload.wikimedia.org/wikipedia/en/f/fc/Rocket_Raccoon_singing_in_a_spaceship%2C_from_Guardians_of_the_Galaxy_Vol_3%2C_2023.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "Peter Quill": "https://upload.wikimedia.org/wikipedia/en/b/b2/Chris_Pratt_as_Peter_Quill.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "Visión": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/fc/Paul_Bettany_as_Vision.jpg/330px-Paul_Bettany_as_Vision.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "Ben Grimm": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Ebon_Moss-Bachrach_at_the_2026_New_York_Film_Festival_%282%29_%28cropped2%29.jpg/330px-Ebon_Moss-Bachrach_at_the_2026_New_York_Film_Festival_%282%29_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "Visión Blanco": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/fc/Paul_Bettany_as_Vision.jpg/330px-Paul_Bettany_as_Vision.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 }
